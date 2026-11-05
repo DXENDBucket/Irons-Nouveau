@@ -47,7 +47,10 @@ public final class NativeGlyphResources {
             if(id==null||id.getNamespace().equals("irons_spellbooks"))continue;
             var spell=SpellRegistry.getSpell(id);if(spell==SpellRegistry.none()||!spell.isEnabled())continue;
             var json=new JsonObject();json.addProperty("type","ars_nouveau:glyph");json.addProperty("exp",27);
-            var scroll=new JsonObject();scroll.addProperty("type","irons_nouveau:spell_scroll");scroll.addProperty("spell",id.toString());
+            var scroll=new JsonObject();
+            if(id.getNamespace().equals("apprenticecodex") && java.util.Set.of("illuminate_stellar","unite_luna").contains(id.getPath()))
+                scroll.addProperty("item","apprenticecodex:"+id.getPath()+"_staff");
+            else {scroll.addProperty("type","irons_nouveau:spell_scroll");scroll.addProperty("spell",id.toString());}
             dev.ironsnouveau.platform.NativeGlyphRecipe.populate(json,scroll,glyph.getRegistryName());
             recipes.putIfAbsent(glyph.getRegistryName(),json);
         }

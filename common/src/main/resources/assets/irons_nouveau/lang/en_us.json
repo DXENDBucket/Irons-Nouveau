@@ -334,5 +334,7 @@
   "irons_nouveau.apprentice.lock_on_ray": "Lock a target and emit native curved rays after warm-up. Self, ally and position triggers acquire a target along the execution direction; consumes mana throughout.",
   "irons_nouveau.apprentice.phalanx_charge": "Maintain a native shield-and-spear stance on yourself or an ally, then finish with its thrust sequence.",
   "irons_nouveau.apprentice.force_field": "Maintain a force field on yourself or an ally. Each interception costs additional mana from the caster.",
-  "irons_nouveau.apprentice.mystic_shield": "Maintain a frontal shield on yourself or an ally. Stores blocked damage and releases a counterattack when the stance ends; counterspells suppress the release."
+  "irons_nouveau.apprentice.mystic_shield": "Maintain a frontal shield on yourself or an ally. Stores blocked damage and releases a counterattack when the stance ends; counterspells suppress the release.",
+  "irons_nouveau.apprentice.illuminate_stellar": "Release three to four stars from yourself, an ally, or a chosen position. They drift and pause before seeking enemies to launch at, fading when no target is found.",
+  "irons_nouveau.apprentice.unite_luna": "Launch a moon from yourself, an ally, or a chosen position. It slows, accelerates, and levels out near the ground. Impact causes an explosion; antimagic triggers a larger explosion with triple damage."
 }

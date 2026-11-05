@@ -18,7 +18,7 @@ The project icon was generated specifically for Iron & Nouveau (then named Iron'
 
 ## Apprentice Codex — native behavior adaptations
 
-MistActors adapts player movement/particle handling from Apprentice Codex to non-player recipients. Ice-, Fire-, Lightning- and Holy-school adapters also adapt native payload initialization, placement, dash timing, gun magazine scheduling, native device initialization, holy target selection/placement, detached continuous callbacks, item-locked repair, physical mana restoration, native curved-ray channel semantics, shield defense activation/payment routing, and virtual phalanx guarding for non-player recipients, while invoking the upstream implementations. Original source: https://github.com/hexqua/apprentice_codex (1.0.0; verified against 1.0.1 release). No original assets are copied.
+MistActors adapts player movement/particle handling from Apprentice Codex to non-player recipients. Ice-, Fire-, Lightning- and Holy-school adapters also adapt native payload initialization, placement, dash timing, gun magazine scheduling, native device initialization, holy target selection/placement, detached continuous callbacks, item-locked repair, physical mana restoration, native curved-ray channel semantics, shield defense activation/payment routing, virtual phalanx guarding for non-player recipients, and celestial star fan/moon launch initialization, while invoking the upstream implementations. Original source: https://github.com/hexqua/apprentice_codex (1.0.0; verified against 1.0.1 release). No original assets are copied.
 
 MIT License
 

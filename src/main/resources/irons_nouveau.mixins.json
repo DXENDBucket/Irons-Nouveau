@@ -140,7 +140,11 @@
     "ApprenticeDefenseFacingMixin",
     "ApprenticePhalanxFacingMixin",
     "ApprenticeMysticVisualMixin",
-    "ApprenticePhalanxFlashMixin"
+    "ApprenticePhalanxFlashMixin",
+    "ApprenticeCelestialAccess",
+    "ApprenticeCelestialTickMixin",
+    "ApprenticeCelestialTargetsMixin",
+    "ApprenticeStellarFacingMixin"
   ],
   "client": [
     "NativeSiphonRenderingMixin",

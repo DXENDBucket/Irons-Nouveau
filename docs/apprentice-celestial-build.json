@@ -1,0 +1,42 @@
+{
+  "version": "0.17.45",
+  "branch": "feature/apprentice-schools",
+  "start_commit": "c8d06d995b4296b4e357520ae359d1bc65556f71",
+  "core": "a74ee1c8073a12ee38a7fa3fcf53ef3742232bcb",
+  "core_tracked_status": "",
+  "native": "Apprentice Codex official 1.0.1 (NeoForge 1.21.1 / Forge 1.20.1)",
+  "native_sha256": {
+    "neo": "47018ad8c6c6187b17c6bfc4d4f2fff44ea2ed560719ebb6566a750715757947",
+    "forge": "51ba94de4dcdcb41d20f24ac004ccf2dc9d7d33bf904e708fcedc1bb66a6a40f"
+  },
+  "scope": [
+    "Complete Illuminate Stellar effect",
+    "Complete Unite Luna effect",
+    "Staff + source gem recipes, official names/icons, Instinct hints"
+  ],
+  "builds": {
+    "neo": "build/celestial-build.log; build/celestial-final-neo.log",
+    "forge": "build/celestial-forge-build.log; build/celestial-final-forge.log"
+  },
+  "static_checks": [
+    "build/celestial-neo-hooks.json",
+    "build/celestial-forge-hooks.json"
+  ],
+  "tests": "Six targeted GameTests compiled on both platforms, NOT EXECUTED. Insufficient available memory; no additional memory request or game/test server launch. Client visuals also unverified. Existing pinned Core Forge runtime getTypeName issue untouched.",
+  "artifacts": {
+    "build/libs/irons-nouveau-0.17.45-mc1.21.1-neoforge.jar": "8416e847dd07ae785f0a511b6c6eed254908ad51b9cff66cc7aaffac72b696ea",
+    "build/libs/irons-nouveau-0.17.45-sources.jar": "5372371629dda8d9490c8819f4fc9f4f9406eebb336fafba5483eff9f87fc483",
+    "forge/build/libs/irons-nouveau-0.17.45-mc1.20.1-forge.jar": "4b9c1b8497295fa499102b9bcb8dfa512aecfccbaef3197e05a36cb7e3992fe8",
+    "forge/build/libs/irons-nouveau-0.17.45-sources.jar": "d736a4608319a9255ab73664a3784f4f9d9069be3c3d3046fe8ae4a55490454e"
+  },
+  "deployed": {
+    "instance": "C:\\Users\\57991\\Desktop\\.minecraft\\versions\\1.21.1-万法归一",
+    "iron_jar": "irons-nouveau-0.17.45-mc1.21.1-neoforge.jar",
+    "iron_sha256": "8416e847dd07ae785f0a511b6c6eed254908ad51b9cff66cc7aaffac72b696ea",
+    "core_preserved_sha256": "5fb70796676265197fafb2a171214385e1433549a65a6f6ef7217fa25a2632e5",
+    "apprentice_jar": "[学徒法典] apprentice_codex-1.0.1+mc1.21.1.jar",
+    "duplicate_removed": "Identical SHA256 Apprentice 1.0.1 JAR with -mc spelling removed; +mc official copy retained.",
+    "game_running_at_copy": false
+  },
+  "published": false
+}
