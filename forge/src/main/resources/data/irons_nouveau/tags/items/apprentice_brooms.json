@@ -1,0 +1,13 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "apprenticecodex:floatmount_broom",
+      "required": false
+    },
+    {
+      "id": "apprenticecodex:hoverride_broom",
+      "required": false
+    }
+  ]
+}

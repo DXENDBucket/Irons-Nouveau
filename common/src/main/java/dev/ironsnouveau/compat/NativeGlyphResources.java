@@ -62,8 +62,10 @@ public final class NativeGlyphResources {
                 scroll.addProperty("item","apprenticecodex:explorers_cane");
             else if(id.getNamespace().equals("apprenticecodex") && id.getPath().equals("manifestation_grimoire"))
                 scroll.addProperty("item","apprenticecodex:grimoire_manifest");
-            else if(id.getNamespace().equals("apprenticecodex") && id.getPath().equals("anchor_blink"))
+            else if(id.getNamespace().equals("apprenticecodex") && java.util.Set.of("anchor_blink","edge_dancer").contains(id.getPath()))
                 scroll.addProperty("item","apprenticecodex:spell_side_edge");
+            else if(id.getNamespace().equals("apprenticecodex") && id.getPath().equals("call_broom"))
+                scroll.addProperty("tag","irons_nouveau:apprentice_brooms");
             else {scroll.addProperty("type","irons_nouveau:spell_scroll");scroll.addProperty("spell",id.toString());}
             dev.ironsnouveau.platform.NativeGlyphRecipe.populate(json,scroll,glyph.getRegistryName());
             recipes.putIfAbsent(glyph.getRegistryName(),json);

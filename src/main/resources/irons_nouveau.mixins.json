@@ -193,7 +193,11 @@
     "ApprenticeTiroMusketMixin",
     "ApprenticeSearchPlacementMixin",
     "ApprenticePocketAccess",
-    "ApprenticePocketPlacementMixin"
+    "ApprenticePocketPlacementMixin",
+    "ApprenticeEdgeMixin",
+    "ApprenticeLinearAccess",
+    "ApprenticeLinearDataAccess",
+    "ApprenticeLinearMixin"
   ],
   "client": [
     "NativeSiphonRenderingMixin",

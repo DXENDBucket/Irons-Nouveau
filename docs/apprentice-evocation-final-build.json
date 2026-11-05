@@ -1,0 +1,50 @@
+{
+  "version": "0.17.45",
+  "branch": "feature/apprentice-schools",
+  "baseCommit": "007d435",
+  "coreCommit": "a74ee1c8073a12ee38a7fa3fcf53ef3742232bcb",
+  "coreTrackedChanges": false,
+  "native": "Apprentice Codex 1.0.1 on both platforms",
+  "artifacts": [
+    {
+      "platform": "neoforge",
+      "path": "C:\\Users\\57991\\Documents\\MinecraftDev\\parallel-workspaces\\iron-apprentice-schools-20261105\\Irons-Nouveau\\build\\libs\\irons-nouveau-0.17.45-mc1.21.1-neoforge.jar",
+      "sha256": "857402047598c4d6c953a7226f1b4c9ad680bc7efc95fd17875b1452918ad7c3",
+      "checks": {
+        "platform": "neoforge",
+        "nativeHooksResourcesAndPackaging": "PASS",
+        "runtime": "NOT RUN"
+      }
+    },
+    {
+      "platform": "forge",
+      "path": "C:\\Users\\57991\\Documents\\MinecraftDev\\parallel-workspaces\\iron-apprentice-schools-20261105\\Irons-Nouveau\\forge\\build\\libs\\irons-nouveau-0.17.45-mc1.20.1-forge.jar",
+      "sha256": "c311a41661655e452ecc0bc960cacd8ed4e25fde2ad0ae4f4eecf1cc6c5b9e7e",
+      "checks": {
+        "platform": "forge",
+        "nativeHooksResourcesAndPackaging": "PASS",
+        "runtime": "NOT RUN"
+      }
+    }
+  ],
+  "builds": {
+    "neoBuild": "PASS",
+    "neoGameTestCompile": "PASS (3 new cases)",
+    "forgeReobfuscatedJar": "PASS"
+  },
+  "logs": [
+    "build/evocation-final-neo.log",
+    "build/evocation-final-package.log",
+    "forge/build/evocation-final-forge.log",
+    "forge/build/evocation-final-package.log"
+  ],
+  "gameTests": "NOT RUN",
+  "client": "NOT RUN",
+  "curseforge": "NOT UPLOADED",
+  "deployment": {
+    "path": "C:/Users/57991/Desktop/.minecraft/versions/1.21.1-万法归一/mods/irons-nouveau-0.17.45-mc1.21.1-neoforge.jar",
+    "sha256": "857402047598c4d6c953a7226f1b4c9ad680bc7efc95fd17875b1452918ad7c3",
+    "verified": true,
+    "backupCreated": false
+  }
+}

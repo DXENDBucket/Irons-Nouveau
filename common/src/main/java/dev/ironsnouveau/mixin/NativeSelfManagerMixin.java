@@ -19,8 +19,8 @@ import org.spongepowered.asm.mixin.injection.*;
 public abstract class NativeSelfManagerMixin {
     @WrapMethod(method="addCooldown")
     private void ironsNouveau$cooldown(ServerPlayer player,AbstractSpell spell,CastSource source,Operation<Void> original) {
-        if(!NativeSelfCasts.managedCooldown(spell,player)){original.call(player,spell,source);return;}
-        if(SpellLevelConfig.cooldownsEnabled())original.call(player,spell,CastSource.SPELLBOOK);
+        if(!NativeSelfCasts.managedCooldown(spell,player)&&!dev.ironsnouveau.compat.apprentice.EquipmentCooldowns.managed(spell,player)){original.call(player,spell,source);return;}
+        if(SpellLevelConfig.cooldownsEnabled()&&(!player.isCreative()||io.redspace.ironsspellbooks.config.ServerConfigs.CREATIVE_COOLDOWN.get()))original.call(player,spell,CastSource.SPELLBOOK);
     }
     @WrapOperation(method="lambda$tick$0",at=@At(value="INVOKE",target="Lio/redspace/ironsspellbooks/api/spells/AbstractSpell;onServerCastComplete(Lnet/minecraft/world/level/Level;ILnet/minecraft/world/entity/LivingEntity;Lio/redspace/ironsspellbooks/api/magic/MagicData;Z)V"))
     private void ironsNouveau$cancelUnpaid(AbstractSpell spell,Level world,int level,LivingEntity entity,MagicData data,boolean cancelled,Operation<Void> original) {

@@ -43,3 +43,5 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 
 The additional Tiro Volley, Search Beacon and Tamer's Pocket integration invokes Apprentice Codex native spawning, rendering, search and pet serialization at runtime. No upstream classes, textures or models are bundled. Scoped hooks only redirect execution geometry and preserve the original owner.
+
+Apprentice Codex evocation equipment batch: Edge Dancer, Linear Build and Call Broom are integrated through runtime references to the installed native mod. No native implementation, models or textures are redistributed. See docs/apprentice-evocation-final.md.

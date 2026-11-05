@@ -48,6 +48,8 @@ public final class RecastCooldowns {
         return (int)(((long)ticks + Math.max(1, shots) - 1) / Math.max(1, shots));
     }
     public static void add(ServerPlayer player, AbstractSpell spell, CastSource source, int shots) {
+        // Native Edge Dancer recast expiry/cancellation owns its cooldown, including the greater talisman exception.
+        if(dev.ironsnouveau.compat.apprentice.EquipmentCooldowns.edge(spell))return;
         var previous = RELEASE.get();
         RELEASE.set(new Release(player, spell, source, shots));
         try { MagicHelper.MAGIC_MANAGER.addCooldown(player, spell, source); }
@@ -58,7 +60,7 @@ public final class RecastCooldowns {
         var release = RELEASE.get();
         if (release != null && release.player() == player && release.spell() == spell && release.source() == source)
             return dev.arsconflux.api.casting.CastingTiming.cooldownTicks(player, perShot(nativeTicks, release.shots()));
-        if (player instanceof ServerPlayer server && NativeSelfCasts.managedCooldown(spell, server))
+        if (player instanceof ServerPlayer server && (NativeSelfCasts.managedCooldown(spell, server)||dev.ironsnouveau.compat.apprentice.EquipmentCooldowns.managed(spell,server)))
             return dev.arsconflux.api.casting.CastingTiming.cooldownTicks(player, nativeTicks);
         return nativeTicks;
     }
