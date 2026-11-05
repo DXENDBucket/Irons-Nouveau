@@ -180,7 +180,13 @@
     "ApprenticeBoundDurationMixin",
     "ApprenticeBoundSwordAccess",
     "ApprenticeBoundBowItemMixin",
-    "ApprenticeTrunkAccess"
+    "ApprenticeTrunkAccess",
+    "ApprenticeSilentAccess",
+    "ApprenticeLethalAccess",
+    "ApprenticeFujinAccess",
+    "ApprenticeFujinPoseMixin",
+    "ApprenticeFujinProjectileMixin",
+    "ApprenticeAssistedAimMixin"
   ],
   "client": [
     "NativeSiphonRenderingMixin",

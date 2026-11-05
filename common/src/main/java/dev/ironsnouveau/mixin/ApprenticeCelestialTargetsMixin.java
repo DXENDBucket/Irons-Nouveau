@@ -7,5 +7,5 @@ import org.spongepowered.asm.mixin.*;
 @Pseudo @Mixin(targets="jp.aquafactory.apprenticecodex.utility.CombatTools",remap=false)
 public abstract class ApprenticeCelestialTargetsMixin {
     @WrapMethod(method="isValidCombatTarget(Lnet/minecraft/world/entity/Entity;Lnet/minecraft/world/entity/Entity;)Z",remap=false)
-    private static boolean ironsNouveau$target(Entity target,Entity owner,Operation<Boolean> original){return CelestialOrigin.allowed(target)&&original.call(target,owner);}
+    private static boolean ironsNouveau$target(Entity target,Entity owner,Operation<Boolean> original){return dev.ironsnouveau.compat.apprentice.GunBinding.allowed(target)&&CelestialOrigin.allowed(target)&&original.call(target,owner);}
 }

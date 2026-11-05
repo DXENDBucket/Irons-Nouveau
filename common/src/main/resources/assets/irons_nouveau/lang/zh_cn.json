@@ -367,5 +367,8 @@
   "irons_nouveau.apprentice.auto_turret": "在命中位置的支撑面上安放自动炮塔。炮塔会瞄准附近敌人并消耗弹药；主人可右键耗蓝补弹，耗尽弹药后会在短暂延迟后消失。",
   "irons_nouveau.apprentice.companion_trunk": "为自身或友军玩家唤出原生随行宝箱。再次施放可收回空箱；装有物品时会尝试召回远处的宝箱，不会强行清除其中的物品。",
   "irons_nouveau.apprentice.bound_sword": "为自身或友军玩家召唤临时单手剑，暂存原主手物品。保留原生双持兼容和回收规则；延长时效可延长武器存在时间。",
-  "irons_nouveau.apprentice.bound_bow": "为自身或友军玩家召唤临时战弓，暂存原主手物品。保留原生弹药与附魔；无箭时由持弓者耗蓝造箭。延长时效可延长武器存在时间。"
+  "irons_nouveau.apprentice.bound_bow": "为自身或友军玩家召唤临时战弓，暂存原主手物品。保留原生弹药与附魔；无箭时由持弓者耗蓝造箭。延长时效可延长武器存在时间。",
+  "irons_nouveau.apprentice.silent_assassin": "从自身、友军或命中位置发射静默狙击。保留原生爆头加伤；爆头命中几乎满血的目标时伤害更高，若因此击杀，还会压制附近生物的警觉。",
+  "irons_nouveau.apprentice.lethal_assault": "从自身、友军或命中位置召出步枪，短时间内连续射击三次。每一发都会重新瞄准当前方向，保留原生曳光、后坐和命中效果。",
+  "irons_nouveau.apprentice.fujin": "从自身、友军或命中位置连续挥出风刃，持续消耗魔力。实体执行时跟随受术者朝向；风刃保留原生宽幅判定、遮挡与消散效果。延长时效可延长持续时间。"
 }

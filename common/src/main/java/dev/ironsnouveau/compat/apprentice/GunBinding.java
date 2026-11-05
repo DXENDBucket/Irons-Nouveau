@@ -20,6 +20,9 @@ public final class GunBinding {
         this.ctx=ctx;this.anchor=anchor;this.kind=kind;this.session=session;this.weapon=weapon;nextPayment=ctx.world().getGameTime()+10;
     }
     public static GunBinding current(){return CURRENT.get();}
+    public static boolean allowed(Entity target){
+        var b=CURRENT.get();return b==null||target!=b.anchor.entity()&&!dev.arsconflux.api.targeting.Allies.areAllies(b.ctx.caster(),target);
+    }
     public float yaw(){var d=anchor.sample().direction();return (float)Math.toDegrees(Math.atan2(-d.x,d.z));}
     public float pitch(){var d=anchor.sample().direction();return (float)-Math.toDegrees(Math.atan2(d.y,d.horizontalDistance()));}
     public Vec3 standby(){

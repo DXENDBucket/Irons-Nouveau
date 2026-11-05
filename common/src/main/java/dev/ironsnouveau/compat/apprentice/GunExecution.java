@@ -10,6 +10,9 @@ import jp.aquafactory.apprenticecodex.spell.breachingenemy.BreachingEnemyShotgun
 import jp.aquafactory.apprenticecodex.spell.bulletstream.BulletStreamMinigunEntity;
 import jp.aquafactory.apprenticecodex.spell.dualacrobat.DualAcrobatSmgEntity;
 import jp.aquafactory.apprenticecodex.utility.*;
+import jp.aquafactory.apprenticecodex.spell.silentassassin.*;
+import jp.aquafactory.apprenticecodex.spell.lethalassault.LethalAssaultRifleEntity;
+import jp.aquafactory.apprenticecodex.spell.fujin.FujinKatanaEntity;
 public final class GunExecution implements CastExecution {
     private final Resolution ctx;private final ExecutionAnchor anchor;private final GunKind kind;private final boolean single;private final int shots;
     private SummonWeaponEntity weapon;private GunBinding binding;private int age,fired;
@@ -23,6 +26,9 @@ public final class GunExecution implements CastExecution {
             case SHOTGUN->{var gun=new BreachingEnemyShotgunEntity(EntityRegistry.BREACHING_ENEMY_SHOTGUN.get(),world,owner);gun.setDamage(damage);gun.setRange(8);gun.setCount(12);weapon=gun;}
             case MINIGUN->{var gun=new BulletStreamMinigunEntity(EntityRegistry.BULLET_STREAM_MINIGUN.get(),world,owner);gun.setDamage(damage);gun.setSpellLevel(0);gun.setRange(32);gun.setSpinUpDelayTick(40);weapon=gun;}
             case DUAL->{var gun=new DualAcrobatSmgEntity(EntityRegistry.DUAL_ACROBAT_SMG.get(),world,owner);gun.setDamage(damage);gun.setRange(16);weapon=gun;}
+            case SILENT->{weapon=new SilentAssassinRifleEntity(EntityRegistry.SILENT_ASSASSIN_RIFLE.get(),world,ctx.caster());}
+            case LETHAL->{var gun=new LethalAssaultRifleEntity(EntityRegistry.LETHAL_ASSAULT_RIFLE.get(),world,owner);gun.startFiring(damage);weapon=gun;}
+            case FUJIN->{var blade=new FujinKatanaEntity(EntityRegistry.FUJIN_KATANA.get(),world,owner);blade.setDamage(damage);blade.setProjectileRange(10);weapon=blade;}
             default->throw new IllegalArgumentException(kind.name());
         }
         binding=new GunBinding(ctx,anchor,kind,s,weapon);((NativeGunState)weapon).ironsNouveau$gun(binding);
@@ -34,6 +40,11 @@ public final class GunExecution implements CastExecution {
     }
     public boolean tick(CastSession s){
         if(weapon==null||weapon.isRemoved()||!anchor.valid(ctx.world(),s.context()))return true;++age;
+        if(kind==GunKind.SILENT&&fired==0){
+            // Conflux already completed the native chant before this effect began. Fire once;
+            // replaying onCastTick here would add a second, unscaled preparation delay.
+            binding.run(()->((SilentAssassin)ctx.spell()).onCastCompleteWithWeapon(ctx.world(),ctx.level(),ctx.caster(),new io.redspace.ironsspellbooks.api.magic.MagicData(),false,(SilentAssassinRifleEntity)weapon));fired=1;
+        }
         if(kind==GunKind.QUICK&&fired<shots&&age>=10&&(age-10)%5==0){binding.run(()->((QuickArmsHandgunEntity)weapon).fire(ctx.world(),kind.damage(ctx)));++fired;}
         if(kind==GunKind.RIFLE&&!single&&fired<shots)binding.run(()->{
             var gun=(CommenceFireRifleEntity)weapon;var result=SummonedFirearmTools.resolveAssistedAim(ctx.damageOwner(),64,e->CombatTools.isValidCombatTarget(e,ctx.damageOwner()));

@@ -9,6 +9,9 @@ import org.spongepowered.asm.mixin.injection.callback.CallbackInfoReturnable;
 import com.llamalad7.mixinextras.injector.wrapmethod.WrapMethod;
 import com.llamalad7.mixinextras.injector.wrapoperation.Operation;
 @Pseudo @Mixin(targets={
+ "jp.aquafactory.apprenticecodex.spell.silentassassin.SilentAssassinRifleEntity",
+ "jp.aquafactory.apprenticecodex.spell.lethalassault.LethalAssaultRifleEntity",
+ "jp.aquafactory.apprenticecodex.spell.fujin.FujinKatanaEntity",
  "jp.aquafactory.apprenticecodex.spell.quickarms.QuickArmsHandgunEntity",
  "jp.aquafactory.apprenticecodex.spell.commencefire.CommenceFireRifleEntity",
  "jp.aquafactory.apprenticecodex.spell.breachingenemy.BreachingEnemyShotgunEntity",

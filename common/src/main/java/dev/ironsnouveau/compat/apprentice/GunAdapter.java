@@ -19,7 +19,7 @@ public final class GunAdapter implements LocationSpellAdapter {
         if(anchor==null)return false;
         int shots=single?1:kind.shots(ctx.spell(),ctx.level(),ctx.caster());
         int duration=kind.continuous()?EffectResources.ticks(ctx.spell().getCastTime(ctx.level())*ctx.duration()):switch(kind){
-            case QUICK->shots*5+8;case RIFLE->(single?0:shots*10)+10;case SHOTGUN->16;default->240;};
+            case QUICK->shots*5+8;case RIFLE->(single?0:shots*10)+10;case SHOTGUN->16;case SILENT->14;case LETHAL->22;default->240;};
         var frame=ctx.withTarget(hit).context().withExecutor(anchor.entity());
         var plan=new CastPlan(ctx.definition().glyphId(),ctx.definition().spellId(),ctx.level(),(float)ctx.power(),new CastModifiers(0,1),duration);
         // BridgeGlyph reserves startup once; the session only charges explicit later activations.
