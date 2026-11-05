@@ -13,7 +13,7 @@
 | 法术 | ID | 状态 |
 | --- | --- | --- |
 | 彼岸之花 | `apprenticecodex:higanbana` | 原地四连斩/吸血已接入；Neo 定向测试通过，Forge 编译通过；待客户端验证 |
-| 迷雾形态 | `apprenticecodex:mist_form` | 待手动适配 |
+| 迷雾形态 | `apprenticecodex:mist_form` | 自身/友军原生状态，NPC 缓降、踏水、穿隙与隐藏渲染已接入；Neo 定向测试通过，Forge 编译通过 |
 | 血之烙印 | `apprenticecodex:blood_brand` | 原生苦无/挂印/死亡爆发已接入；Neo 定向测试通过，Forge 编译通过；待边界与客户端验证 |
 | 鲜血之箭 | `apprenticecodex:bloody_arrow` | 已接入原生弹体替换；Neo 3 项定向测试通过，Forge 编译通过；待补边界与客户端验证 |
 
@@ -179,3 +179,11 @@
 - EffectResources 接纳显式手动适配的 Apprentice 原生载荷，负责所有者失效、权限和最长存活期清理；本能力一次付费。未安装学徒法典时不注册空壳。
 - Neo 五项测试实际通过，其中新增验证友军头部朝向、敌方执行失败不扣费、原地停留、四连斩初值、原生伤害/吸血和自然清理。Forge 主代码及测试代码编译通过。方块执行与客户端画面尚未人工验证。
 - 实例未部署，CF 未发布，版本号未递增。本分支为学校批次开发中的检查点。
+
+## Blood completion checkpoint (2026-11-05)
+
+All four Blood entries now have manual adapters and Instinct hints. Mist Form uses native duration/power, attributes, jump bonus, vulnerability and attack cancellation. Native player events remain unchanged; non-player recipients additionally use the same falling/fluid rules and passable-block tags/config. Non-player rendering is hidden while the native effect exists, without persisting an invisibility flag. Position-only and hostile targets fail without charge. Existing generic native-scroll recipe/icon paths remain in use.
+
+Validation: NeoForge six Blood GameTests passed (including mist ally/hostile payment, slow fall, water stance, sneaking and native attack cancellation); optional-dependency-absent smoke passed. Forge compile/test compile/reobfuscated JAR passed and Mist fluid hook maps to `m_203441_` in the packaged refmap. Forge runtime could not reach tests: the pinned Core's `ProjectileGlyphTypeMixin` expects `AbstractAugment.getTypeName`, missing in the isolated Ars 4.12.7 environment. Core was not modified. This is not a Forge runtime pass.
+
+Remaining verification: client visual/manual checks (particularly non-player mist visibility and collision), broader projectile cancellation/NEG combinations. No shared instance deployment or publication. The NPC movement adaptation retains upstream MIT attribution in THIRD_PARTY_NOTICES.md.

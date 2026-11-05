@@ -30,6 +30,34 @@ public final class ApprenticeBloodCases {
         var ctx=new SpellContext(h.getLevel(),spell,caster,source,ItemStack.EMPTY);
         CastContexts.bind(ctx,CastContext.of(ctx,null,account(balance)));return ctx;
     }
+    public static void mist(GameTestHelper h) {
+        var caster=cow(h,1,1);var actor=cow(h,5,5);var enemy=cow(h,7,5);
+        var board=h.getLevel().getScoreboard();var team=board.addPlayerTeam("mist"+caster.getId());
+        board.addPlayerToTeam(caster.getStringUUID(),team);board.addPlayerToTeam(actor.getStringUUID(),team);
+        var mana=new AtomicInteger(10000);var glyph=(BridgeGlyph)part("mist_form");
+        var cast=context(h,caster,new Spell(MethodTouch.INSTANCE,glyph),mana);
+        var stats=new SpellStats.Builder().build();var resolver=new SpellResolver(cast);
+        glyph.onResolve(new EntityHitResult(enemy),h.getLevel(),caster,stats,cast,resolver);
+        h.assertTrue(mana.get()==10000,"Hostile Mist target fails without spending");
+        glyph.onResolve(new EntityHitResult(actor),h.getLevel(),caster,stats,cast,resolver);
+        h.assertTrue(dev.ironsnouveau.compat.apprentice.MistActors.active(actor),"Native mist effect applies to ally");
+        h.assertTrue(mana.get()<10000,"Successful mist spends mana");
+        h.assertTrue(!dev.arsconflux.api.glyph.GlyphAbilities.get(glyph).isEmpty(),"Mist AI hints exist");
+        actor.setOnGround(false);actor.setDeltaMovement(0,-1,0);actor.fallDistance=20;
+        dev.ironsnouveau.compat.apprentice.MistActors.tick(actor);
+        h.assertTrue(actor.getDeltaMovement().y>=-.081 && actor.fallDistance==0,"NPC mist falls slowly");
+        var water=actor.blockPosition().above(3);h.getLevel().setBlockAndUpdate(water,net.minecraft.world.level.block.Blocks.WATER.defaultBlockState());
+        actor.setPos(water.getX()+.5,water.getY()+1.02,water.getZ()+.5);
+        actor.setDeltaMovement(0,-.1,0);
+        dev.ironsnouveau.compat.apprentice.MistActors.tick(actor);
+        h.assertTrue(actor.onGround() && actor.getDeltaMovement().y==0,"NPC mist stands on water");
+        actor.setShiftKeyDown(true);
+        h.assertTrue(!dev.ironsnouveau.compat.apprentice.MistActors.canStand(actor),"Sneaking permits sinking");
+        actor.setShiftKeyDown(false);
+        enemy.hurt(h.getLevel().damageSources().mobAttack(actor),1);
+        h.assertTrue(!dev.ironsnouveau.compat.apprentice.MistActors.active(actor),"Native successful attack removes mist");
+        h.succeed();
+    }
     public static void registration(GameTestHelper h) {
         var glyph = part("bloody_arrow");
         h.assertTrue(glyph instanceof NativeFormAugment, "Blood arrow replaces projectile, not self fallback");

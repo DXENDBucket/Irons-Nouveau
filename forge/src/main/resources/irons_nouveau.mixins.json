@@ -76,7 +76,11 @@
     "ApprenticeBloodBrandStateMixin",
     "ApprenticeBloodBrandSnapshotMixin",
     "ApprenticeBloodBrandBurstMixin",
-    "ApprenticeHiganbanaAccess"
+    "ApprenticeHiganbanaAccess",
+    "ApprenticeMistAccess",
+    "ApprenticeMistCollisionMixin",
+    "ApprenticeMistRestrictionMixin",
+    "ApprenticeMistFluidMixin"
   ],
   "client": [
     "NativeCastingMovementMixin",
