@@ -62,7 +62,7 @@ public final class CastSession {
         this.mana = mana;
         delegate.account(mana == null ? null : mana.account());
         var glyph=com.hollingsworth.arsnouveau.api.registry.GlyphRegistry.getSpellPart(plan.glyphId());
-        int cost=glyph instanceof dev.ironsnouveau.glyph.NativeFormAugment form?form.adapter().manaCost(SpellRegistry.getSpell(plan.spellId()),plan.spellLevel(),caster()):Math.max(0,SpellRegistry.getSpell(plan.spellId()).getManaCost(plan.spellLevel()));
+        int cost=glyph instanceof dev.ironsnouveau.glyph.NativeFormAugment form?form.adapter().manaCost(SpellRegistry.getSpell(plan.spellId()),plan.spellLevel(),caster()):glyph instanceof dev.ironsnouveau.glyph.BridgeGlyph effect?effect.definition().adapter().manaCost(SpellRegistry.getSpell(plan.spellId()),plan.spellLevel(),caster()):Math.max(0,SpellRegistry.getSpell(plan.spellId()).getManaCost(plan.spellLevel()));
         delegate.billing(mana == null ? TriggerPayment.FREE : action -> mana.triggerAmount(cost,action), repeatPayments);
         return this;
     }

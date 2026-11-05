@@ -32,7 +32,7 @@ public abstract class AbstractBridgeGlyph extends AbstractEffect implements dev.
         if(definition.adapter() instanceof NativeSelfAdapter)compatibleAugments.removeIf(a->
                 !dev.arsconflux.api.glyph.AugmentEquivalence.matches(a,AugmentAmplify.INSTANCE)
                 &&!dev.arsconflux.api.glyph.AugmentEquivalence.matches(a,AugmentDampen.INSTANCE));
-        if(definition.spellId().getNamespace().equals("apprenticecodex") && java.util.Set.of("frost_rune","inscribe_ice","catch_flame","combustion_jet","thermal_process","thermal_slice","shock","shiden","sky_edge").contains(definition.spellId().getPath()))
+        if(definition.spellId().getNamespace().equals("apprenticecodex") && java.util.Set.of("frost_rune","inscribe_ice","catch_flame","combustion_jet","thermal_process","thermal_slice","shock","shiden","sky_edge","quick_arms","commence_fire","breaching_enemy","bullet_stream","dual_acrobat").contains(definition.spellId().getPath()))
             compatibleAugments.removeIf(a->dev.arsconflux.api.glyph.AugmentEquivalence.matches(a,AugmentAOE.INSTANCE));
         spellSchools.add(definition.school());
         definition.school().addSpellPart(this);
@@ -47,10 +47,12 @@ public abstract class AbstractBridgeGlyph extends AbstractEffect implements dev.
     @Override public boolean isEnabled() { return super.isEnabled()&&(definition==null||!nativeSelf()||dev.ironsnouveau.config.SpellLevelConfig.nativeSelfEnabled()); }
     @Override public String getLocalizationKey() {
         if(definition==null||definition.spellId().getNamespace().equals("irons_spellbooks"))return super.getLocalizationKey();
+        if(definition.spellId().getNamespace().equals("apprenticecodex")&&definition.glyphId().getPath().endsWith("_shot"))return "irons_nouveau.apprentice."+definition.spellId().getPath()+".shot.name";
         var spell=SpellRegistry.getSpell(definition.spellId());
         return spell==SpellRegistry.none()?"spell."+definition.spellId().getNamespace()+"."+definition.spellId().getPath():spell.getComponentId();
     }
     @Override public net.minecraft.network.chat.Component getBookDescLang() {
+        if(definition!=null&&definition.spellId().getNamespace().equals("apprenticecodex")&&definition.glyphId().getPath().endsWith("_shot"))return net.minecraft.network.chat.Component.translatable("irons_nouveau.apprentice."+definition.spellId().getPath()+".shot.description");
         if(definition!=null && dev.ironsnouveau.compat.apprentice.ApprenticeManualCatalog.owns(definition.spellId()))
             return net.minecraft.network.chat.Component.translatable("irons_nouveau.apprentice."+definition.spellId().getPath());
         if(definition!=null&&dev.ironsnouveau.compat.wind.WindManualCatalog.owns(definition.spellId()))
@@ -64,7 +66,7 @@ public abstract class AbstractBridgeGlyph extends AbstractEffect implements dev.
             int level = dev.ironsnouveau.casting.SpellLevels.resolve(caster, definition.spellId(), augments);
             if(nativeSelf()&&io.redspace.ironsspellbooks.api.magic.MagicData.getPlayerMagicData(caster).getPlayerRecasts().hasRecastForSpell(definition.spellId().toString()))
                 return new dev.arsconflux.api.resource.ResourceCharge(TriggerMana.of(context,caster).account(),0);
-            return TriggerMana.of(context, caster).charge(definition.spellId(), level);
+            return new dev.arsconflux.api.resource.ResourceCharge(TriggerMana.of(context,caster).account(),definition.adapter().manaCost(SpellRegistry.getSpell(definition.spellId()),level,caster));
         });
     }
     @Override public int getDefaultManaCost() { return 0; }
@@ -111,7 +113,7 @@ public abstract class AbstractBridgeGlyph extends AbstractEffect implements dev.
         var resolution = new Resolution(server, frame, spell, definition, stats);
         if (!permitted(frame.caster(), resolution.level(), GlyphAccessEvent.Action.RESOLVE)) return;
         boolean applied = CastContexts.scoped(frame, () -> nativeSelf()?apply(resolution,hit)
-                :mana.trigger(definition.spellId(), resolution.level(), () -> apply(resolution, hit)));
+                :mana.triggerAmount(definition.adapter().manaCost(spell,resolution.level(),resolution.caster()), () -> apply(resolution, hit)));
         boolean nativeWindAction=dev.ironsnouveau.compat.wind.WindManualCatalog.owns(definition.spellId())
                 &&!java.util.Set.of("tornado","almighty_push").contains(definition.spellId().getPath());
         if (applied&&!nativeSelf()&&!nativeWindAction) spell.getCastFinishSound().ifPresent(sound -> server.playSound(null,

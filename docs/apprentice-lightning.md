@@ -1,6 +1,6 @@
 # Apprentice Codex 雷电系：首批四种
 
-基线：学徒法典官方 Neo/Forge 1.0.1 发行包，Iron & Nouveau 0.17.45，固定 Conflux `a74ee1c8073a12ee38a7fa3fcf53ef3742232bcb`。本批只处理下列四种原生法术；其余七种雷电法术仍待手动适配。
+基线：学徒法典官方 Neo/Forge 1.0.1 发行包，Iron & Nouveau 0.17.45，固定 Conflux `a74ee1c8073a12ee38a7fa3fcf53ef3742232bcb`。本批只处理下列四种原生法术；其余七种雷电法术后续已接入，见 [枪械与炮台](apprentice-guns.md)。本页保留首批实现记录。
 
 ## 五种魔符表达
 

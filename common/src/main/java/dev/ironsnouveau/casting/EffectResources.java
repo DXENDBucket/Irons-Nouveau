@@ -114,6 +114,14 @@ public final class EffectResources {
         if (spawned) entity.getPersistentData().getCompound(KEY).putBoolean("one_shot", true);
         return spawned;
     }
+    public static boolean managed(Entity entity,ResourceLocation spell){return managed(entity)&&spell.toString().equals(entity.getPersistentData().getCompound(KEY).getString("spell"));}
+    /** Restore the same payment account for native devices, including after a chunk reload. */
+    public static dev.arsconflux.api.resource.ResourceAccount account(Entity entity){
+        if(!(entity.level() instanceof ServerLevel world))return null;
+        var tag=entity.getPersistentData().getCompound(KEY);
+        var owner=tag.hasUUID("owner")?world.getEntity(tag.getUUID("owner")):null;
+        return owner instanceof LivingEntity caster&&caster.isAlive()?ACCOUNTS.computeIfAbsent(entity,e->TriggerMana.of(null,caster)).account():null;
+    }
     public static boolean managed(Entity entity) { return entity.getPersistentData().contains(KEY); }
     public static boolean paidChildren(Resolution ctx, int ticks, BooleanSupplier action) {
         boolean previous = PAID_CHILDREN.get(); PAID_CHILDREN.set(true);

@@ -38,7 +38,7 @@ public final class RecastCooldowns {
                 if (spell == SpellRegistry.none()) continue;
                 int level = SpellLevels.resolve(caster, id, recipe.getAugments(action, caster));
                 // Shared native cooldown: retain the longest per-shot duration across occurrences.
-                result.merge(spell, part instanceof dev.ironsnouveau.glyph.NativeFormAugment form?form.adapter().cooldownShots(spell,level,caster):shots(spell, level, caster), Math::min);
+                result.merge(spell, part instanceof dev.ironsnouveau.glyph.NativeFormAugment form?form.adapter().cooldownShots(spell,level,caster):part instanceof dev.ironsnouveau.glyph.BridgeGlyph glyph?glyph.definition().adapter().cooldownShots(spell,level,caster):shots(spell, level, caster), Math::min);
             }
         }
         return result;

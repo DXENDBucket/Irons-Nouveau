@@ -42,14 +42,14 @@
 | 法术 | ID | 状态 |
 | --- | --- | --- |
 | 天穹之刃 | `apprenticecodex:sky_edge` | 已手动接入，见 [雷电首批适配](apprentice-lightning.md) |
-| 开火指令 | `apprenticecodex:commence_fire` | 待手动适配 |
-| 速射魔枪 | `apprenticecodex:quick_arms` | 待手动适配 |
-| 破敌霰弹 | `apprenticecodex:breaching_enemy` | 待手动适配 |
-| 弹幕洪流 | `apprenticecodex:bullet_stream` | 待手动适配 |
-| 飞弹发射器 | `apprenticecodex:fly_swatter` | 待手动适配 |
+| 开火指令 | `apprenticecodex:commence_fire` | 已手动接入，见 [枪械与炮台](apprentice-guns.md) |
+| 速射魔枪 | `apprenticecodex:quick_arms` | 已手动接入，见 [枪械与炮台](apprentice-guns.md) |
+| 破敌霰弹 | `apprenticecodex:breaching_enemy` | 已手动接入，见 [枪械与炮台](apprentice-guns.md) |
+| 弹幕洪流 | `apprenticecodex:bullet_stream` | 已手动接入，见 [枪械与炮台](apprentice-guns.md) |
+| 飞弹发射器 | `apprenticecodex:fly_swatter` | 已手动接入，见 [枪械与炮台](apprentice-guns.md) |
 | 雷霆冲击 | `apprenticecodex:shock` | 已手动接入，见 [雷电首批适配](apprentice-lightning.md) |
-| 双枪杂技 | `apprenticecodex:dual_acrobat` | 待手动适配 |
-| 领域监视者 | `apprenticecodex:field_overseer` | 待手动适配 |
+| 双枪杂技 | `apprenticecodex:dual_acrobat` | 已手动接入，见 [枪械与炮台](apprentice-guns.md) |
+| 领域监视者 | `apprenticecodex:field_overseer` | 已手动接入，见 [枪械与炮台](apprentice-guns.md) |
 | 紫电 | `apprenticecodex:shiden` | 已手动接入，见 [雷电首批适配](apprentice-lightning.md) |
 | 雷电箭 | `apprenticecodex:lightning_arrow` | 已手动接入，见 [雷电首批适配](apprentice-lightning.md) |
 

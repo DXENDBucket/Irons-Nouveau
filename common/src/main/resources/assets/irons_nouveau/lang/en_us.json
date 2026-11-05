@@ -313,5 +313,16 @@
   "irons_nouveau.apprentice.shiden": "Draws a blade at yourself, an ally or a selected position. Retains native reduced damage through blocks.",
   "irons_nouveau.apprentice.sky_edge": "Creates several blades around yourself, an ally or a selected position. After a brief delay, they fly toward the forward target.",
   "irons_nouveau.apprentice.sky_edge.projectile.name": "Sky Edge: Blade",
-  "irons_nouveau.apprentice.sky_edge.projectile.description": "Replaces a projectile with one Sky Edge blade. Mana, wind-up and cooldown default to a share of the native volley."
+  "irons_nouveau.apprentice.sky_edge.projectile.description": "Replaces a projectile with one Sky Edge blade. Mana, wind-up and cooldown default to a share of the native volley.",
+  "irons_nouveau.apprentice.quick_arms": "Summons a handgun at yourself, an ally or a position and fires a complete native shot sequence, retaining tracers and recoil.",
+  "irons_nouveau.apprentice.quick_arms.shot.name": "Quick Arms: Shot",
+  "irons_nouveau.apprentice.quick_arms.shot.description": "Summons a handgun and fires once. Mana, wind-up and cooldown default to a share of the native total shots.",
+  "irons_nouveau.apprentice.commence_fire": "Summons a rifle at yourself, an ally or a position and repeatedly aims and fires, retaining native headshot damage.",
+  "irons_nouveau.apprentice.commence_fire.shot.name": "Commence Fire: Shot",
+  "irons_nouveau.apprentice.commence_fire.shot.description": "Summons a rifle and fires once with native headshot detection. Mana, wind-up and cooldown default to a share of the native shots.",
+  "irons_nouveau.apprentice.breaching_enemy": "Fires a native shotgun from yourself, an ally or a position. Pellets hitting the same target combine their damage and knockback.",
+  "irons_nouveau.apprentice.bullet_stream": "Channels a native minigun from yourself, an ally or a fixed position, retaining spin-up, firing and spin-down. Consumes mana over time; stops when mana runs out.",
+  "irons_nouveau.apprentice.dual_acrobat": "Summons dual guns at yourself, an ally or a fixed position. After startup they fire alternating shots, consuming mana over time.",
+  "irons_nouveau.apprentice.fly_swatter": "Locks onto the selected enemy and releases a native homing missile salvo. Self, ally and position execution seek an enemy in the execution direction. Area augments distribute locks nearby and increase blast radius.",
+  "irons_nouveau.apprentice.field_overseer": "Places a native lightning turret. Retains its internal mana store and replenishes it from its nearby owner through the selected mana pool."
 }

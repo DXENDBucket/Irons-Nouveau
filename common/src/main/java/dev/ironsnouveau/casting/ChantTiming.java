@@ -37,6 +37,7 @@ public final class ChantTiming {
             int level = SpellLevels.resolve(caster, id, recipe.getAugments(action, caster));
             int ticks = Math.max(0, nativeSpell.getEffectiveCastTime(level, caster));
             if(part instanceof NativeFormAugment form)ticks=form.adapter().chantTicks(nativeSpell,level,caster,ticks);
+            else if(part instanceof BridgeGlyph glyph)ticks=glyph.definition().adapter().chantTicks(nativeSpell,level,caster,ticks);
             result.add(ticks);
         }
         return java.util.List.copyOf(result);

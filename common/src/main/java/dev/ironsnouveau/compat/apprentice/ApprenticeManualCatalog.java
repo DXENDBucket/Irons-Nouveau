@@ -9,12 +9,19 @@ import net.minecraft.resources.ResourceLocation;
 /** Only explicitly implemented adapters intercept the generic fallback. Native types load lazily. */
 public final class ApprenticeManualCatalog {
     public static boolean owns(ResourceLocation id) {
-        return id != null && id.getNamespace().equals("apprenticecodex") && java.util.Set.of("bloody_arrow", "blood_brand", "higanbana", "mist_form", "frost_rune", "inscribe_ice", "totem_of_permafrost", "lunar_aim", "magic_spear", "artisan_smash", "thermal_process", "thermal_slice", "catch_flame", "combustion_jet", "lightning_arrow", "shock", "shiden", "sky_edge").contains(id.getPath());
+        return id != null && id.getNamespace().equals("apprenticecodex") && java.util.Set.of("bloody_arrow", "blood_brand", "higanbana", "mist_form", "frost_rune", "inscribe_ice", "totem_of_permafrost", "lunar_aim", "magic_spear", "artisan_smash", "thermal_process", "thermal_slice", "catch_flame", "combustion_jet", "lightning_arrow", "shock", "shiden", "sky_edge", "quick_arms", "commence_fire", "breaching_enemy", "bullet_stream", "dual_acrobat", "fly_swatter", "field_overseer").contains(id.getPath());
     }
     public static AbstractSpellPart register(ResourceLocation id) {
         return owns(id) ? Loaded.register(id) : null;
     }
     private static final class Loaded {
+        static AbstractSpellPart guns(ResourceLocation id){
+            if(id.getPath().equals("field_overseer"))return GlyphCatalog.addManual(new dev.ironsnouveau.api.GlyphDefinition(NativeSpellIndex.glyphId(id),id,id.getPath(),1,0,SpellTier.ONE,SpellSchools.ELEMENTAL_AIR,false,true,new FieldOverseerAdapter()));
+            if(id.getPath().equals("fly_swatter"))return GlyphCatalog.addManual(new dev.ironsnouveau.api.GlyphDefinition(NativeSpellIndex.glyphId(id),id,id.getPath(),1,0,SpellTier.ONE,SpellSchools.ELEMENTAL_AIR,true,false,new MissileSalvoAdapter()));
+            var kind=java.util.Arrays.stream(GunKind.values()).filter(k->k.id.equals(id.getPath())).findFirst().orElseThrow();
+            if(kind==GunKind.QUICK||kind==GunKind.RIFLE)GlyphCatalog.addManual(new dev.ironsnouveau.api.GlyphDefinition(dev.ironsnouveau.platform.Locations.id("irons_nouveau","glyph_native/apprenticecodex/"+id.getPath()+"_shot"),id,id.getPath(),1,0,SpellTier.ONE,SpellSchools.ELEMENTAL_AIR,false,false,new GunAdapter(kind,true)));
+            return GlyphCatalog.addManual(new dev.ironsnouveau.api.GlyphDefinition(NativeSpellIndex.glyphId(id),id,id.getPath(),1,0,SpellTier.ONE,SpellSchools.ELEMENTAL_AIR,false,kind.continuous(),new GunAdapter(kind,false)));
+        }
         static AbstractSpellPart lightning(ResourceLocation id){
             boolean arrow=id.getPath().equals("lightning_arrow");
             if(arrow||id.getPath().equals("sky_edge")){
@@ -40,6 +47,7 @@ public final class ApprenticeManualCatalog {
             return GlyphCatalog.addManual(new dev.ironsnouveau.api.GlyphDefinition(NativeSpellIndex.glyphId(id),id,id.getPath(),1,0,SpellTier.ONE,SpellSchools.ELEMENTAL_FIRE,id.getPath().equals("catch_flame"),java.util.Set.of("thermal_process","combustion_jet").contains(id.getPath()),adapter));
         }
         static AbstractSpellPart register(ResourceLocation id) {
+            if(java.util.Set.of("quick_arms","commence_fire","breaching_enemy","bullet_stream","dual_acrobat","fly_swatter","field_overseer").contains(id.getPath()))return guns(id);
             if(java.util.Set.of("lightning_arrow","shock","shiden","sky_edge").contains(id.getPath()))return lightning(id);
             if(java.util.Set.of("magic_spear","artisan_smash","thermal_process","thermal_slice","catch_flame","combustion_jet").contains(id.getPath()))return fire(id);
             dev.ironsnouveau.api.LocationSpellAdapter ice = switch(id.getPath()) {

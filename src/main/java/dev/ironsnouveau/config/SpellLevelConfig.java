@@ -29,7 +29,7 @@ public final class SpellLevelConfig {
     private static List<? extends String> cachedEntries = List.of();
     private static Map<ResourceLocation, Integer> cachedLevels = Map.of();
 
-    public static final ModConfigSpec.IntValue ICE_SHOT_MANA_DIVISOR,ICE_SHOT_CHANT_DIVISOR,ICE_SHOT_COOLDOWN_DIVISOR,SKY_SHOT_MANA_DIVISOR,SKY_SHOT_CHANT_DIVISOR,SKY_SHOT_COOLDOWN_DIVISOR;
+    public static final ModConfigSpec.IntValue ICE_SHOT_MANA_DIVISOR,ICE_SHOT_CHANT_DIVISOR,ICE_SHOT_COOLDOWN_DIVISOR,SKY_SHOT_MANA_DIVISOR,SKY_SHOT_CHANT_DIVISOR,SKY_SHOT_COOLDOWN_DIVISOR,GUN_SHOT_MANA_DIVISOR,GUN_SHOT_CHANT_DIVISOR,GUN_SHOT_COOLDOWN_DIVISOR;
     static {
         var builder = new ModConfigSpec.Builder();
         builder.comment("Iron spell base levels used by Ars glyphs. Amplify/Dampen apply after this policy.").push("spell_levels");
@@ -84,6 +84,9 @@ public final class SpellLevelConfig {
         SKY_SHOT_MANA_DIVISOR=builder.comment("Sky Edge single-sword glyph only: 0 divides by native volley count at this level; 1 keeps full native cost.").defineInRange("sky_edge_mana_divisor",0,0,1000);
         SKY_SHOT_CHANT_DIVISOR=builder.comment("Sky Edge single sword: 0 divides native wind-up by volley count; 1 keeps full wind-up.").defineInRange("sky_edge_chant_divisor",0,0,1000);
         SKY_SHOT_COOLDOWN_DIVISOR=builder.comment("Sky Edge single sword: 0 divides cooldown by volley count; 1 keeps full cooldown. Full volley and single sword share the native cooldown.").defineInRange("sky_edge_cooldown_divisor",0,0,1000);
+        GUN_SHOT_MANA_DIVISOR=builder.comment("Quick Arms and Commence Fire single-shot effects: 0 uses native total shot count; 1 retains full cost.").defineInRange("gun_mana_divisor",0,0,1000);
+        GUN_SHOT_CHANT_DIVISOR=builder.comment("0 divides the single-shot wind-up by native total shot count; 1 retains full wind-up.").defineInRange("gun_chant_divisor",0,0,1000);
+        GUN_SHOT_COOLDOWN_DIVISOR=builder.comment("0 divides the single-shot cooldown by native total shot count; full volleys share the same cooldown.").defineInRange("gun_cooldown_divisor",0,0,1000);
         builder.pop();
         builder.push("mana");
         USE_IRON_MANA = builder.comment("Pay player Iron glyph trigger costs from Iron's native mana pool. Enabled by default.",

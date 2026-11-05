@@ -313,5 +313,16 @@
   "irons_nouveau.apprentice.shiden": "令自身或友军拔刀斩击；也可在选定位置沿指定方向斩击。保留原生削弱后的穿墙伤害。",
   "irons_nouveau.apprentice.sky_edge": "在自身、友军或选定位置周围生成多把飞剑，短暂待机后射向前方。",
   "irons_nouveau.apprentice.sky_edge.projectile.name": "天穹之刃·飞剑",
-  "irons_nouveau.apprentice.sky_edge.projectile.description": "将弹射物替换为一把天穹飞剑。耗蓝、吟唱和冷却默认按原生剑阵数量折算。"
+  "irons_nouveau.apprentice.sky_edge.projectile.description": "将弹射物替换为一把天穹飞剑。耗蓝、吟唱和冷却默认按原生剑阵数量折算。",
+  "irons_nouveau.apprentice.quick_arms": "从自身、友军或指定位置召唤手枪，按原生射击次数连续点射，保留弹迹与后坐。",
+  "irons_nouveau.apprentice.quick_arms.shot.name": "速射魔枪·点射",
+  "irons_nouveau.apprentice.quick_arms.shot.description": "召唤手枪并发射一枪。费用、吟唱和冷却默认按原生总射击次数折算。",
+  "irons_nouveau.apprentice.commence_fire": "从自身、友军或指定位置召唤步枪，依次瞄准开火，保留原生爆头增伤。",
+  "irons_nouveau.apprentice.commence_fire.shot.name": "开火指令·点射",
+  "irons_nouveau.apprentice.commence_fire.shot.description": "召唤步枪并发射一枪，保留爆头判定。费用、吟唱和冷却默认按原生射击次数折算。",
+  "irons_nouveau.apprentice.breaching_enemy": "从自身、友军或指定位置发射原生霰弹。命中同一目标的弹丸合并结算伤害与击退。",
+  "irons_nouveau.apprentice.bullet_stream": "从自身、友军或固定位置持续使用转管机枪，保留预热、射击及收枪动画。持续消耗魔力，空蓝时停止。",
+  "irons_nouveau.apprentice.dual_acrobat": "从自身、友军或固定位置召唤双枪，启动后左右交替射击。持续消耗魔力。",
+  "irons_nouveau.apprentice.fly_swatter": "锁定选中的敌人，发射一组原生追踪飞弹；自身、友军或位置触发时朝执行方向寻找目标。扩散可将锁定分配给附近敌人，并扩大原生爆炸范围。",
+  "irons_nouveau.apprentice.field_overseer": "在选中处放置原生雷电炮台，自动攻击附近敌人。保留内部魔力储量，并从附近所有者所用的魔力池补充。"
 }

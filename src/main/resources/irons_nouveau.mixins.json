@@ -104,7 +104,21 @@
     "ApprenticeSkyEdgeAccess",
     "ApprenticeShidenPoseMixin",
     "ApprenticeSkyEdgeProjectileMixin",
-    "ApprenticeLightningArrowMixin"
+    "ApprenticeLightningArrowMixin",
+    "ApprenticeQuickArmsAccess",
+    "ApprenticeCommenceFireAccess",
+    "ApprenticeBreachingEnemyAccess",
+    "ApprenticeBulletStreamAccess",
+    "ApprenticeDualAcrobatAccess",
+    "ApprenticeFlySwatterAccess",
+    "ApprenticeGunMixin",
+    "ApprenticeGunAimPositionMixin",
+    "ApprenticeDualCenterMixin",
+    "ApprenticeGunRaycastMixin",
+    "ApprenticeGunYawMixin",
+    "ApprenticeFlyPitchMixin",
+    "ApprenticeFieldManagerMixin",
+    "ApprenticeFieldStaffMixin"
   ],
   "client": [
     "NativeSiphonRenderingMixin",

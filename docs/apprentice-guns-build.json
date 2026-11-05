@@ -1,0 +1,30 @@
+{
+  "version": "0.17.45",
+  "branch": "feature/apprentice-schools",
+  "worktree": "C:\\Users\\57991\\Documents\\MinecraftDev\\parallel-workspaces\\iron-apprentice-schools-20261105\\Irons-Nouveau",
+  "core": "a74ee1c8073a12ee38a7fa3fcf53ef3742232bcb",
+  "core_tracked_status": "",
+  "native": "Apprentice Codex official 1.0.1 releases",
+  "scope": "All seven remaining lightning spells: nine effect glyphs, including full and single-shot handgun/rifle variants. No new projectile replacements.",
+  "neo_tests": "All 42 required passed: 9 guns + 10 lightning + 9 fire + 8 ice + 6 blood. build/apprentice-guns-final.log",
+  "absent_test": "1 required passed without Apprentice/Wind. build/apprentice-guns-absent.log",
+  "forge": "Main and test compilation and final reobfuscated distribution passed. Runtime remains blocked by pinned Core ProjectileGlyphTypeMixin getTypeName mismatch in Ars 4.12.7; not retried.",
+  "hooks": [
+    "build/apprentice-guns-neoforge-hooks.json",
+    "build/apprentice-guns-forge-hooks.json"
+  ],
+  "test_failures_resolved": [
+    "Duplicate startup billing removed (also Shiden/Thermal Slice).",
+    "Native persistent lease is nested in platform entity NBT, not root.",
+    "Elevated missile fixture ceiling cleared; missiles retain native obstacle collision.",
+    "Chant assertion handles native instant-cast handgun."
+  ],
+  "final_package_note": "After the 42-test run, added null-executor fallback to caster for direct hostile missile selection; both distributions rebuilt. No change to native hooks.",
+  "client_visuals": "Not manually verified. Native renderers, sync fields, recoil, tracers, muzzle/impact packets and missile curves retained; review in client next.",
+  "artifacts": {
+    "build/libs/irons-nouveau-0.17.45-mc1.21.1-neoforge.jar": "010edd755b9cdc5020a8b85b56e7c96d4b2638309bfdddb3d2e7f7386c449acc",
+    "forge/build/libs/irons-nouveau-0.17.45-mc1.20.1-forge.jar": "614bdab042bf239eda2de2fceb3c6b593fcaa72a7d135343374519caa699fdad"
+  },
+  "deployed": false,
+  "published": false
+}

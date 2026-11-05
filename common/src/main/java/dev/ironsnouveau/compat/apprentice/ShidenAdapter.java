@@ -48,8 +48,9 @@ public final class ShidenAdapter implements LocationSpellAdapter {
             }
             public void close(CastSession session, CastSession.EndReason reason) {if (blade != null) blade.releaseWeapon();}
         };
+        // BridgeGlyph reserves startup once; the session only charges explicit later activations.
         return CastSessions.start(new CastSession(ctx.world(), frame, plan, () -> {
             var pose = anchor.sample();return new CastAim(pose.origin(), pose.direction(), anchor.entity() == null ? null : anchor.entity().getUUID());
-        }, driver, ignored -> {}).billing(TriggerMana.of(frame), false));
+        }, driver, ignored -> {}).billing(TriggerMana.of(frame), true));
     }
 }

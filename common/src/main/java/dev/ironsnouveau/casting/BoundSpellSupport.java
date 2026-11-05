@@ -109,6 +109,7 @@ public abstract class BoundSpellSupport {
                     int level=SpellLevels.resolve(caster,id,spell.getAugments(action,caster));
                     if(part instanceof dev.ironsnouveau.glyph.NativeFormAugment form)
                         return TriggerMana.of(context,caster).canBeginAmount(form.adapter().manaCost(SpellRegistry.getSpell(id),level,caster),resolver.getResolveCost());
+                    if(part instanceof BridgeGlyph glyph)return TriggerMana.of(context,caster).canBeginAmount(glyph.definition().adapter().manaCost(SpellRegistry.getSpell(id),level,caster),resolver.getResolveCost());
                     return TriggerMana.of(context,caster).canBegin(id,level,resolver.getResolveCost());
                 }
             }

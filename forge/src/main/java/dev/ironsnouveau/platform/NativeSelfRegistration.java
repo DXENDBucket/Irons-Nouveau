@@ -20,6 +20,8 @@ public final class NativeSelfRegistration {
                 // A manual adapter may expose additional projectile forms of the same native spell.
                 for(var form:GlyphCatalog.forms()) if(form.spellId().equals(id)&&form!=glyph)
                     event.register(Registries.ITEM,form.getRegistryName(),form::getGlyph);
+                for(var variant:GlyphCatalog.glyphs()) if(variant.definition().spellId().equals(id)&&variant!=glyph)
+                    event.register(Registries.ITEM,variant.getRegistryName(),variant::getGlyph);
             }
         }
     }
