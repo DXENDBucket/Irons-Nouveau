@@ -351,5 +351,11 @@
   "irons_nouveau.apprentice.personal_shelf": "在选中位置显现施法者的私人储物架。仅玩家可用，离开其原生维持范围后消失；潜行时保留向相邻容器输出的模式。",
   "irons_nouveau.apprentice.remote_eye": "让自身或友方玩家的视角脱离身体，自由观察周围。身体停留原地，结束后视角返回。延长时效增加持续时间；仍受原生维度限制。",
   "irons_nouveau.apprentice.manifestation_grimoire": "在选定位置显现一本末影魔导书。它沿用学徒法典的个人法术记录，同一玩家使用不同的末影魔导书也能访问自己的记录。",
-  "irons_nouveau.apprentice.auto_magnet": "为自身或友方玩家切换自动磁石。普通模式在未潜行时收集，潜行施放则切换为仅潜行时收集；以相同模式再次施放可关闭。每批物品搬运由施法者支付魔力，经验球不额外耗魔。强化扩大收集范围。"
+  "irons_nouveau.apprentice.auto_magnet": "为自身或友方玩家切换自动磁石。普通模式在未潜行时收集，潜行施放则切换为仅潜行时收集；以相同模式再次施放可关闭。每批物品搬运由施法者支付魔力，经验球不额外耗魔。强化扩大收集范围。",
+  "irons_nouveau.apprentice.mantis_leap": "使自己或友方玩家沿视线跃向目标，落地后挥出原生刀刃。保留跳跃轨迹、落点保护与斩击效果。",
+  "irons_nouveau.apprentice.rift_hole": "在命中的实体方块中开启临时的三乘三通道，结束后恢复原状。需要玩家施法，遵守原生维度、方块安全限制及领地放置权限。延长时效可延长通道存在时间。",
+  "irons_nouveau.apprentice.demicreator_wings": "为自己或友方玩家展开造物者之翼，在核心周围获得原生飞行能力。离开范围或核心消失后结束；延长时效可延长持续时间。",
+  "irons_nouveau.apprentice.anchor_blink": "使自己或友方玩家向前投出锚刃。受术者副手必须持有原生生成的法术侧逆刃；命中后使用学徒法典的锚点闪现按键传送。保留原生落点与保护规则。",
+  "irons_nouveau.apprentice.servant_gaze": "为自己或友方玩家召唤原生浮游法杖，自动攻击附近敌人。每发攻击消耗施法者的魔力，空蓝时等待；延长时效可延长存在时间。每位受术者同时只能持有一个。",
+  "irons_nouveau.apprentice.quick_blink": "使自己或友方玩家按其移动方向执行一次原生闪现。每次独立消耗魔力；冷却按原生连闪次数均摊，不保留重复施法窗口。"
 }

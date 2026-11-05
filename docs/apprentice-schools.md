@@ -100,18 +100,18 @@
 | 私人储物架 | `apprenticecodex:personal_shelf` | 已手动接入，见 [末影移动与储物](apprentice-ender-support.md)；原生玩家能力，双版本构建／静态检查通过，运行待验证 |
 | 辅助之翼 | `apprenticecodex:assist_wings` | 已手动接入，见 [末影移动与储物](apprentice-ender-support.md)；原生玩家能力，双版本构建／静态检查通过，运行待验证 |
 | 魔导书显形 | `apprenticecodex:manifestation_grimoire` | 已手动接入，见 [末影视角与使魔](apprentice-ender-utility.md)；双版本构建／静态检查通过，运行待验证 |
-| 螳螂突袭 | `apprenticecodex:mantis_leap` | 待手动适配 |
+| 螳螂突袭 | `apprenticecodex:mantis_leap` | 已手动接入，见 [末影收尾](apprentice-ender-final.md)；双版本构建／静态检查通过，运行待验证 |
 | 自动磁石 | `apprenticecodex:auto_magnet` | 已手动接入，见 [末影视角与使魔](apprentice-ender-utility.md)；双版本构建／静态检查通过，运行待验证 |
 | 远程之眼 | `apprenticecodex:remote_eye` | 已手动接入，见 [末影视角与使魔](apprentice-ender-utility.md)；双版本构建／静态检查通过，运行待验证 |
 | 魔力斩击 | `apprenticecodex:mana_slash` | 已手动接入，见 [末影首批](apprentice-ender.md)；双版本构建／静态检查通过，运行待验证 |
 | 阔步前行 | `apprenticecodex:long_stride` | 已手动接入，见 [末影移动与储物](apprentice-ender-support.md)；原生玩家能力，双版本构建／静态检查通过，运行待验证 |
-| 裂隙通道 | `apprenticecodex:rift_hole` | 待手动适配 |
-| 造物者之翼 | `apprenticecodex:demicreator_wings` | 待手动适配 |
+| 裂隙通道 | `apprenticecodex:rift_hole` | 已手动接入，见 [末影收尾](apprentice-ender-final.md)；双版本构建／静态检查通过，运行待验证 |
+| 造物者之翼 | `apprenticecodex:demicreator_wings` | 已手动接入，见 [末影收尾](apprentice-ender-final.md)；双版本构建／静态检查通过，运行待验证 |
 | 幻影回避 | `apprenticecodex:mirage_avoidance` | 已手动接入，见 [末影移动与储物](apprentice-ender-support.md)；原生玩家能力，双版本构建／静态检查通过，运行待验证 |
-| 锚点闪现 | `apprenticecodex:anchor_blink` | 待手动适配 |
-| 侍从凝视 | `apprenticecodex:servant_gaze` | 待手动适配 |
+| 锚点闪现 | `apprenticecodex:anchor_blink` | 已手动接入，见 [末影收尾](apprentice-ender-final.md)；双版本构建／静态检查通过，运行待验证 |
+| 侍从凝视 | `apprenticecodex:servant_gaze` | 已手动接入，见 [末影收尾](apprentice-ender-final.md)；双版本构建／静态检查通过，运行待验证 |
 | 摇曳之星 | `apprenticecodex:wavering_star` | 已手动接入，见 [末影首批](apprentice-ender.md)；双版本构建／静态检查通过，运行待验证 |
-| 迅捷闪现 | `apprenticecodex:quick_blink` | 待手动适配 |
+| 迅捷闪现 | `apprenticecodex:quick_blink` | 已手动接入，见 [末影收尾](apprentice-ender-final.md)；双版本构建／静态检查通过，运行待验证 |
 
 ### evocation
 

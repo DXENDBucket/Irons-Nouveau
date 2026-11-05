@@ -1,0 +1,10 @@
+{
+  "tags": [
+    "ars_conflux:utility",
+    "ars_conflux:player_only",
+    "ars_conflux:receiver_self",
+    "ars_conflux:receiver_ally",
+    "ars_conflux:mobility",
+    "ars_conflux:attack"
+  ]
+}

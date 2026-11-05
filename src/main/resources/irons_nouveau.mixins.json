@@ -153,7 +153,16 @@
     "ApprenticeStellarFacingMixin",
     "ApprenticeRemoteEyeAccess",
     "ApprenticeAutoMagnetBillingMixin",
-    "ApprenticeAutoMagnetLifecycleMixin"
+    "ApprenticeAutoMagnetLifecycleMixin",
+    "ApprenticeMantisAccess",
+    "ApprenticeWingsAccess",
+    "ApprenticeRiftTickerMixin",
+    "ApprenticeServantAccess",
+    "ApprenticeServantManagerMixin",
+    "ApprenticeServantStaffAccess",
+    "ApprenticeServantStaffMixin",
+    "ApprenticeAnchorAccess",
+    "ApprenticeAnchorDamageMixin"
   ],
   "client": [
     "NativeSiphonRenderingMixin",
