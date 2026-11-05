@@ -99,10 +99,10 @@
 | 奥术光束 | `apprenticecodex:arcane_beam` | 已手动接入，见 [末影首批](apprentice-ender.md)；双版本构建／静态检查通过，运行待验证 |
 | 私人储物架 | `apprenticecodex:personal_shelf` | 已手动接入，见 [末影移动与储物](apprentice-ender-support.md)；原生玩家能力，双版本构建／静态检查通过，运行待验证 |
 | 辅助之翼 | `apprenticecodex:assist_wings` | 已手动接入，见 [末影移动与储物](apprentice-ender-support.md)；原生玩家能力，双版本构建／静态检查通过，运行待验证 |
-| 魔导书显形 | `apprenticecodex:manifestation_grimoire` | 待手动适配 |
+| 魔导书显形 | `apprenticecodex:manifestation_grimoire` | 已手动接入，见 [末影视角与使魔](apprentice-ender-utility.md)；双版本构建／静态检查通过，运行待验证 |
 | 螳螂突袭 | `apprenticecodex:mantis_leap` | 待手动适配 |
-| 自动磁石 | `apprenticecodex:auto_magnet` | 待手动适配 |
-| 远程之眼 | `apprenticecodex:remote_eye` | 待手动适配 |
+| 自动磁石 | `apprenticecodex:auto_magnet` | 已手动接入，见 [末影视角与使魔](apprentice-ender-utility.md)；双版本构建／静态检查通过，运行待验证 |
+| 远程之眼 | `apprenticecodex:remote_eye` | 已手动接入，见 [末影视角与使魔](apprentice-ender-utility.md)；双版本构建／静态检查通过，运行待验证 |
 | 魔力斩击 | `apprenticecodex:mana_slash` | 已手动接入，见 [末影首批](apprentice-ender.md)；双版本构建／静态检查通过，运行待验证 |
 | 阔步前行 | `apprenticecodex:long_stride` | 已手动接入，见 [末影移动与储物](apprentice-ender-support.md)；原生玩家能力，双版本构建／静态检查通过，运行待验证 |
 | 裂隙通道 | `apprenticecodex:rift_hole` | 待手动适配 |

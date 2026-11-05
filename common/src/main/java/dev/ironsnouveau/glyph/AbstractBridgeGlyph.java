@@ -32,10 +32,10 @@ public abstract class AbstractBridgeGlyph extends AbstractEffect implements dev.
         if(definition.adapter() instanceof NativeSelfAdapter)compatibleAugments.removeIf(a->
                 !dev.arsconflux.api.glyph.AugmentEquivalence.matches(a,AugmentAmplify.INSTANCE)
                 &&!dev.arsconflux.api.glyph.AugmentEquivalence.matches(a,AugmentDampen.INSTANCE));
-        if(definition.spellId().getNamespace().equals("apprenticecodex") && java.util.Set.of("frost_rune","inscribe_ice","catch_flame","combustion_jet","thermal_process","thermal_slice","shock","shiden","sky_edge","quick_arms","commence_fire","breaching_enemy","bullet_stream","dual_acrobat","mage_light","wizardlamp","mana_mending","mana_charge","lock_on_ray","phalanx_charge","force_field","mystic_shield","illuminate_stellar","unite_luna","divine_possession","idol_reconstruction","arcane_blast","arcane_beam","mana_slash","wavering_star","assist_wings","long_stride","mirage_avoidance","personal_shelf").contains(definition.spellId().getPath()))
+        if(definition.spellId().getNamespace().equals("apprenticecodex") && java.util.Set.of("frost_rune","inscribe_ice","catch_flame","combustion_jet","thermal_process","thermal_slice","shock","shiden","sky_edge","quick_arms","commence_fire","breaching_enemy","bullet_stream","dual_acrobat","mage_light","wizardlamp","mana_mending","mana_charge","lock_on_ray","phalanx_charge","force_field","mystic_shield","illuminate_stellar","unite_luna","divine_possession","idol_reconstruction","arcane_blast","arcane_beam","mana_slash","wavering_star","assist_wings","long_stride","mirage_avoidance","personal_shelf","remote_eye","manifestation_grimoire","auto_magnet").contains(definition.spellId().getPath()))
             compatibleAugments.removeIf(a->dev.arsconflux.api.glyph.AugmentEquivalence.matches(a,AugmentAOE.INSTANCE));
         if(definition.spellId().getNamespace().equals("apprenticecodex")
-                && java.util.Set.of("mirage_avoidance","personal_shelf").contains(definition.spellId().getPath()))
+                && java.util.Set.of("mirage_avoidance","personal_shelf","manifestation_grimoire").contains(definition.spellId().getPath()))
             compatibleAugments.removeIf(a -> dev.arsconflux.api.glyph.AugmentEquivalence.matches(a, AugmentAmplify.INSTANCE)
                     || dev.arsconflux.api.glyph.AugmentEquivalence.matches(a, AugmentDampen.INSTANCE));
         spellSchools.add(definition.school());

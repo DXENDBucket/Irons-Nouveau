@@ -151,7 +151,10 @@
     "ApprenticeManaSlashMixin",
     "ApprenticeCelestialTickMixin",
     "ApprenticeCelestialTargetsMixin",
-    "ApprenticeStellarFacingMixin"
+    "ApprenticeStellarFacingMixin",
+    "ApprenticeRemoteEyeAccess",
+    "ApprenticeAutoMagnetBillingMixin",
+    "ApprenticeAutoMagnetLifecycleMixin"
   ],
   "client": [
     "NativeCastingMovementMixin",

@@ -348,5 +348,8 @@
   "irons_nouveau.apprentice.assist_wings": "借助辅助之翼向上跃起，可对自身或友方玩家使用。保留空中跳跃次数、落地重置、扫帚配合与原生羽翼；增强提高可跳跃次数。",
   "irons_nouveau.apprentice.long_stride": "持续辅助自身或友方玩家移动，提高移动速度和跨步高度，并保留原生踏水与浮升。施法期间持续消耗施法者魔力；增强提高移速，时效增强改变持续时间。",
   "irons_nouveau.apprentice.mirage_avoidance": "使自身或友方玩家按其移动输入滑步回避，未输入方向时向后。保留原生短暂无敌、动作限制、恢复阶段与支援饰品效果；回避尚未结束时不能重复施加。",
-  "irons_nouveau.apprentice.personal_shelf": "在选中位置显现施法者的私人储物架。仅玩家可用，离开其原生维持范围后消失；潜行时保留向相邻容器输出的模式。"
+  "irons_nouveau.apprentice.personal_shelf": "在选中位置显现施法者的私人储物架。仅玩家可用，离开其原生维持范围后消失；潜行时保留向相邻容器输出的模式。",
+  "irons_nouveau.apprentice.remote_eye": "让自身或友方玩家的视角脱离身体，自由观察周围。身体停留原地，结束后视角返回。延长时效增加持续时间；仍受原生维度限制。",
+  "irons_nouveau.apprentice.manifestation_grimoire": "在选定位置显现一本末影魔导书。它沿用学徒法典的个人法术记录，同一玩家使用不同的末影魔导书也能访问自己的记录。",
+  "irons_nouveau.apprentice.auto_magnet": "为自身或友方玩家切换自动磁石。普通模式在未潜行时收集，潜行施放则切换为仅潜行时收集；以相同模式再次施放可关闭。每批物品搬运由施法者支付魔力，经验球不额外耗魔。强化扩大收集范围。"
 }
