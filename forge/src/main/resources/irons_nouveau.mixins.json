@@ -130,7 +130,18 @@
     "ApprenticeLockRayControlMixin",
     "ApprenticeLockRayOwnerMixin",
     "ApprenticeLockRayFacingMixin",
-    "ApprenticeLockRayOriginMixin"
+    "ApprenticeLockRayOriginMixin",
+    "ApprenticePhalanxGuardAccess",
+    "ApprenticeForceFieldBridgeMixin",
+    "ApprenticeMysticBridgeMixin",
+    "ApprenticePhalanxMixin",
+    "ApprenticeDefenseProjectileMixin",
+    "ApprenticePhalanxBeamMixin",
+    "ApprenticePhalanxCounterMixin",
+    "ApprenticeDefenseFacingMixin",
+    "ApprenticePhalanxFacingMixin",
+    "ApprenticeMysticVisualMixin",
+    "ApprenticePhalanxFlashMixin"
   ],
   "client": [
     "NativeCastingMovementMixin",

@@ -1,0 +1,37 @@
+{
+  "version": "0.17.45",
+  "branch": "feature/apprentice-schools",
+  "worktree": "C:\\Users\\57991\\Documents\\MinecraftDev\\parallel-workspaces\\iron-apprentice-schools-20261105\\Irons-Nouveau",
+  "core": "a74ee1c8073a12ee38a7fa3fcf53ef3742232bcb",
+  "native": "Apprentice Codex official 1.0.1, NeoForge 1.21.1 and Forge 1.20.1",
+  "native_sha256": {
+    "neoforge": "47018ad8c6c6187b17c6bfc4d4f2fff44ea2ed560719ebb6566a750715757947",
+    "forge": "51ba94de4dcdcb41d20f24ac004ccf2dc9d7d33bf904e708fcedc1bb66a6a40f"
+  },
+  "start_commit": "03814ed880615fd13cc037b8b7add0c09d7bab0a",
+  "core_tracked_status": "",
+  "scope": [
+    "phalanx_charge: native guard, NPC virtual shield, standby/thrust and cleanup",
+    "force_field: native defense events, original account pays extra response fees",
+    "mystic_shield: frontal accumulation, head-facing, counterattack and counterspell suppression"
+  ],
+  "localization": "Official spell.apprenticecodex.* names/icons verified in both release JARs; no native localization keys overridden.",
+  "neo_tests": "All 9 required passed: build/apprentice-holy-defense-final.log. Covers registration/recipes/hints, ally defense/payment, projectile interception/exhaustion, front/back/head-facing and counterattack, counterspell/fade, invalid and duplicate rejection, NPC guard/thrust, unrelated native cast isolation, owner-loss cleanup and parallel defense cleanup isolation.",
+  "failure_followups": "Fixed missing release-direction hook. Allied-player fixture now uses player name, not entity UUID, as team entry. Final review separated beam geometric owner from damage credit, stopped remaining interceptions after payment failure and isolated cleanup by kind. Only this batch rerun after changes.",
+  "absent_test": "All 1 required passed without Apprentice/Wind: build/apprentice-holy-defense-absent.log. Subsequent final change only narrowed NPC cleanup to PHALANX kind.",
+  "forge": "Main/test compilation and jarJar/reobfJarJar/sourcesJar passed: build/apprentice-holy-defense-forge-final2.log. Final production selectors/refmap/metadata checked. Runtime not retried: pinned Core ProjectileGlyphTypeMixin/getTypeName mismatch with isolated Ars 4.12.7 remains outside scope.",
+  "hooks": [
+    "build/apprentice-holy-defense-neoforge-hooks.json",
+    "build/apprentice-holy-defense-forge-hooks.json"
+  ],
+  "client_visuals": "Not manually verified. Original native entities/renderers, wall packets, particles/sounds and guard flash retained. Opt-in synced boolean preserves bridge shield head-facing on clients.",
+  "boundaries": "Entity self/ally only. Bare positions/hostile executors rejected. Native interception retained; extra response fees round up and use shared account discounts. No standalone counterattack or beam glyph.",
+  "artifacts": {
+    "build/libs/irons-nouveau-0.17.45-mc1.21.1-neoforge.jar": "be0654b2df5412d7b37f395d09a7b5b700241fe174d3530d2fc885e9a925b4e2",
+    "forge/build/libs/irons-nouveau-0.17.45-mc1.20.1-forge.jar": "8853142bd8384f702902ab64c7d9d38c513166594785dc3a8bf3740e2115955b",
+    "build/libs/irons-nouveau-0.17.45-sources.jar": "b4c50194b0c956ae5cfc4c5fb6af17b93a8c29b9bf57ac5e11733a303ff4c0b8",
+    "forge/build/libs/irons-nouveau-0.17.45-sources.jar": "a3ac0102347ca42f1debf877e7cdb5c822e52cfac9f1ff6e6dfa741e3b2a4fa5"
+  },
+  "deployed": false,
+  "published": false
+}

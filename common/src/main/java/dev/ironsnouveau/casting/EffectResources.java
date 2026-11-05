@@ -227,7 +227,7 @@ public final class EffectResources {
     }
     public static void tick() {
         for (var entity : List.copyOf(ACTIVE)) {
-            if (entity.isRemoved()) { ACTIVE.remove(entity); ACCOUNTS.remove(entity); PAID.remove(entity); continue; }
+            if (entity.isRemoved()) { nativeRemoval(entity); ACTIVE.remove(entity); ACCOUNTS.remove(entity); PAID.remove(entity); continue; }
             var tag = entity.getPersistentData().getCompound(KEY);
             var world = (ServerLevel)entity.level();
             Entity owner = tag.hasUUID("owner") ? world.getEntity(tag.getUUID("owner")) : null;
@@ -244,7 +244,12 @@ public final class EffectResources {
             }
         }
     }
+    private static void nativeRemoval(Entity entity) {
+        if (entity instanceof dev.ironsnouveau.compat.apprentice.NativePhalanxState state && state.ironsNouveau$defense()!=null)
+            state.ironsNouveau$defense().weaponRemoved();
+    }
     private static void remove(Entity entity) {
+        nativeRemoval(entity);
         SummonManager.removeSummon(entity); entity.discard(); ACTIVE.remove(entity); ACCOUNTS.remove(entity); PAID.remove(entity);
     }
     private static PresetTools.Token preset(Entity entity, LivingEntity owner) {

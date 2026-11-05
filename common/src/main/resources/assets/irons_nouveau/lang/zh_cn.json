@@ -331,5 +331,8 @@
   "irons_nouveau.apprentice.sense_evil": "探测选中位置或受术玩家附近的亡灵与亡灵刷怪笼，向受术玩家显示原生标识。",
   "irons_nouveau.apprentice.mana_mending": "持续修复自身或友军手中的装备，优先副手。切换被修复物品或修满耐久时停止。",
   "irons_nouveau.apprentice.mana_charge": "持续为自身或友军补充魔力，恢复到实际选用的魔力池。",
-  "irons_nouveau.apprentice.lock_on_ray": "锁定敌人，预热后连续发射原生曲线光弹。自身、友军或位置触发时沿执行方向寻找目标，持续消耗魔力。"
+  "irons_nouveau.apprentice.lock_on_ray": "锁定敌人，预热后连续发射原生曲线光弹。自身、友军或位置触发时沿执行方向寻找目标，持续消耗魔力。",
+  "irons_nouveau.apprentice.phalanx_charge": "为自身或友军展开盾枪方阵，持续防御，并在结束时发动突刺。",
+  "irons_nouveau.apprentice.force_field": "为自身或友军维持力场护盾，每次拦截会额外消耗施法者的魔力。",
+  "irons_nouveau.apprentice.mystic_shield": "为自身或友军维持正面护盾，积蓄挡下的伤害，结束时发出反击弹。反魔法打断会阻止反击。"
 }
