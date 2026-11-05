@@ -1,0 +1,29 @@
+{
+  "version": "0.17.45",
+  "core": "a74ee1c8073a12ee38a7fa3fcf53ef3742232bcb",
+  "nativeVersion": "Apprentice Codex 1.0.1 (Neo and Forge)",
+  "artifacts": [
+    {
+      "path": "C:\\Users\\57991\\Documents\\MinecraftDev\\parallel-workspaces\\iron-apprentice-schools-20261105\\Irons-Nouveau\\build\\libs\\irons-nouveau-0.17.45-mc1.21.1-neoforge.jar",
+      "sha256": "2d4071127adb6243068eab5794dca66d2a4b4b9278748437fc0fc07fe12c7087"
+    },
+    {
+      "path": "C:\\Users\\57991\\Documents\\MinecraftDev\\parallel-workspaces\\iron-apprentice-schools-20261105\\Irons-Nouveau\\forge\\build\\libs\\irons-nouveau-0.17.45-mc1.20.1-forge.jar",
+      "sha256": "db031fb9635cdaaeccbcc57eb01a68aee0591d2e844d5fa5acca99b75922acd7"
+    }
+  ],
+  "checks": {
+    "neoforgeBuild": "PASS",
+    "neoforgeGameTestCompile": "PASS (5 new cases, compiled only)",
+    "forgeReobf": "PASS",
+    "nativeSignaturesInjectionOperandsAndResources": "PASS on both platforms",
+    "runtime": "NOT RUN",
+    "clientVisuals": "NOT VERIFIED"
+  },
+  "deployment": {
+    "instance": "1.21.1-万法归一",
+    "artifact": "2d4071127adb6243068eab5794dca66d2a4b4b9278748437fc0fc07fe12c7087",
+    "hashVerified": true
+  },
+  "publication": "NOT UPLOADED"
+}

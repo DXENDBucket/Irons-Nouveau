@@ -162,7 +162,19 @@
     "ApprenticeServantStaffAccess",
     "ApprenticeServantStaffMixin",
     "ApprenticeAnchorAccess",
-    "ApprenticeAnchorDamageMixin"
+    "ApprenticeAnchorDamageMixin",
+    "ApprenticeArcherAccess",
+    "ApprenticeArcherBowAccess",
+    "ApprenticeArcherManagerMixin",
+    "ApprenticeFeatherAccess",
+    "ApprenticeFeatherProjectileMixin",
+    "ApprenticeFeatherSpellMixin",
+    "ApprenticeFeatherWingMixin",
+    "ApprenticePrecisionAccess",
+    "ApprenticePrecisionPoseMixin",
+    "ApprenticeSlashAccess",
+    "ApprenticeSlashPoseMixin",
+    "ApprenticeArcherBowMixin"
   ],
   "client": [
     "NativeSiphonRenderingMixin",

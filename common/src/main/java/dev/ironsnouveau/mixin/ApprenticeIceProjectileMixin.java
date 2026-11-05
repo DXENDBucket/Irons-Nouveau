@@ -9,7 +9,7 @@ import net.minecraft.world.entity.projectile.Projectile;
 import net.minecraft.world.level.Level;
 import net.minecraft.world.phys.*;
 import org.spongepowered.asm.mixin.*;
-@Pseudo @Mixin(targets={"jp.aquafactory.apprenticecodex.spell.inscribeice.InscribeIceDaggerEntity","jp.aquafactory.apprenticecodex.spell.lunaraim.LunarAimArrowEntity"},remap=false)
+@Pseudo @Mixin(targets={"jp.aquafactory.apprenticecodex.spell.inscribeice.InscribeIceDaggerEntity","jp.aquafactory.apprenticecodex.spell.lunaraim.LunarAimArrowEntity","jp.aquafactory.apprenticecodex.spell.featherrush.FeatherRushProjectileEntity"},remap=false)
 public abstract class ApprenticeIceProjectileMixin extends Projectile implements IceProjectileState {
     @Unique private CastSession ironsNouveau$session;
     @Unique private boolean ironsNouveau$driven;
@@ -28,7 +28,7 @@ public abstract class ApprenticeIceProjectileMixin extends Projectile implements
     }
     @WrapMethod(method={"onHitEntity","m_5790_"},remap=false)
     private void ironsNouveau$entity(EntityHitResult hit,Operation<Void> original){
-        var session=ironsNouveau$session;if(session==null){original.call(hit);return;}
+        var session=ironsNouveau$session;if(session==null){dev.ironsnouveau.compat.apprentice.CelestialOrigin.run(this,()->original.call(hit));return;}
         if(!session.permitted()||dev.arsconflux.api.targeting.Allies.areAllies(session.caster(),hit.getEntity()))return;
         if(ImpactTriggers.resolve(hit,ImpactTriggers.Policy.ENTITY_DAMAGE,()->original.call(hit)))session.impact(hit);
     }

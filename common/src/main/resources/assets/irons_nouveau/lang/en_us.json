@@ -357,5 +357,11 @@
   "irons_nouveau.apprentice.demicreator_wings": "Grant yourself or an allied player native flight around a conjured core. Leaving its range or losing the core ends flight. Extend Time increases its lifetime.",
   "irons_nouveau.apprentice.anchor_blink": "Throw an anchor dagger from yourself or an allied player. The recipient must hold a native generated Spell Side Edge Mirror offhand; use the Apprentice Codex anchor-blink key after impact to teleport. Preserves native landing and protection rules.",
   "irons_nouveau.apprentice.servant_gaze": "Summon a native hovering staff for yourself or an allied player. Each autonomous shot spends the caster's mana; it waits when mana is insufficient. Extend Time increases its lifetime. Only one staff per recipient.",
-  "irons_nouveau.apprentice.quick_blink": "Perform one native blink for yourself or an allied player, following their movement input. Each activation pays separately; cooldown is divided by the native burst count, without a recast window."
+  "irons_nouveau.apprentice.quick_blink": "Perform one native blink for yourself or an allied player, following their movement input. Each activation pays separately; cooldown is divided by the native burst count, without a recast window.",
+  "irons_nouveau.apprentice.archer_multiple": "Summons four floating bows around yourself or an ally. They automatically aim at enemies ahead. Extend Time increases their lifetime.",
+  "irons_nouveau.apprentice.feather_rush": "Unfurls wings at the executor or a chosen position, continuously releasing feathers that scatter backward before turning forward. Consumes mana throughout; Extend Time prolongs the barrage.",
+  "irons_nouveau.apprentice.slash_blade": "Conjures a forward sweeping blade at the executor or a chosen position. Retains the native strike area and reduced damage through obstructions.",
+  "irons_nouveau.apprentice.precision_jack": "Conjures a short-range slicing knife at the executor or a chosen position. Retains native looting and extra-drop rolls; higher spell levels primarily improve those rewards.",
+  "irons_nouveau.apprentice.feather_rush.projectile.name": "Feather Rush: Feather",
+  "irons_nouveau.apprentice.feather_rush.projectile.description": "Replaces a projectile with one feather that immediately follows the form trajectory. Each feather costs one native mana pulse; chant and cooldown are divided across the full barrage."
 }

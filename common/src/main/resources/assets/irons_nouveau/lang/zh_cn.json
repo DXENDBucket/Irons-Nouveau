@@ -357,5 +357,11 @@
   "irons_nouveau.apprentice.demicreator_wings": "为自己或友方玩家展开造物者之翼，在核心周围获得原生飞行能力。离开范围或核心消失后结束；延长时效可延长持续时间。",
   "irons_nouveau.apprentice.anchor_blink": "使自己或友方玩家向前投出锚刃。受术者副手必须持有原生生成的法术侧逆刃；命中后使用学徒法典的锚点闪现按键传送。保留原生落点与保护规则。",
   "irons_nouveau.apprentice.servant_gaze": "为自己或友方玩家召唤原生浮游法杖，自动攻击附近敌人。每发攻击消耗施法者的魔力，空蓝时等待；延长时效可延长存在时间。每位受术者同时只能持有一个。",
-  "irons_nouveau.apprentice.quick_blink": "使自己或友方玩家按其移动方向执行一次原生闪现。每次独立消耗魔力；冷却按原生连闪次数均摊，不保留重复施法窗口。"
+  "irons_nouveau.apprentice.quick_blink": "使自己或友方玩家按其移动方向执行一次原生闪现。每次独立消耗魔力；冷却按原生连闪次数均摊，不保留重复施法窗口。",
+  "irons_nouveau.apprentice.archer_multiple": "在自身或友军身边唤出四把浮游魔弓，自动瞄准前方敌人。延长时效可延长魔弓的存在时间。",
+  "irons_nouveau.apprentice.feather_rush": "在执行者或指定位置展开羽翼，持续发射先向后散出、再转向前方的羽刃。持续消耗魔力，延长时效可延长射击时间。",
+  "irons_nouveau.apprentice.slash_blade": "在执行者或指定位置唤出刀刃，向前方横斩。保留原生斩击范围及穿透遮挡时的伤害衰减。",
+  "irons_nouveau.apprentice.precision_jack": "在执行者或指定位置挥出短距离利刃。保留原生抢夺与额外掉落判定；提高法术等级主要提升这些掉落收益。",
+  "irons_nouveau.apprentice.feather_rush.projectile.name": "羽刃风暴：羽刃",
+  "irons_nouveau.apprentice.feather_rush.projectile.description": "将弹射物替换为一枚羽刃，沿形态给出的轨迹直接飞行。每枚消耗一次原生射击的魔力，吟唱与冷却按整场羽刃数量分摊。"
 }

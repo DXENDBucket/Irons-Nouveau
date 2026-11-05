@@ -117,10 +117,10 @@
 
 | 法术 | ID | 状态 |
 | --- | --- | --- |
-| 多重魔弓 | `apprenticecodex:archer_multiple` | 待手动适配 |
-| 羽刃风暴 | `apprenticecodex:feather_rush` | 待手动适配 |
-| 斩击之刃 | `apprenticecodex:slash_blade` | 待手动适配 |
-| 精准利刃 | `apprenticecodex:precision_jack` | 待手动适配 |
+| 多重魔弓 | `apprenticecodex:archer_multiple` | 已手动接入，见 [唤魔首批](apprentice-evocation.md)；双版本构建／静态检查通过，运行待验证 |
+| 羽刃风暴 | `apprenticecodex:feather_rush` | 已手动接入，见 [唤魔首批](apprentice-evocation.md)；双版本构建／静态检查通过，运行待验证 |
+| 斩击之刃 | `apprenticecodex:slash_blade` | 已手动接入，见 [唤魔首批](apprentice-evocation.md)；双版本构建／静态检查通过，运行待验证 |
+| 精准利刃 | `apprenticecodex:precision_jack` | 已手动接入，见 [唤魔首批](apprentice-evocation.md)；双版本构建／静态检查通过，运行待验证 |
 | 自动炮塔 | `apprenticecodex:auto_turret` | 待手动适配 |
 | 随行宝箱 | `apprenticecodex:companion_trunk` | 待手动适配 |
 | 搜寻信标 | `apprenticecodex:search_beacon` | 待手动适配 |
