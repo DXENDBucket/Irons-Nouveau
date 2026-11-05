@@ -58,6 +58,8 @@ public final class NativeGlyphResources {
                 scroll.addProperty("item","apprenticecodex:crystal_bladed_staff");
             else if(id.getNamespace().equals("apprenticecodex") && id.getPath().equals("wavering_star"))
                 scroll.addProperty("item","apprenticecodex:shooting_star_mantle");
+            else if(id.getNamespace().equals("apprenticecodex") && id.getPath().equals("long_stride"))
+                scroll.addProperty("item","apprenticecodex:explorers_cane");
             else {scroll.addProperty("type","irons_nouveau:spell_scroll");scroll.addProperty("spell",id.toString());}
             dev.ironsnouveau.platform.NativeGlyphRecipe.populate(json,scroll,glyph.getRegistryName());
             recipes.putIfAbsent(glyph.getRegistryName(),json);

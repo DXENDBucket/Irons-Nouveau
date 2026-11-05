@@ -344,5 +344,9 @@
   "irons_nouveau.apprentice.mana_slash": "Emits an expanding mana slash from yourself, an ally, or a selected position. Damage uses the caster's weapon and spell power. Retains native mana orbs when holding the Crystal Bladed Staff. Amplify raises the spell level.",
   "irons_nouveau.apprentice.mana_slash.projectile.name": "Mana Slash Projectile",
   "irons_nouveau.apprentice.mana_slash.projectile.description": "Replaces a projectile with a native expanding, piercing mana slash, retaining Crystal Bladed Staff mana orbs. Successful damage continues subsequent effects. Amplify raises the level; Accelerate changes flight speed.",
-  "irons_nouveau.apprentice.wavering_star": "Toggles hovering for your own or an allied player's equipped Shooting Star Mantle. Requires a usable mantle and retains its energy, recovery and conflict rules. Does not grant equipment-free flight."
+  "irons_nouveau.apprentice.wavering_star": "Toggles hovering for your own or an allied player's equipped Shooting Star Mantle. Requires a usable mantle and retains its energy, recovery and conflict rules. Does not grant equipment-free flight.",
+  "irons_nouveau.apprentice.assist_wings": "Leap upward with supporting wings, on yourself or an allied player. Retains airborne jump limits, landing reset, broom interaction and native wings. Amplify increases the jump limit.",
+  "irons_nouveau.apprentice.long_stride": "Continuously aid yourself or an allied player: increased movement speed and step height, with native fluid walking and buoyancy. Upkeep is paid by the caster. Amplify increases speed; duration augments change the channel length.",
+  "irons_nouveau.apprentice.mirage_avoidance": "Make yourself or an allied player evade using their movement input, defaulting backward. Retains native brief invulnerability, input restrictions, recovery and support-accessory effects. Cannot restart an active evasion.",
+  "irons_nouveau.apprentice.personal_shelf": "Manifest the caster's personal shelf at the selected position. Players only; it disappears outside its native owner range. Sneaking retains the mode that exports items to an adjacent container."
 }

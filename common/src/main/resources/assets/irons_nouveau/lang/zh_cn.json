@@ -344,5 +344,9 @@
   "irons_nouveau.apprentice.mana_slash": "由自身、友军或选中位置发出逐渐扩大的魔力斩波。伤害取决于施法者的武器与法术强度。保留晶刃法杖的命中法力宝珠效果；强化提高法术等级。",
   "irons_nouveau.apprentice.mana_slash.projectile.name": "魔力斩击·弹射物",
   "irons_nouveau.apprentice.mana_slash.projectile.description": "将弹射物替换为原生魔力斩波，保留扩大、贯穿和晶刃法杖的法力宝珠。成功伤害后接续后面的效果；强化提高等级，加速改变飞行速度。",
-  "irons_nouveau.apprentice.wavering_star": "切换自身或友军玩家的流星斗篷悬浮状态。受术者必须装备可用的斗篷，仍受斗篷能量、恢复和冲突规则限制；不凭空赋予飞行。"
+  "irons_nouveau.apprentice.wavering_star": "切换自身或友军玩家的流星斗篷悬浮状态。受术者必须装备可用的斗篷，仍受斗篷能量、恢复和冲突规则限制；不凭空赋予飞行。",
+  "irons_nouveau.apprentice.assist_wings": "借助辅助之翼向上跃起，可对自身或友方玩家使用。保留空中跳跃次数、落地重置、扫帚配合与原生羽翼；增强提高可跳跃次数。",
+  "irons_nouveau.apprentice.long_stride": "持续辅助自身或友方玩家移动，提高移动速度和跨步高度，并保留原生踏水与浮升。施法期间持续消耗施法者魔力；增强提高移速，时效增强改变持续时间。",
+  "irons_nouveau.apprentice.mirage_avoidance": "使自身或友方玩家按其移动输入滑步回避，未输入方向时向后。保留原生短暂无敌、动作限制、恢复阶段与支援饰品效果；回避尚未结束时不能重复施加。",
+  "irons_nouveau.apprentice.personal_shelf": "在选中位置显现施法者的私人储物架。仅玩家可用，离开其原生维持范围后消失；潜行时保留向相邻容器输出的模式。"
 }
