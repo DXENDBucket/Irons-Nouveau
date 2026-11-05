@@ -1,6 +1,6 @@
 # Apprentice Codex 神圣系：实现前审查
 
-本页保留初步考察时的结论；后续首批四种已实现，见 [神圣首批适配](apprentice-holy.md)。审查本身不注册新魔符、不修改玩法、不构建或启动游戏。原生行为以官方 NeoForge 1.0.1 发布 JAR 为依据；确认 Forge 1.0.1 也包含相同的 14 个法术类，但尚未逐项验证 Forge 内部行为和注入映射。
+本页保留初步考察时的结论；后续首批四种与第二批三种已实现，见 [神圣首批适配](apprentice-holy.md)和 [神圣持续法术](apprentice-holy-channels.md)。审查本身不注册新魔符、不修改玩法、不构建或启动游戏。原生行为以官方 NeoForge 1.0.1 发布 JAR 为依据；确认 Forge 1.0.1 也包含相同的 14 个法术类，但尚未逐项验证 Forge 内部行为和注入映射。
 
 工作树为 `parallel-workspaces/iron-apprentice-schools-20261105/Irons-Nouveau`，分支 `feature/apprentice-schools`，开始于 `13fc887`。固定 Core 为 `a74ee1c8073a12ee38a7fa3fcf53ef3742232bcb`，不修改其受版本控制文件。
 

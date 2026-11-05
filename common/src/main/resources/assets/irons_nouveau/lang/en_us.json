@@ -328,5 +328,8 @@
   "irons_nouveau.apprentice.sacred_arrow": "Launch a Sacred Arrow. Normal hits apply Sacred Sign; firing toward a marked target enables native homing and reduced piercing damage to other enemies.",
   "irons_nouveau.apprentice.mage_light": "Place the native Mage Light Torch at the selected location.",
   "irons_nouveau.apprentice.wizardlamp": "Place the native Wizardlamp Lantern at the selected location, including in air or water.",
-  "irons_nouveau.apprentice.sense_evil": "Reveal nearby undead and undead spawners around the selected location or allied player using native detection markers."
+  "irons_nouveau.apprentice.sense_evil": "Reveal nearby undead and undead spawners around the selected location or allied player using native detection markers.",
+  "irons_nouveau.apprentice.mana_mending": "Continuously repair your or an ally's held equipment, preferring the offhand. Stops when the item changes or is fully repaired.",
+  "irons_nouveau.apprentice.mana_charge": "Continuously restore your or an ally's mana into the selected physical mana pool.",
+  "irons_nouveau.apprentice.lock_on_ray": "Lock a target and emit native curved rays after warm-up. Self, ally and position triggers acquire a target along the execution direction; consumes mana throughout."
 }

@@ -122,7 +122,15 @@
     "ApprenticeFieldStaffMixin",
     "ApprenticeSacredArrowAccess",
     "ApprenticeSacredArrowMixin",
-    "ApprenticeSenseEvilAccess"
+    "ApprenticeSenseEvilAccess",
+    "ApprenticeChannelBaseMixin",
+    "ApprenticeChannelPowerMixin",
+    "ApprenticeMendingCadenceMixin",
+    "ApprenticeChannelMagicToolsMixin",
+    "ApprenticeLockRayControlMixin",
+    "ApprenticeLockRayOwnerMixin",
+    "ApprenticeLockRayFacingMixin",
+    "ApprenticeLockRayOriginMixin"
   ],
   "client": [
     "NativeCastingMovementMixin",

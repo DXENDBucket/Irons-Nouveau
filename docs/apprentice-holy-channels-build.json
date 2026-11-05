@@ -1,0 +1,37 @@
+{
+  "version": "0.17.45",
+  "branch": "feature/apprentice-schools",
+  "start_commit": "c577d27841bcac5a196dbccdfd9c0c5ac17071d3",
+  "worktree": "C:\\Users\\57991\\Documents\\MinecraftDev\\parallel-workspaces\\iron-apprentice-schools-20261105\\Irons-Nouveau",
+  "core": "a74ee1c8073a12ee38a7fa3fcf53ef3742232bcb",
+  "core_tracked_status": "",
+  "native": "Apprentice Codex official 1.0.1, NeoForge 1.21.1 and Forge 1.20.1",
+  "native_sha256": {
+    "neoforge": "47018ad8c6c6187b17c6bfc4d4f2fff44ea2ed560719ebb6566a750715757947",
+    "forge": "51ba94de4dcdcb41d20f24ac004ccf2dc9d7d33bf904e708fcedc1bb66a6a40f"
+  },
+  "scope": [
+    "mana_mending continuous self/ally item-locked repair",
+    "mana_charge continuous self/ally physical Ars or Iron mana restoration",
+    "lock_on_ray complete continuous native curved-ray emission from self/ally/position toward locked enemy"
+  ],
+  "localization": "Native spell.apprenticecodex.* name keys; all three official bundled zh_cn names and spell-icon paths verified, no upstream names overridden.",
+  "neo_tests": "All 9 required tests passed; build/apprentice-holy-channels-test3.log. Covers registration/recipes/hints, ally offhand repair and item identity cancellation, repair completion/native-cast isolation, invalid recipient and unknown account rejection, real Ars/Iron restoration, ray warm-up/payment/impact/mana exhaustion, ally emitter ownership and position emitter.",
+  "failed_test_followups": "Initial Iron charge fixture did not initialize lazy synced data before beginning an unrelated cast; corrected fixture. Ally native ray could collide with its own physical emitter after damage ownership transfer; opt-in ray now excludes the emitter, final group passes. Only this new group rerun after failures.",
+  "absent_test": "All 1 required test passed without Apprentice/Wind; build/apprentice-holy-channels-absent.log.",
+  "forge": "Main and test compilation, jarJar/reobfJarJar/sourcesJar passed; build/apprentice-holy-channels-forge.log. Native production selectors and final distribution metadata verified. Runtime not retried: pinned Core ProjectileGlyphTypeMixin getTypeName mismatch with isolated Ars 4.12.7 remains outside this task.",
+  "hooks": [
+    "build/apprentice-holy-channels-neoforge-hooks.json",
+    "build/apprentice-holy-channels-forge-hooks.json"
+  ],
+  "client_visuals": "Not manually verified. Original LockOnRayLaserEntity curved flight/collision/trail packet, native channel particles/sounds/repair UI retained; native ordinary casts bypass scoped changes.",
+  "remaining": "No single-shot Lock-on Ray replacement added. Unknown custom recovery accounts intentionally rejected. Forge runtime and client visual checks remain unverified.",
+  "artifacts": {
+    "build/libs/irons-nouveau-0.17.45-mc1.21.1-neoforge.jar": "977094ddf29a179e3d735534dc895a50214f14bfe55bc621e3cfe12d5d583f1f",
+    "forge/build/libs/irons-nouveau-0.17.45-mc1.20.1-forge.jar": "cfbba14474e8cf9a90039e9f176426ea9c4ffdc0e12760e39258716562213685",
+    "build/libs/irons-nouveau-0.17.45-sources.jar": "80a02e1cc175983079082ec4dd877ed1ba155d370eb5bd050410f78538ba509f",
+    "forge/build/libs/irons-nouveau-0.17.45-sources.jar": "296a0ed8b15f378cad3b44ca5aefba735e21b95ca8b978aea1988b185c959010"
+  },
+  "deployed": false,
+  "published": false
+}

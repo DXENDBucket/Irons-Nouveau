@@ -1,6 +1,6 @@
 # Iron & Nouveau / Iron 与新生魔艺
 
-开发分支已手动接入学徒法典的鲜血、冰霜、火焰和全部雷电法术，以及[神圣首批四种](docs/apprentice-holy.md)；雷系枪械提供完整射击组，手枪／步枪另有独立点射。进度与验证边界见 [按流派适配](docs/apprentice-schools.md)、[枪械与炮台](docs/apprentice-guns.md)。
+开发分支已手动接入学徒法典的鲜血、冰霜、火焰和全部雷电法术，以及神圣系七种（[首批四种](docs/apprentice-holy.md)与[持续法术三种](docs/apprentice-holy-channels.md)）；雷系枪械提供完整射击组，手枪／步枪另有独立点射。进度与验证边界见 [按流派适配](docs/apprentice-schools.md)、[枪械与炮台](docs/apprentice-guns.md)。
 
 0.17.45 手动适配 Wind’s Spellbooks 的全部七种法术：风刃接入弹射物替换与环绕，龙卷风／风障接入命中落点，顺风／跃升／突进接入自身与友军执行。沿用现有魔符 ID、原生载荷、等级、资源和吟唱冷却，补充真实配方与 Instinct 提示；Wind 仍为可选依赖。详见 [Wind 手动适配](docs/wind-spellbooks.md)。
 

@@ -32,7 +32,7 @@ public abstract class AbstractBridgeGlyph extends AbstractEffect implements dev.
         if(definition.adapter() instanceof NativeSelfAdapter)compatibleAugments.removeIf(a->
                 !dev.arsconflux.api.glyph.AugmentEquivalence.matches(a,AugmentAmplify.INSTANCE)
                 &&!dev.arsconflux.api.glyph.AugmentEquivalence.matches(a,AugmentDampen.INSTANCE));
-        if(definition.spellId().getNamespace().equals("apprenticecodex") && java.util.Set.of("frost_rune","inscribe_ice","catch_flame","combustion_jet","thermal_process","thermal_slice","shock","shiden","sky_edge","quick_arms","commence_fire","breaching_enemy","bullet_stream","dual_acrobat","mage_light","wizardlamp").contains(definition.spellId().getPath()))
+        if(definition.spellId().getNamespace().equals("apprenticecodex") && java.util.Set.of("frost_rune","inscribe_ice","catch_flame","combustion_jet","thermal_process","thermal_slice","shock","shiden","sky_edge","quick_arms","commence_fire","breaching_enemy","bullet_stream","dual_acrobat","mage_light","wizardlamp","mana_mending","mana_charge","lock_on_ray").contains(definition.spellId().getPath()))
             compatibleAugments.removeIf(a->dev.arsconflux.api.glyph.AugmentEquivalence.matches(a,AugmentAOE.INSTANCE));
         spellSchools.add(definition.school());
         definition.school().addSpellPart(this);

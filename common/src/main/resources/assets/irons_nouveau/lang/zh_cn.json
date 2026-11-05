@@ -328,5 +328,8 @@
   "irons_nouveau.apprentice.sacred_arrow": "发射神圣之箭，普通命中会施加神圣印记。朝标记目标发射时可自动追踪，并以较低伤害贯穿途经的其他敌人。",
   "irons_nouveau.apprentice.mage_light": "在选中处召唤原生魔法师火把，照亮周围。",
   "irons_nouveau.apprentice.wizardlamp": "在选中处召唤原生魔法师灯笼，可放在空中或水中。",
-  "irons_nouveau.apprentice.sense_evil": "探测选中位置或受术玩家附近的亡灵与亡灵刷怪笼，向受术玩家显示原生标识。"
+  "irons_nouveau.apprentice.sense_evil": "探测选中位置或受术玩家附近的亡灵与亡灵刷怪笼，向受术玩家显示原生标识。",
+  "irons_nouveau.apprentice.mana_mending": "持续修复自身或友军手中的装备，优先副手。切换被修复物品或修满耐久时停止。",
+  "irons_nouveau.apprentice.mana_charge": "持续为自身或友军补充魔力，恢复到实际选用的魔力池。",
+  "irons_nouveau.apprentice.lock_on_ray": "锁定敌人，预热后连续发射原生曲线光弹。自身、友军或位置触发时沿执行方向寻找目标，持续消耗魔力。"
 }
