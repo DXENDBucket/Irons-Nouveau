@@ -1,0 +1,181 @@
+# Apprentice’s Codex：按原生流派手动适配
+
+基线：学徒法典官方 1.0.1；Iron & Nouveau 0.17.45；固定 Core `a74ee1c8073a12ee38a7fa3fcf53ef3742232bcb`（0.1.52）。
+
+目标是逐流派处理全部适合的原生能力，不以通用自身 fallback 计作手动完成。保留 `glyph_native/apprenticecodex/*` ID。下表来自 Neo 发行包注册表与实际流派常量；包括装备专属能力，不等于 94 种可制作卷轴。
+
+每项交付包括：原生服务器载荷和客户端表现；实际施法者/执行者/归属；触发资源与吟唱冷却；增强、配方和图标说明；Instinct 能力提示；需要的定向验证。待审条目不注册手动空壳，也不声明未经验证的 AI 使用资格。
+
+## 进度
+
+### blood
+
+| 法术 | ID | 状态 |
+| --- | --- | --- |
+| 彼岸之花 | `apprenticecodex:higanbana` | 原地四连斩/吸血已接入；Neo 定向测试通过，Forge 编译通过；待客户端验证 |
+| 迷雾形态 | `apprenticecodex:mist_form` | 待手动适配 |
+| 血之烙印 | `apprenticecodex:blood_brand` | 原生苦无/挂印/死亡爆发已接入；Neo 定向测试通过，Forge 编译通过；待边界与客户端验证 |
+| 鲜血之箭 | `apprenticecodex:bloody_arrow` | 已接入原生弹体替换；Neo 3 项定向测试通过，Forge 编译通过；待补边界与客户端验证 |
+
+### fire
+
+| 法术 | ID | 状态 |
+| --- | --- | --- |
+| 热能加工 | `apprenticecodex:thermal_process` | 待手动适配 |
+| 魔法长矛 | `apprenticecodex:magic_spear` | 待手动适配 |
+| 匠艺轰击 | `apprenticecodex:artisan_smash` | 待手动适配 |
+| 燃烧喷流 | `apprenticecodex:combustion_jet` | 待手动适配 |
+| 引火 | `apprenticecodex:catch_flame` | 待手动适配 |
+| 热能斩击 | `apprenticecodex:thermal_slice` | 待手动适配 |
+
+### ice
+
+| 法术 | ID | 状态 |
+| --- | --- | --- |
+| 冰霜符文 | `apprenticecodex:frost_rune` | 待手动适配 |
+| 冰霜铭刻 | `apprenticecodex:inscribe_ice` | 待手动适配 |
+| 永久冻土图腾 | `apprenticecodex:totem_of_permafrost` | 待手动适配 |
+| 月之瞄准 | `apprenticecodex:lunar_aim` | 待手动适配 |
+
+### lightning
+
+| 法术 | ID | 状态 |
+| --- | --- | --- |
+| 天穹之刃 | `apprenticecodex:sky_edge` | 待手动适配 |
+| 开火指令 | `apprenticecodex:commence_fire` | 待手动适配 |
+| 速射魔枪 | `apprenticecodex:quick_arms` | 待手动适配 |
+| 破敌霰弹 | `apprenticecodex:breaching_enemy` | 待手动适配 |
+| 弹幕洪流 | `apprenticecodex:bullet_stream` | 待手动适配 |
+| 飞弹发射器 | `apprenticecodex:fly_swatter` | 待手动适配 |
+| 雷霆冲击 | `apprenticecodex:shock` | 待手动适配 |
+| 双枪杂技 | `apprenticecodex:dual_acrobat` | 待手动适配 |
+| 领域监视者 | `apprenticecodex:field_overseer` | 待手动适配 |
+| 紫电 | `apprenticecodex:shiden` | 待手动适配 |
+| 雷电箭 | `apprenticecodex:lightning_arrow` | 待手动适配 |
+
+### holy
+
+| 法术 | ID | 状态 |
+| --- | --- | --- |
+| 法师微光 | `apprenticecodex:mage_light` | 待手动适配 |
+| 方阵冲锋 | `apprenticecodex:phalanx_charge` | 待手动适配 |
+| 魔力充能 | `apprenticecodex:mana_charge` | 待手动适配 |
+| 力场护盾 | `apprenticecodex:force_field` | 待手动适配 |
+| 邪恶感知 | `apprenticecodex:sense_evil` | 待手动适配 |
+| 星辉闪耀 | `apprenticecodex:illuminate_stellar` | 待手动适配 |
+| 融月之力 | `apprenticecodex:unite_luna` | 待手动适配 |
+| 秘术护盾 | `apprenticecodex:mystic_shield` | 待手动适配 |
+| 神降临 | `apprenticecodex:divine_possession` | 待手动适配 |
+| 魔力修复 | `apprenticecodex:mana_mending` | 待手动适配 |
+| 巫师灯 | `apprenticecodex:wizardlamp` | 待手动适配 |
+| 偶像修复 | `apprenticecodex:idol_reconstruction` | 待手动适配 |
+| 神圣之箭 | `apprenticecodex:sacred_arrow` | 待手动适配 |
+| 锁定射线 | `apprenticecodex:lock_on_ray` | 待手动适配 |
+
+### nature
+
+| 法术 | ID | 状态 |
+| --- | --- | --- |
+| 复合药瓶 | `apprenticecodex:compound_phial` | 待手动适配 |
+| 迷你伐木工 | `apprenticecodex:tiny_lumberjack` | 待手动适配 |
+| 恩泽之雨 | `apprenticecodex:graced_rain` | 待手动适配 |
+| 地形平整 | `apprenticecodex:world_flatter` | 待手动适配 |
+| 大地熔炉 | `apprenticecodex:earth_forge` | 待手动适配 |
+| 研磨转轮 | `apprenticecodex:grind_runner` | 待手动适配 |
+| 宝藏占卜 | `apprenticecodex:treasure_divination` | 待手动适配 |
+| 治愈之花 | `apprenticecodex:healing_bloom` | 待手动适配 |
+| 丰收之月 | `apprenticecodex:harvest_moon` | 待手动适配 |
+| 药剂提取 | `apprenticecodex:extract` | 待手动适配 |
+| 天堂铁拳 | `apprenticecodex:heavenly_fist` | 待手动适配 |
+| 大地共鸣 | `apprenticecodex:terra_resonance` | 待手动适配 |
+
+### ender
+
+| 法术 | ID | 状态 |
+| --- | --- | --- |
+| 奥术爆轰 | `apprenticecodex:arcane_blast` | 待手动适配 |
+| 奥术光束 | `apprenticecodex:arcane_beam` | 待手动适配 |
+| 私人储物架 | `apprenticecodex:personal_shelf` | 待手动适配 |
+| 辅助之翼 | `apprenticecodex:assist_wings` | 待手动适配 |
+| 魔导书显形 | `apprenticecodex:manifestation_grimoire` | 待手动适配 |
+| 螳螂突袭 | `apprenticecodex:mantis_leap` | 待手动适配 |
+| 自动磁石 | `apprenticecodex:auto_magnet` | 待手动适配 |
+| 远程之眼 | `apprenticecodex:remote_eye` | 待手动适配 |
+| 魔力斩击 | `apprenticecodex:mana_slash` | 待手动适配 |
+| 阔步前行 | `apprenticecodex:long_stride` | 待手动适配 |
+| 裂隙通道 | `apprenticecodex:rift_hole` | 待手动适配 |
+| 造物者之翼 | `apprenticecodex:demicreator_wings` | 待手动适配 |
+| 幻影回避 | `apprenticecodex:mirage_avoidance` | 待手动适配 |
+| 锚点闪现 | `apprenticecodex:anchor_blink` | 待手动适配 |
+| 侍从凝视 | `apprenticecodex:servant_gaze` | 待手动适配 |
+| 摇曳之星 | `apprenticecodex:wavering_star` | 待手动适配 |
+| 迅捷闪现 | `apprenticecodex:quick_blink` | 待手动适配 |
+
+### evocation
+
+| 法术 | ID | 状态 |
+| --- | --- | --- |
+| 多重魔弓 | `apprenticecodex:archer_multiple` | 待手动适配 |
+| 羽刃风暴 | `apprenticecodex:feather_rush` | 待手动适配 |
+| 斩击之刃 | `apprenticecodex:slash_blade` | 待手动适配 |
+| 精准利刃 | `apprenticecodex:precision_jack` | 待手动适配 |
+| 自动炮塔 | `apprenticecodex:auto_turret` | 待手动适配 |
+| 随行宝箱 | `apprenticecodex:companion_trunk` | 待手动适配 |
+| 搜寻信标 | `apprenticecodex:search_beacon` | 待手动适配 |
+| 驯兽口袋 | `apprenticecodex:tamers_pocket` | 待手动适配 |
+| 静默刺客 | `apprenticecodex:silent_assassin` | 待手动适配 |
+| 齐射火铳 | `apprenticecodex:tiro_volley` | 待手动适配 |
+| 召唤单手剑 | `apprenticecodex:bound_sword` | 待手动适配 |
+| 召唤战弓 | `apprenticecodex:bound_bow` | 待手动适配 |
+| 致命突袭 | `apprenticecodex:lethal_assault` | 待手动适配 |
+| 刃舞者 | `apprenticecodex:edge_dancer` | 待手动适配 |
+| 线性建造 | `apprenticecodex:linear_build` | 待手动适配 |
+| 风神 | `apprenticecodex:fujin` | 待手动适配 |
+| 呼唤扫帚 | `apprenticecodex:call_broom` | 待手动适配 |
+
+### eldritch
+
+| 法术 | ID | 状态 |
+| --- | --- | --- |
+| 色彩转换 | `apprenticecodex:palette_shift` | 待手动适配 |
+| 月光斩 | `apprenticecodex:moon_light` | 待手动适配 |
+| 深渊感知 | `apprenticecodex:deep_sensor` | 待手动适配 |
+| 幽影之翼 | `apprenticecodex:spectral_wing` | 待手动适配 |
+| 回响施法 | `apprenticecodex:echo_cast` | 待手动适配 |
+| 异界透镜 | `apprenticecodex:otherworld_lens` | 待手动适配 |
+| 魔力转写 | `apprenticecodex:mana_transcription` | 待手动适配 |
+| 回响之箭 | `apprenticecodex:echo_arrow` | 待手动适配 |
+| 灵魂转化 | `apprenticecodex:soul_conversion` | 待手动适配 |
+
+## 鲜血系核对要点
+
+- 鲜血之箭：保留原生伤害配置、等级、延迟重力（普通飞行）、尾迹、命中后宝珠、击杀宝珠翻倍和宝珠所有权；Ars 特殊载体只有一个运动驱动者，命中调用完整原生回调，成功伤害才续接。
+- 迷雾形态：原生 onCast 接受 LivingEntity，但缓降/水面支撑/雾粒子依赖 PlayerTick，渲染也有玩家限定；只添加状态不能宣称已经支持非玩家完整执行。攻击移除状态由原生 LivingDamage 事件负责。
+- 血之烙印：实际是苦无弹体，有直击和后续爆发，必须一起保留；不能根据名称误判为单纯状态魔符。
+- 彼岸之花：使用召唤武器生命周期，需要核对生成、持有、释放与清理，而不是只调用 onCast。
+
+## 验证记录
+
+- Neo 首次 compileJava/processResources 通过。
+- 第一次定向 GameTest 未运行到测试阶段：隔离 libs 中 Iron’s Lib 2.1.0 / GeckoLib 4.9.2 不满足学徒法典 1.0.1。Gradle 返回成功不能作为通过依据。已仅将隔离工作树依赖更新为实例已有的 Iron’s Lib 2.3.0 / GeckoLib 4.9.3，重新执行。
+- 补齐独立测试命名空间的 empty 结构后，Neo 三项 GameTest 全部实际执行并通过：手动注册/配方/AI 提示，正常弹射物命中伤害与一次续接及原生治疗宝珠生成，60 tick 环绕轨迹跟随。
+- Forge compileJava/processResources 通过；直接 javap 核对发行包 tick/onHitEntity/onHitBlock/defineSynchedData 的 SRG 名，均与双名选择器一致。仍需 Forge 运行及最终重混淆包检查，编译不代替它们。
+- 待补：伤害取消不续接、击杀宝珠数量、费用失败/创造、可选依赖缺席、客户端尾迹/宝珠画面。当前已接入鲜血之箭、血之烙印、彼岸之花，不将整组鲜血系或全目标记为完成；未部署/发布。
+
+### 血之烙印增量
+
+- 原生苦无、200 tick 烙印、死亡爆发、吸血及彼岸之花加成全部交给原模组；不复制爆炸/治疗实现。原生不对玩家挂印和爆发伤害的限制保留。
+- 给原生 BloodBrandState 记录 Conflux 上下文和流派；状态 save/load 保存联动标记及权重。不会将受害者标记为施法者，也不会改变未通过本联动施加的原生烙印。
+- Neo 四项实际通过（新增一项覆盖挂印、死亡爆发、吸血和状态保存恢复）。测试最初误将牛设为 10 生命（满血），导致治疗断言失败；改成 5 生命后验证通过，未因此修改原生治疗逻辑。
+- 之后补齐不同 damageOwner 的 UUID 同步；Forge 主代码与测试编译通过。该细分归属情况尚未单独运行验证。
+- 血之烙印现支持等级增减、弹速、分裂；爆发范围和标记持续时间仍为原生值。尚未添加对应的扩散/时效增强，不假装它们已生效。
+- Neo 证据：build/apprentice-blood-test.log；Forge 编译：build/apprentice-brand-forge-compile.log。客户端外观和 Forge 实际运行仍待本组收拢验证。
+
+### 彼岸之花增量
+
+- 使用原生 HiganbanaKatanaEntity，调用原生初始化与完成回调，保留四连斩、动画/拖尾、原生吸血事件和血之烙印的增强爆发。Higanbana 的原生行为是原地攻击，不会持续跟随施法者；适配同样不跟随。
+- 接受自身/友军执行和方块位置。实体使用头部朝向，在眼部下方 0.75 格、向前最多 0.9 格的原生偏移；保留碰撞约束。方块以实际命中点为中心、入射方向决定朝向。攻击盒仍遵循原生水平斩击，不伪造垂直攻击盒。
+- 原施法者保留伤害与吸血归属。敌对实体不是合法增益执行者，失败不扣费。扩散可选择额外友军，各自生成一把刀；不改变原生四次斩击数或范围。
+- EffectResources 接纳显式手动适配的 Apprentice 原生载荷，负责所有者失效、权限和最长存活期清理；本能力一次付费。未安装学徒法典时不注册空壳。
+- Neo 五项测试实际通过，其中新增验证友军头部朝向、敌方执行失败不扣费、原地停留、四连斩初值、原生伤害/吸血和自然清理。Forge 主代码及测试代码编译通过。方块执行与客户端画面尚未人工验证。
+- 实例未部署，CF 未发布，版本号未递增。本分支为学校批次开发中的检查点。

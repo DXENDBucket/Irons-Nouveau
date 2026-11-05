@@ -49,6 +49,8 @@ public abstract class AbstractBridgeGlyph extends AbstractEffect implements dev.
         return spell==SpellRegistry.none()?"spell."+definition.spellId().getNamespace()+"."+definition.spellId().getPath():spell.getComponentId();
     }
     @Override public net.minecraft.network.chat.Component getBookDescLang() {
+        if(definition!=null && dev.ironsnouveau.compat.apprentice.ApprenticeManualCatalog.owns(definition.spellId()))
+            return net.minecraft.network.chat.Component.translatable("irons_nouveau.apprentice."+definition.spellId().getPath());
         if(definition!=null&&dev.ironsnouveau.compat.wind.WindManualCatalog.owns(definition.spellId()))
             return net.minecraft.network.chat.Component.translatable("irons_nouveau.wind."+definition.spellId().getPath());
         return nativeSelf()?net.minecraft.network.chat.Component.translatable("irons_nouveau.native_self.description"):super.getBookDescLang();

@@ -68,7 +68,15 @@
     "WindBladeBehaviorMixin",
     "WindAeropicMixin",
     "WindSlashDamageMixin",
-    "WindWeaponPowerMixin"
+    "WindWeaponPowerMixin",
+    "ApprenticeBloodyArrowAccess",
+    "ApprenticeBloodyArrowBehaviorMixin",
+    "ApprenticeBloodyArrowStateMixin",
+    "ApprenticeBloodBrandBehaviorMixin",
+    "ApprenticeBloodBrandStateMixin",
+    "ApprenticeBloodBrandSnapshotMixin",
+    "ApprenticeBloodBrandBurstMixin",
+    "ApprenticeHiganbanaAccess"
   ],
   "client": [
     "NativeCastingMovementMixin",

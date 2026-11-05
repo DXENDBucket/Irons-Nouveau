@@ -1,0 +1,19 @@
+{
+  "scope": "Blood school in progress: Bloody Arrow, Blood Brand and Higanbana implemented; Mist Form pending",
+  "core": "a74ee1c8073a12ee38a7fa3fcf53ef3742232bcb",
+  "native": "Apprentice Codex 1.0.1",
+  "neo_tests": {
+    "count": 5,
+    "result": "All 5 required tests passed",
+    "log": "build/apprentice-blood-test.log"
+  },
+  "forge": "compileJava and compileForgeTestJava passed for three implemented spells; runtime and final release verification pending",
+  "deployed": false,
+  "published": false,
+  "libs": {
+    "libs/apprentice-codex.jar": "47018ad8c6c6187b17c6bfc4d4f2fff44ea2ed560719ebb6566a750715757947",
+    "libs/geckolib.jar": "20a1995e4074f387ff549e2c57ea79dd7d41ee83c6afb9dd6a6e840e592d1c47",
+    "libs/irons-lib.jar": "578d9ebfad529c0587efab2690bb469811f3a0a3593064c74263fdf909449f39",
+    "forge/libs/apprentice-codex-forge1201.jar": "51ba94de4dcdcb41d20f24ac004ccf2dc9d7d33bf904e708fcedc1bb66a6a40f"
+  }
+}

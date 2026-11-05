@@ -61,6 +61,8 @@ tasks.named('compileJava', JavaCompile) {
 }
 
 dependencies {
+    compileOnly fg.deobf('local:apprentice-codex:forge1201')
+    if(providers.gradleProperty('withApprentice').getOrElse('false').toBoolean()) runtimeOnly fg.deobf('local:apprentice-codex:forge1201')
     compileOnly fg.deobf('local:wind-spellbooks:forge1201')
     if(providers.gradleProperty('withWind').getOrElse('false').toBoolean())runtimeOnly fg.deobf('local:wind-spellbooks:forge1201')
     implementation project(':ars-conflux')

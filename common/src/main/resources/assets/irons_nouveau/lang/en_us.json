@@ -287,5 +287,8 @@
   "irons_nouveau.wind.tailwind": "Grants native Tailwind to yourself or an ally.",
   "irons_nouveau.wind.wind_jump": "Launches yourself or an ally upward with a native gust and slow falling.",
   "irons_nouveau.wind.iron_slash": "The selected allied creature dashes and slashes along its own view. Retains the native frost interaction.",
-  "irons_nouveau.wind.aeropic": "The selected allied creature performs the native aerial spinning lunge along its own view."
+  "irons_nouveau.wind.aeropic": "The selected allied creature performs the native aerial spinning lunge along its own view.",
+  "irons_nouveau.apprentice.bloody_arrow": "Replaces the projectile with a blood arrow. Successful hits release healing orbs for the caster and allies; killing a target doubles their number.",
+  "irons_nouveau.apprentice.blood_brand": "Replaces the projectile with a blood kunai. A successful hit engraves a non-player creature; its death causes a blood burst that heals the caster. Higanbana empowers the burst.",
+  "irons_nouveau.apprentice.higanbana": "Summons a stationary cursed blade in front of yourself or an ally, or at the selected position. It performs the native four-strike sequence, drains life and empowers Blood Brand bursts."
 }

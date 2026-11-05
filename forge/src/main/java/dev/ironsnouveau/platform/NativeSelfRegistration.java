@@ -13,6 +13,7 @@ public final class NativeSelfRegistration {
         if(!event.getRegistryKey().equals(Registries.ITEM))return;
         for(var id:NativeSpellIndex.spells()) {
             var manual=dev.ironsnouveau.compat.wind.WindManualCatalog.register(id);
+            if(manual==null)manual=dev.ironsnouveau.compat.apprentice.ApprenticeManualCatalog.register(id);
             var glyph=manual!=null?manual:GlyphCatalog.addNative(id);
             if(glyph!=null)event.register(Registries.ITEM,glyph.getRegistryName(),glyph::getGlyph);
         }

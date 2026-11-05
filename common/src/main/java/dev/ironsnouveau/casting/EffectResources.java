@@ -183,6 +183,8 @@ public final class EffectResources {
         if (origin != null && (BuiltInRegistries.ENTITY_TYPE.getKey(entity.getType()).getNamespace().equals("irons_spellbooks")
                 || (dev.ironsnouveau.compat.wind.WindManualCatalog.owns(origin.spell())
                     && BuiltInRegistries.ENTITY_TYPE.getKey(entity.getType()).getNamespace().equals("wind_spellbooks"))
+                || (dev.ironsnouveau.compat.apprentice.ApprenticeManualCatalog.owns(origin.spell())
+                    && BuiltInRegistries.ENTITY_TYPE.getKey(entity.getType()).getNamespace().equals("apprenticecodex"))
                 || entity instanceof io.redspace.ironsspellbooks.entity.spells.ExtendedEvokerFang
                 || entity instanceof io.redspace.ironsspellbooks.entity.spells.ExtendedFireworkRocket)
                 && (!(entity instanceof NativeCastCarrier carrier) || carrier.ironsNouveau$session() == null)) {

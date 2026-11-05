@@ -55,6 +55,8 @@ public final class NativeFormAugment extends AbstractAugment implements dev.arsc
                 ? "spell."+spellId.getNamespace()+"."+spellId.getPath():super.getLocalizationKey();
     }
     @Override public net.minecraft.network.chat.Component getBookDescLang() {
+        if(dev.ironsnouveau.compat.apprentice.ApprenticeManualCatalog.owns(spellId))
+            return net.minecraft.network.chat.Component.translatable("irons_nouveau.apprentice."+spellId.getPath());
         return spellId!=null&&dev.ironsnouveau.compat.wind.WindManualCatalog.owns(spellId)
                 ? net.minecraft.network.chat.Component.translatable("irons_nouveau.wind."+spellId.getPath()):super.getBookDescLang();
     }
