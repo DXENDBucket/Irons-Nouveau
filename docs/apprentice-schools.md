@@ -21,12 +21,12 @@
 
 | 法术 | ID | 状态 |
 | --- | --- | --- |
-| 热能加工 | `apprenticecodex:thermal_process` | 待手动适配 |
-| 魔法长矛 | `apprenticecodex:magic_spear` | 待手动适配 |
-| 匠艺轰击 | `apprenticecodex:artisan_smash` | 待手动适配 |
-| 燃烧喷流 | `apprenticecodex:combustion_jet` | 待手动适配 |
-| 引火 | `apprenticecodex:catch_flame` | 待手动适配 |
-| 热能斩击 | `apprenticecodex:thermal_slice` | 待手动适配 |
+| 热能加工 | `apprenticecodex:thermal_process` | 已手动接入，见 [火焰适配](apprentice-fire.md) |
+| 魔法长矛 | `apprenticecodex:magic_spear` | 已手动接入，见 [火焰适配](apprentice-fire.md) |
+| 匠艺轰击 | `apprenticecodex:artisan_smash` | 已手动接入，见 [火焰适配](apprentice-fire.md) |
+| 燃烧喷流 | `apprenticecodex:combustion_jet` | 已手动接入，见 [火焰适配](apprentice-fire.md) |
+| 引火 | `apprenticecodex:catch_flame` | 已手动接入，见 [火焰适配](apprentice-fire.md) |
+| 热能斩击 | `apprenticecodex:thermal_slice` | 已手动接入，见 [火焰适配](apprentice-fire.md) |
 
 ### ice
 

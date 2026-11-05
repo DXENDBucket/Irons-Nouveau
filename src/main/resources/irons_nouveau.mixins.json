@@ -86,7 +86,18 @@
     "ApprenticePermafrostAccess",
     "ApprenticeFrostRuneBurstMixin",
     "ApprenticeIceProjectileMixin",
-    "ApprenticeLunarHomingMixin"
+    "ApprenticeLunarHomingMixin",
+    "ApprenticeFireSpearAccess",
+    "ApprenticeFireSmashAccess",
+    "ApprenticeFireJetAccess",
+    "ApprenticeFireSliceAccess",
+    "ApprenticeFireProcessAccess",
+    "ApprenticeFireWaveAccess",
+    "ApprenticeCatchTargetMixin",
+    "ApprenticeFireProjectileMixin",
+    "ApprenticeFireSpearMotion",
+    "ApprenticeThermalEmitterMixin",
+    "ApprenticeThermalSlicePoseMixin"
   ],
   "client": [
     "NativeSiphonRenderingMixin",

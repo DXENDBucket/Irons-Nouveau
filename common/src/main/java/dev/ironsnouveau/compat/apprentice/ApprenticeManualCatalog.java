@@ -9,13 +9,27 @@ import net.minecraft.resources.ResourceLocation;
 /** Only explicitly implemented adapters intercept the generic fallback. Native types load lazily. */
 public final class ApprenticeManualCatalog {
     public static boolean owns(ResourceLocation id) {
-        return id != null && id.getNamespace().equals("apprenticecodex") && java.util.Set.of("bloody_arrow", "blood_brand", "higanbana", "mist_form", "frost_rune", "inscribe_ice", "totem_of_permafrost", "lunar_aim").contains(id.getPath());
+        return id != null && id.getNamespace().equals("apprenticecodex") && java.util.Set.of("bloody_arrow", "blood_brand", "higanbana", "mist_form", "frost_rune", "inscribe_ice", "totem_of_permafrost", "lunar_aim", "magic_spear", "artisan_smash", "thermal_process", "thermal_slice", "catch_flame", "combustion_jet").contains(id.getPath());
     }
     public static AbstractSpellPart register(ResourceLocation id) {
         return owns(id) ? Loaded.register(id) : null;
     }
     private static final class Loaded {
+        static AbstractSpellPart fire(ResourceLocation id){
+            boolean spear=id.getPath().equals("magic_spear");
+            if(spear||id.getPath().equals("artisan_smash")){
+                var form=new NativeFormAugment(spear?NativeSpellIndex.glyphId(id):dev.ironsnouveau.platform.Locations.id("irons_nouveau","glyph_native/apprenticecodex/artisan_smash_projectile"),id,id.getPath(),SpellSchools.ELEMENTAL_FIRE,new FireProjectileAdapter(spear),0,SpellTier.ONE);
+                GlyphCatalog.addForm(form);if(spear)return form;
+            }
+            dev.ironsnouveau.api.LocationSpellAdapter adapter=switch(id.getPath()){
+                case "artisan_smash"->new ArtisanSmashAdapter();case "combustion_jet"->new CombustionJetAdapter();
+                case "catch_flame"->new CatchFlameAdapter();case "thermal_process"->new ThermalWeaponAdapter(true);
+                case "thermal_slice"->new ThermalWeaponAdapter(false);default->throw new IllegalArgumentException(id.toString());
+            };
+            return GlyphCatalog.addManual(new dev.ironsnouveau.api.GlyphDefinition(NativeSpellIndex.glyphId(id),id,id.getPath(),1,0,SpellTier.ONE,SpellSchools.ELEMENTAL_FIRE,id.getPath().equals("catch_flame"),java.util.Set.of("thermal_process","combustion_jet").contains(id.getPath()),adapter));
+        }
         static AbstractSpellPart register(ResourceLocation id) {
+            if(java.util.Set.of("magic_spear","artisan_smash","thermal_process","thermal_slice","catch_flame","combustion_jet").contains(id.getPath()))return fire(id);
             dev.ironsnouveau.api.LocationSpellAdapter ice = switch(id.getPath()) {
                 case "frost_rune" -> new FrostRuneAdapter();
                 case "inscribe_ice" -> new InscribeIceAdapter();

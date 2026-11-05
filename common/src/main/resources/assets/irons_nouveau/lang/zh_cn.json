@@ -299,5 +299,13 @@
   "irons_nouveau.apprentice.inscribe_ice.projectile.name": "冰霜铭刻·冰匕首",
   "irons_nouveau.apprentice.inscribe_ice.projectile.description": "将 Ars 弹射物替换为单把冰匕首，保留刻痕与冻结爆发。费用按原生齐射数量分摊，可独立配置。",
   "irons_nouveau.apprentice.lunar_aim.projectile.name": "月之瞄准·月箭",
-  "irons_nouveau.apprentice.lunar_aim.projectile.description": "将 Ars 弹射物替换为单支月箭，保留原生爆发。普通弹射可追踪，其他形态沿用 Ars 轨迹。费用、吟唱与冷却默认各为原生齐射的四分之一，可配置。"
+  "irons_nouveau.apprentice.lunar_aim.projectile.description": "将 Ars 弹射物替换为单支月箭，保留原生爆发。普通弹射可追踪，其他形态沿用 Ars 轨迹。费用、吟唱与冷却默认各为原生齐射的四分之一，可配置。",
+  "irons_nouveau.apprentice.magic_spear": "将弹射物替换为追踪魔法长矛，保留推进、爆炸和原生特效。特殊形态由该形态控制飞行。",
+  "irons_nouveau.apprentice.artisan_smash": "在自身、友军或选定位置召唤发射器，沿执行方向略微上抬发射爆炸榴弹。",
+  "irons_nouveau.apprentice.artisan_smash.projectile.name": "匠艺轰击·榴弹",
+  "irons_nouveau.apprentice.artisan_smash.projectile.description": "将弹射物替换为一发匠艺榴弹。普通弹射物沿原生抛物线飞行，特殊形态保留其轨迹。",
+  "irons_nouveau.apprentice.combustion_jet": "从自身、友军或选定位置沿指定方向发出火浪，伤害、点燃并击退沿途敌人。延长时效增加燃烧时间。",
+  "irons_nouveau.apprentice.catch_flame": "在选中处引燃火焰，对附近敌人造成伤害；已燃烧的敌人受到原生穿透伤害。方块点燃遵循原生权限与配置。",
+  "irons_nouveau.apprentice.thermal_process": "从自身、友军或固定位置持续喷射火焰，伤害敌人并加工沿途物品。持续消耗魔力，魔力不足时停止。",
+  "irons_nouveau.apprentice.thermal_slice": "令自身或友军短距冲刺后拔刀斩击，削弱敌人的火焰抗性。位置触发时在该处朝指定方向斩击。"
 }

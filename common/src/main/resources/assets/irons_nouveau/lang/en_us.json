@@ -299,5 +299,13 @@
   "irons_nouveau.apprentice.inscribe_ice.projectile.name": "Inscribe Ice: Dagger",
   "irons_nouveau.apprentice.inscribe_ice.projectile.description": "Replace an Ars projectile with one native ice dagger, retaining notch and freeze-burst mechanics. Single-shot costs are divided by native volley count and configurable.",
   "irons_nouveau.apprentice.lunar_aim.projectile.name": "Lunar Aim: Arrow",
-  "irons_nouveau.apprentice.lunar_aim.projectile.description": "Replace an Ars projectile with one lunar arrow. Normal projectiles retain native homing; other forms keep Ars motion. Mana, chant and cooldown default to one quarter of the native volley and are configurable."
+  "irons_nouveau.apprentice.lunar_aim.projectile.description": "Replace an Ars projectile with one lunar arrow. Normal projectiles retain native homing; other forms keep Ars motion. Mana, chant and cooldown default to one quarter of the native volley and are configurable.",
+  "irons_nouveau.apprentice.magic_spear": "Replaces a projectile with a native homing Magic Spear, retaining its booster and explosion. Special forms control its trajectory.",
+  "irons_nouveau.apprentice.artisan_smash": "Summons a launcher at yourself, an ally or a selected position and fires an explosive shell slightly above the execution direction.",
+  "irons_nouveau.apprentice.artisan_smash.projectile.name": "Artisan Smash: Shell",
+  "irons_nouveau.apprentice.artisan_smash.projectile.description": "Replaces a projectile with one native explosive shell. Normal projectiles use its ballistic arc; special forms retain their own trajectory.",
+  "irons_nouveau.apprentice.combustion_jet": "Emits a moving fire wave from yourself, an ally or a selected position. Damages, burns and knocks back enemies. Duration augments extend burning.",
+  "irons_nouveau.apprentice.catch_flame": "Ignites the selected location and damages nearby enemies, using native penetrating damage against burning targets. Block ignition respects native permissions and configuration.",
+  "irons_nouveau.apprentice.thermal_process": "Continuously projects fire from yourself, an ally or a fixed position, damaging enemies and processing items in its path. Consumes mana over time and stops when mana runs out.",
+  "irons_nouveau.apprentice.thermal_slice": "Dashes yourself or an ally forward, then draws a blade that weakens enemy fire resistance. At a position, slashes along the chosen direction without moving the caster."
 }
