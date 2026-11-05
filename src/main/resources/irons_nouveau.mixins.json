@@ -174,7 +174,13 @@
     "ApprenticePrecisionPoseMixin",
     "ApprenticeSlashAccess",
     "ApprenticeSlashPoseMixin",
-    "ApprenticeArcherBowMixin"
+    "ApprenticeArcherBowMixin",
+    "ApprenticeAutoTurretAccess",
+    "ApprenticeAutoTurretMixin",
+    "ApprenticeBoundDurationMixin",
+    "ApprenticeBoundSwordAccess",
+    "ApprenticeBoundBowItemMixin",
+    "ApprenticeTrunkAccess"
   ],
   "client": [
     "NativeSiphonRenderingMixin",

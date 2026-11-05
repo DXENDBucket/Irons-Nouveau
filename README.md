@@ -1,5 +1,7 @@
 # Iron & Nouveau / Iron 与新生魔艺
 
+唤魔第二批接入自动炮塔、随行宝箱、召唤单手剑和召唤战弓，复用原生弹药、玩家储物与临时武器回收。补弹和造箭使用联动配置的 Mana 来源。双版本构建及静态核验完成，运行与外观待验证，见 [唤魔工具与炮塔](docs/apprentice-evocation-tools.md)。
+
 唤魔首批接入多重魔弓、羽刃风暴、斩击之刃和精准利刃；羽刃另有独立弹射物替换版。保留原生弓群、羽翼射击过程、刀刃拖尾与精准利刃掉落判定。双版本构建／静态核验完成，运行与客户端画面待验证，见 [唤魔首批](docs/apprentice-evocation.md)。
 
 开发分支已手动接入学徒法典的鲜血、冰霜、火焰和全部雷电法术，以及神圣系全部十四种（[首批四种](docs/apprentice-holy.md)、[持续法术三种](docs/apprentice-holy-channels.md)、[防御三种](docs/apprentice-holy-defense.md)、[星辉／融月](docs/apprentice-celestial.md)与[神降临／偶像修复](docs/apprentice-holy-final.md)）；雷系枪械提供完整射击组，手枪／步枪另有独立点射。进度与验证边界见 [按流派适配](docs/apprentice-schools.md)、[枪械与炮台](docs/apprentice-guns.md)。

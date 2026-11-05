@@ -7,7 +7,8 @@ public final class MobSpellAttributes {
                 (actor,target)->!target.hasEffect(io.redspace.ironsspellbooks.registries.MobEffectRegistry.CHARGED.get()));
         bus.addListener((net.minecraftforge.event.entity.EntityAttributeModificationEvent event)->{
             for(var type:event.getTypes())if(type!=net.minecraft.world.entity.EntityType.PLAYER)
-                for(var key:java.util.List.of(io.redspace.ironsspellbooks.api.registry.AttributeRegistry.MAX_MANA,
+                for(var key:java.util.List.of(io.redspace.ironsspellbooks.api.registry.AttributeRegistry.SUMMON_DAMAGE,
+                io.redspace.ironsspellbooks.api.registry.AttributeRegistry.MAX_MANA,
                 io.redspace.ironsspellbooks.api.registry.AttributeRegistry.MANA_REGEN,
                 io.redspace.ironsspellbooks.api.registry.AttributeRegistry.SPELL_POWER,
                 io.redspace.ironsspellbooks.api.registry.AttributeRegistry.CAST_TIME_REDUCTION,

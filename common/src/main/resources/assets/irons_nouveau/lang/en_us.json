@@ -363,5 +363,9 @@
   "irons_nouveau.apprentice.slash_blade": "Conjures a forward sweeping blade at the executor or a chosen position. Retains the native strike area and reduced damage through obstructions.",
   "irons_nouveau.apprentice.precision_jack": "Conjures a short-range slicing knife at the executor or a chosen position. Retains native looting and extra-drop rolls; higher spell levels primarily improve those rewards.",
   "irons_nouveau.apprentice.feather_rush.projectile.name": "Feather Rush: Feather",
-  "irons_nouveau.apprentice.feather_rush.projectile.description": "Replaces a projectile with one feather that immediately follows the form trajectory. Each feather costs one native mana pulse; chant and cooldown are divided across the full barrage."
+  "irons_nouveau.apprentice.feather_rush.projectile.description": "Replaces a projectile with one feather that immediately follows the form trajectory. Each feather costs one native mana pulse; chant and cooldown are divided across the full barrage.",
+  "irons_nouveau.apprentice.auto_turret": "Places an automatic turret on a supported surface at the hit position. It targets nearby enemies and consumes ammunition. Its owner can right-click to spend mana restocking it; an empty turret disappears after a short delay.",
+  "irons_nouveau.apprentice.companion_trunk": "Summons a native companion trunk for yourself or an allied player. Casting again dismisses an empty trunk; a loaded trunk is recalled when distant instead of having its contents erased.",
+  "irons_nouveau.apprentice.bound_sword": "Grants yourself or an allied player a temporary sword, storing the original main-hand item. Retains native dual-wield compatibility and item recovery. Extend Time increases its lifetime.",
+  "irons_nouveau.apprentice.bound_bow": "Grants yourself or an allied player a temporary bow, storing the original main-hand item. Retains native ammunition and enchantments; the wielder spends mana to forge arrows when out of ammunition. Extend Time increases its lifetime."
 }

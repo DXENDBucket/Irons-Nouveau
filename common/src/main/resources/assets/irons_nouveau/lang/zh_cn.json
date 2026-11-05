@@ -363,5 +363,9 @@
   "irons_nouveau.apprentice.slash_blade": "在执行者或指定位置唤出刀刃，向前方横斩。保留原生斩击范围及穿透遮挡时的伤害衰减。",
   "irons_nouveau.apprentice.precision_jack": "在执行者或指定位置挥出短距离利刃。保留原生抢夺与额外掉落判定；提高法术等级主要提升这些掉落收益。",
   "irons_nouveau.apprentice.feather_rush.projectile.name": "羽刃风暴：羽刃",
-  "irons_nouveau.apprentice.feather_rush.projectile.description": "将弹射物替换为一枚羽刃，沿形态给出的轨迹直接飞行。每枚消耗一次原生射击的魔力，吟唱与冷却按整场羽刃数量分摊。"
+  "irons_nouveau.apprentice.feather_rush.projectile.description": "将弹射物替换为一枚羽刃，沿形态给出的轨迹直接飞行。每枚消耗一次原生射击的魔力，吟唱与冷却按整场羽刃数量分摊。",
+  "irons_nouveau.apprentice.auto_turret": "在命中位置的支撑面上安放自动炮塔。炮塔会瞄准附近敌人并消耗弹药；主人可右键耗蓝补弹，耗尽弹药后会在短暂延迟后消失。",
+  "irons_nouveau.apprentice.companion_trunk": "为自身或友军玩家唤出原生随行宝箱。再次施放可收回空箱；装有物品时会尝试召回远处的宝箱，不会强行清除其中的物品。",
+  "irons_nouveau.apprentice.bound_sword": "为自身或友军玩家召唤临时单手剑，暂存原主手物品。保留原生双持兼容和回收规则；延长时效可延长武器存在时间。",
+  "irons_nouveau.apprentice.bound_bow": "为自身或友军玩家召唤临时战弓，暂存原主手物品。保留原生弹药与附魔；无箭时由持弓者耗蓝造箭。延长时效可延长武器存在时间。"
 }
