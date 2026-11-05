@@ -119,7 +119,10 @@
     "ApprenticeGunYawMixin",
     "ApprenticeFlyPitchMixin",
     "ApprenticeFieldManagerMixin",
-    "ApprenticeFieldStaffMixin"
+    "ApprenticeFieldStaffMixin",
+    "ApprenticeSacredArrowAccess",
+    "ApprenticeSacredArrowMixin",
+    "ApprenticeSenseEvilAccess"
   ],
   "client": [
     "NativeCastingMovementMixin",

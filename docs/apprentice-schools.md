@@ -55,23 +55,23 @@
 
 ### holy
 
-14 种原生法术已完成初步考察，机制、适配边界和建议批次见 [神圣系审查](apprentice-holy-review.md)。尚未开始手动实现。
+首批四种已接入，见 [神圣首批适配](apprentice-holy.md)。其余机制与建议批次见 [神圣系审查](apprentice-holy-review.md)。
 
 | 法术 | ID | 状态 |
 | --- | --- | --- |
-| 法师微光 | `apprenticecodex:mage_light` | 待手动适配 |
+| 法师微光 | `apprenticecodex:mage_light` | 已手动接入，见 [神圣首批适配](apprentice-holy.md) |
 | 方阵冲锋 | `apprenticecodex:phalanx_charge` | 待手动适配 |
 | 魔力充能 | `apprenticecodex:mana_charge` | 待手动适配 |
 | 力场护盾 | `apprenticecodex:force_field` | 待手动适配 |
-| 邪恶感知 | `apprenticecodex:sense_evil` | 待手动适配 |
+| 邪恶感知 | `apprenticecodex:sense_evil` | 已手动接入，见 [神圣首批适配](apprentice-holy.md) |
 | 星辉闪耀 | `apprenticecodex:illuminate_stellar` | 待手动适配 |
 | 融月之力 | `apprenticecodex:unite_luna` | 待手动适配 |
 | 秘术护盾 | `apprenticecodex:mystic_shield` | 待手动适配 |
 | 神降临 | `apprenticecodex:divine_possession` | 待手动适配 |
 | 魔力修复 | `apprenticecodex:mana_mending` | 待手动适配 |
-| 巫师灯 | `apprenticecodex:wizardlamp` | 待手动适配 |
+| 巫师灯 | `apprenticecodex:wizardlamp` | 已手动接入，见 [神圣首批适配](apprentice-holy.md) |
 | 偶像修复 | `apprenticecodex:idol_reconstruction` | 待手动适配 |
-| 神圣之箭 | `apprenticecodex:sacred_arrow` | 待手动适配 |
+| 神圣之箭 | `apprenticecodex:sacred_arrow` | 已手动接入，见 [神圣首批适配](apprentice-holy.md) |
 | 锁定射线 | `apprenticecodex:lock_on_ray` | 待手动适配 |
 
 ### nature

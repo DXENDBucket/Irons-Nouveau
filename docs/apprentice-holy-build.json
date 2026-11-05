@@ -1,0 +1,33 @@
+{
+  "version": "0.17.45",
+  "branch": "feature/apprentice-schools",
+  "start_commit": "d2f17e9",
+  "worktree": "C:\\Users\\57991\\Documents\\MinecraftDev\\parallel-workspaces\\iron-apprentice-schools-20261105\\Irons-Nouveau",
+  "core": "a74ee1c8073a12ee38a7fa3fcf53ef3742232bcb",
+  "core_tracked_status": "",
+  "native": "Apprentice Codex official 1.0.1, NeoForge 1.21.1 and Forge 1.20.1",
+  "scope": [
+    "sacred_arrow projectile replacement",
+    "mage_light placement effect",
+    "wizardlamp placement effect",
+    "sense_evil player detection effect"
+  ],
+  "localization": "Names use original spell.apprenticecodex.* keys. Four names and Sacred Sign/Mage Light Torch/Wizardlamp Lantern terms checked against official bundled zh_cn.json; no upstream keys overridden.",
+  "neo_tests": "All 9 required passed in isolated holy namespace; build/apprentice-holy-test2.log. Only this batch was run.",
+  "test_fixture_correction": "48-block native mark selection crossed adjacent GameTest fixtures. Normal-arrow and speed fixtures now use separate heights, and native arrow queries filter original owner.",
+  "absent_test": "All 1 required passed without Apprentice/Wind; build/apprentice-holy-absent.log.",
+  "forge": "Main and test compilation, reobfuscated distribution and native selector checks passed; build/apprentice-holy-build.log. Runtime not retried: pinned Core ProjectileGlyphTypeMixin getTypeName mismatch in Ars 4.12.7 remains outside this task.",
+  "hooks": [
+    "build/apprentice-holy-neoforge-hooks.json",
+    "build/apprentice-holy-forge-hooks.json"
+  ],
+  "client_visuals": "Not manually verified. Original arrow renderer/trails, light block entities and SenseEvilHighlightsPacket reused.",
+  "artifacts": {
+    "build/libs/irons-nouveau-0.17.45-mc1.21.1-neoforge.jar": "fe4ecff7f0b8de71186f5b4ed884b6612fc62a2519aef3b9c166b80ced4f1339",
+    "forge/build/libs/irons-nouveau-0.17.45-mc1.20.1-forge.jar": "e34bf5d0adb331316d5758b8903b96eb88cca5300799ff8e7e32cde19268fb1c",
+    "build/libs/irons-nouveau-0.17.45-sources.jar": "8c47d50d0c10d0269f93e6e37e2c8d17cbc759d237324e6bc9947c164f0739f8",
+    "forge/build/libs/irons-nouveau-0.17.45-sources.jar": "d333e6ea49e49e53eb5a29c06ae78f480f4dd5ac112f0703192c4acc4e1941c4"
+  },
+  "deployed": false,
+  "published": false
+}

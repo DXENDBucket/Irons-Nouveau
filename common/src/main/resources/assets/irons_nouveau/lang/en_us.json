@@ -324,5 +324,9 @@
   "irons_nouveau.apprentice.bullet_stream": "Channels a native minigun from yourself, an ally or a fixed position, retaining spin-up, firing and spin-down. Consumes mana over time; stops when mana runs out.",
   "irons_nouveau.apprentice.dual_acrobat": "Summons dual guns at yourself, an ally or a fixed position. After startup they fire alternating shots, consuming mana over time.",
   "irons_nouveau.apprentice.fly_swatter": "Locks onto the selected enemy and releases a native homing missile salvo. Self, ally and position execution seek an enemy in the execution direction. Area augments distribute locks nearby and increase blast radius.",
-  "irons_nouveau.apprentice.field_overseer": "Places a native lightning turret. Retains its internal mana store and replenishes it from its nearby owner through the selected mana pool."
+  "irons_nouveau.apprentice.field_overseer": "Places a native lightning turret. Retains its internal mana store and replenishes it from its nearby owner through the selected mana pool.",
+  "irons_nouveau.apprentice.sacred_arrow": "Launch a Sacred Arrow. Normal hits apply Sacred Sign; firing toward a marked target enables native homing and reduced piercing damage to other enemies.",
+  "irons_nouveau.apprentice.mage_light": "Place the native Mage Light Torch at the selected location.",
+  "irons_nouveau.apprentice.wizardlamp": "Place the native Wizardlamp Lantern at the selected location, including in air or water.",
+  "irons_nouveau.apprentice.sense_evil": "Reveal nearby undead and undead spawners around the selected location or allied player using native detection markers."
 }

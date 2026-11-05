@@ -324,5 +324,9 @@
   "irons_nouveau.apprentice.bullet_stream": "从自身、友军或固定位置持续使用转管机枪，保留预热、射击及收枪动画。持续消耗魔力，空蓝时停止。",
   "irons_nouveau.apprentice.dual_acrobat": "从自身、友军或固定位置召唤双枪，启动后左右交替射击。持续消耗魔力。",
   "irons_nouveau.apprentice.fly_swatter": "锁定选中的敌人，发射一组原生追踪飞弹；自身、友军或位置触发时朝执行方向寻找目标。扩散可将锁定分配给附近敌人，并扩大原生爆炸范围。",
-  "irons_nouveau.apprentice.field_overseer": "在选中处放置原生雷电炮台，自动攻击附近敌人。保留内部魔力储量，并从附近所有者所用的魔力池补充。"
+  "irons_nouveau.apprentice.field_overseer": "在选中处放置原生雷电炮台，自动攻击附近敌人。保留内部魔力储量，并从附近所有者所用的魔力池补充。",
+  "irons_nouveau.apprentice.sacred_arrow": "发射神圣之箭，普通命中会施加神圣印记。朝标记目标发射时可自动追踪，并以较低伤害贯穿途经的其他敌人。",
+  "irons_nouveau.apprentice.mage_light": "在选中处召唤原生魔法师火把，照亮周围。",
+  "irons_nouveau.apprentice.wizardlamp": "在选中处召唤原生魔法师灯笼，可放在空中或水中。",
+  "irons_nouveau.apprentice.sense_evil": "探测选中位置或受术玩家附近的亡灵与亡灵刷怪笼，向受术玩家显示原生标识。"
 }
