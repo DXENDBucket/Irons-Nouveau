@@ -71,7 +71,7 @@ public final class NativeCasting {
         return modifiers(spell.getAugments(0, caster), speed);
     }
     private static CastModifiers modifiers(List<AbstractAugment> augments, double speed) {
-        return new CastModifiers(SpellLevels.delta(augments), speed);
+        return new CastModifiers(SpellLevels.delta(augments), speed, dev.arsconflux.api.glyph.AugmentEquivalence.sum(augments, com.hollingsworth.arsnouveau.common.spell.augment.AugmentAOE.INSTANCE));
     }
     public static int level(NativeFormAugment form, CastModifiers modifiers, LivingEntity caster) {
         return modifiers.resolveLevel(dev.ironsnouveau.progression.SpellProgress.baseLevel(caster, form.spellId()));

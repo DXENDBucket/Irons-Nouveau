@@ -46,15 +46,17 @@ public final class NativeFormAugment extends AbstractAugment implements dev.arsc
             var caster = dev.arsconflux.api.context.CastContext.of(context, null, null).caster();
             if (caster == null) return null;
             int level = dev.ironsnouveau.casting.SpellLevels.resolve(caster, spellId, augments);
-            return dev.ironsnouveau.casting.TriggerMana.of(context, caster).charge(spellId, level);
+            return new dev.arsconflux.api.resource.ResourceCharge(dev.ironsnouveau.casting.TriggerMana.of(context,caster).account(),adapter.manaCost(SpellRegistry.getSpell(spellId),level,caster));
         });
     }
     public ResourceLocation spellId() { return spellId; }
     @Override public String getLocalizationKey() {
+        if(getRegistryName().getPath().endsWith("_projectile")&&spellId!=null&&spellId.getNamespace().equals("apprenticecodex"))return "irons_nouveau.apprentice."+spellId.getPath()+".projectile.name";
         return spellId!=null&&!spellId.getNamespace().equals("irons_spellbooks")
                 ? "spell."+spellId.getNamespace()+"."+spellId.getPath():super.getLocalizationKey();
     }
     @Override public net.minecraft.network.chat.Component getBookDescLang() {
+        if(getRegistryName().getPath().endsWith("_projectile")&&spellId!=null&&spellId.getNamespace().equals("apprenticecodex"))return net.minecraft.network.chat.Component.translatable("irons_nouveau.apprentice."+spellId.getPath()+".projectile.description");
         if(dev.ironsnouveau.compat.apprentice.ApprenticeManualCatalog.owns(spellId))
             return net.minecraft.network.chat.Component.translatable("irons_nouveau.apprentice."+spellId.getPath());
         return spellId!=null&&dev.ironsnouveau.compat.wind.WindManualCatalog.owns(spellId)

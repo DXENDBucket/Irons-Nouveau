@@ -188,6 +188,8 @@ public final class EffectResources {
                 || entity instanceof io.redspace.ironsspellbooks.entity.spells.ExtendedEvokerFang
                 || entity instanceof io.redspace.ironsspellbooks.entity.spells.ExtendedFireworkRocket)
                 && (!(entity instanceof NativeCastCarrier carrier) || carrier.ironsNouveau$session() == null)) {
+            if (dev.ironsnouveau.compat.apprentice.ApprenticeManualCatalog.owns(origin.spell()))
+                dev.arsconflux.api.damage.NativeSpellDamage.bind(entity,origin.context());
             long owned = ACTIVE.stream().filter(e -> !e.isRemoved() && e.getPersistentData().getCompound(KEY).hasUUID("owner")
                     && e.getPersistentData().getCompound(KEY).getUUID("owner").equals(origin.owner().getUUID())).count();
             if (ACTIVE.size() >= 4096 || owned >= 256) { return true; }

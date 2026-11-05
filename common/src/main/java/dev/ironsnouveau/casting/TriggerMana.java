@@ -24,7 +24,10 @@ public record TriggerMana(LivingEntity caster, IWrappedCaster source, ResourceAc
     }
     /** Ars upfront cost belongs to this account only when using Ars mana. */
     public boolean canBegin(ResourceLocation spell, int level, int arsUpfrontCost) {
-        return ResourceTransactions.canSpend(account(), (long)charge(spell, level).amount() + (account().reservationKey().equals(new ArsManaAccount(source).reservationKey()) ? Math.max(0, arsUpfrontCost) : 0));
+        return canBeginAmount(cost(spell,level),arsUpfrontCost);
+    }
+    public boolean canBeginAmount(int amount,int arsUpfrontCost) {
+        return ResourceTransactions.canSpend(account(), (long)Math.max(0,amount) + (account().reservationKey().equals(new ArsManaAccount(source).reservationKey()) ? Math.max(0, arsUpfrontCost) : 0));
     }
     private int cost(ResourceLocation spell, int level) { return Math.max(0, SpellRegistry.getSpell(spell).getManaCost(level)); }
     public ResourceCharge charge(ResourceLocation spell, int level) { return new ResourceCharge(account(), cost(spell, level)); }

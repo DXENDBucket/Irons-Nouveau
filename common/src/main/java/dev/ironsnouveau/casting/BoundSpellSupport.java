@@ -105,8 +105,12 @@ public abstract class BoundSpellSupport {
                 var part = parts.get(i);
                 if (!(part instanceof AbstractAugment)) action = i;
                 var id = ironSpell(part);
-                if (id != null) return TriggerMana.of(context, caster).canBegin(id,
-                        SpellLevels.resolve(caster, id, spell.getAugments(action, caster)), resolver.getResolveCost());
+                if (id != null) {
+                    int level=SpellLevels.resolve(caster,id,spell.getAugments(action,caster));
+                    if(part instanceof dev.ironsnouveau.glyph.NativeFormAugment form)
+                        return TriggerMana.of(context,caster).canBeginAmount(form.adapter().manaCost(SpellRegistry.getSpell(id),level,caster),resolver.getResolveCost());
+                    return TriggerMana.of(context,caster).canBegin(id,level,resolver.getResolveCost());
+                }
             }
             return true;
         });

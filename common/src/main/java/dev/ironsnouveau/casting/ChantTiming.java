@@ -36,6 +36,7 @@ public final class ChantTiming {
             if (nativeSpell == SpellRegistry.none() || nativeSpell.getCastType() != CastType.LONG) continue;
             int level = SpellLevels.resolve(caster, id, recipe.getAugments(action, caster));
             int ticks = Math.max(0, nativeSpell.getEffectiveCastTime(level, caster));
+            if(part instanceof NativeFormAugment form)ticks=form.adapter().chantTicks(nativeSpell,level,caster,ticks);
             result.add(ticks);
         }
         return java.util.List.copyOf(result);

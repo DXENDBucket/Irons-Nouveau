@@ -291,5 +291,13 @@
   "irons_nouveau.apprentice.bloody_arrow": "Replaces the projectile with a blood arrow. Successful hits release healing orbs for the caster and allies; killing a target doubles their number.",
   "irons_nouveau.apprentice.blood_brand": "Replaces the projectile with a blood kunai. A successful hit engraves a non-player creature; its death causes a blood burst that heals the caster. Higanbana empowers the burst.",
   "irons_nouveau.apprentice.higanbana": "Summons a stationary cursed blade in front of yourself or an ally, or at the selected position. It performs the native four-strike sequence, drains life and empowers Blood Brand bursts.",
-  "irons_nouveau.apprentice.mist_form": "Turns yourself or an ally into mist. Retains the native movement, passable-block rules, slow falling and water walking. Dealing damage ends the form; fire and holy weaknesses remain."
+  "irons_nouveau.apprentice.mist_form": "Turns yourself or an ally into mist. Retains the native movement, passable-block rules, slow falling and water walking. Dealing damage ends the form; fire and holy weaknesses remain.",
+  "irons_nouveau.apprentice.frost_rune": "Inscribe a native frost trap on the selected supporting surface. After arming it triggers its freezing blast. Duration augments change its lifetime.",
+  "irons_nouveau.apprentice.inscribe_ice": "Release the native ice-dagger fan from yourself, an ally, or a selected position. Keeps native notches and freezing bursts.",
+  "irons_nouveau.apprentice.totem_of_permafrost": "Place a native permafrost totem on valid ground at the selected location. Periodically damages and freezes enemies. Lasts six seconds before duration augments; AOE changes radius.",
+  "irons_nouveau.apprentice.lunar_aim": "Launch four native lunar arrows at a selected enemy. Self/ally execution uses the executor's look target. Preserves native homing, burst and visuals.",
+  "irons_nouveau.apprentice.inscribe_ice.projectile.name": "Inscribe Ice: Dagger",
+  "irons_nouveau.apprentice.inscribe_ice.projectile.description": "Replace an Ars projectile with one native ice dagger, retaining notch and freeze-burst mechanics. Single-shot costs are divided by native volley count and configurable.",
+  "irons_nouveau.apprentice.lunar_aim.projectile.name": "Lunar Aim: Arrow",
+  "irons_nouveau.apprentice.lunar_aim.projectile.description": "Replace an Ars projectile with one lunar arrow. Normal projectiles retain native homing; other forms keep Ars motion. Mana, chant and cooldown default to one quarter of the native volley and are configurable."
 }

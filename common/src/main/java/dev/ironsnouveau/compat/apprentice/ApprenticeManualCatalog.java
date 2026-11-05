@@ -9,13 +9,25 @@ import net.minecraft.resources.ResourceLocation;
 /** Only explicitly implemented adapters intercept the generic fallback. Native types load lazily. */
 public final class ApprenticeManualCatalog {
     public static boolean owns(ResourceLocation id) {
-        return id != null && id.getNamespace().equals("apprenticecodex") && java.util.Set.of("bloody_arrow", "blood_brand", "higanbana", "mist_form").contains(id.getPath());
+        return id != null && id.getNamespace().equals("apprenticecodex") && java.util.Set.of("bloody_arrow", "blood_brand", "higanbana", "mist_form", "frost_rune", "inscribe_ice", "totem_of_permafrost", "lunar_aim").contains(id.getPath());
     }
     public static AbstractSpellPart register(ResourceLocation id) {
         return owns(id) ? Loaded.register(id) : null;
     }
     private static final class Loaded {
         static AbstractSpellPart register(ResourceLocation id) {
+            dev.ironsnouveau.api.LocationSpellAdapter ice = switch(id.getPath()) {
+                case "frost_rune" -> new FrostRuneAdapter();
+                case "inscribe_ice" -> new InscribeIceAdapter();
+                case "totem_of_permafrost" -> new PermafrostAdapter();
+                case "lunar_aim" -> new LunarAimAdapter();
+                default -> null;
+            };
+            if(java.util.Set.of("inscribe_ice","lunar_aim").contains(id.getPath()))
+                GlyphCatalog.addForm(new NativeFormAugment(dev.ironsnouveau.platform.Locations.id("irons_nouveau","glyph_native/apprenticecodex/"+id.getPath()+"_projectile"),id,id.getPath(),SpellSchools.ELEMENTAL_WATER,new IceProjectileAdapter(id.getPath().equals("lunar_aim")),0,SpellTier.ONE));
+            if(ice!=null) return GlyphCatalog.addManual(new dev.ironsnouveau.api.GlyphDefinition(
+                NativeSpellIndex.glyphId(id),id,id.getPath(),1,0,SpellTier.ONE,SpellSchools.ELEMENTAL_WATER,
+                !id.getPath().equals("inscribe_ice"),java.util.Set.of("frost_rune","totem_of_permafrost").contains(id.getPath()),ice));
             if (id.getPath().equals("mist_form")) return GlyphCatalog.addManual(new dev.ironsnouveau.api.GlyphDefinition(
                     NativeSpellIndex.glyphId(id), id, id.getPath(), 1, 0, SpellTier.ONE,
                     dev.ironsnouveau.platform.GlyphSchools.NECROMANCY, false, true, new MistFormAdapter()));

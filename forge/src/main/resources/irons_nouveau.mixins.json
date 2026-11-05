@@ -80,7 +80,14 @@
     "ApprenticeMistAccess",
     "ApprenticeMistCollisionMixin",
     "ApprenticeMistRestrictionMixin",
-    "ApprenticeMistFluidMixin"
+    "ApprenticeMistFluidMixin",
+    "ApprenticeFrostRuneAccess",
+    "ApprenticeInscribeIceAccess",
+    "ApprenticeLunarAimAccess",
+    "ApprenticePermafrostAccess",
+    "ApprenticeFrostRuneBurstMixin",
+    "ApprenticeIceProjectileMixin",
+    "ApprenticeLunarHomingMixin"
   ],
   "client": [
     "NativeCastingMovementMixin",

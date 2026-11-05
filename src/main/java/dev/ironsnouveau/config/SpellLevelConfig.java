@@ -29,6 +29,7 @@ public final class SpellLevelConfig {
     private static List<? extends String> cachedEntries = List.of();
     private static Map<ResourceLocation, Integer> cachedLevels = Map.of();
 
+    public static final ModConfigSpec.IntValue ICE_SHOT_MANA_DIVISOR,ICE_SHOT_CHANT_DIVISOR,ICE_SHOT_COOLDOWN_DIVISOR;
     static {
         var builder = new ModConfigSpec.Builder();
         builder.comment("Iron spell base levels used by Ars glyphs. Amplify/Dampen apply after this policy.").push("spell_levels");
@@ -75,6 +76,11 @@ public final class SpellLevelConfig {
                 "Reuses Iron input scaling and CASTING_MOVESPEED. Non-player entities receive no additional restriction.",
                 "Multiple bridge casts never multiply this penalty. False disables only bridge restrictions, not native Iron casting.")
                 .define("enabled", true);
+        builder.pop();
+        builder.push("apprentice_single_projectiles");
+        ICE_SHOT_MANA_DIVISOR=builder.comment("Inscribe Ice and Lunar Aim single-projectile glyphs only. 0 divides by the native volley count at this level; 1 keeps full native cost.").defineInRange("mana_divisor",0,0,1000);
+        ICE_SHOT_CHANT_DIVISOR=builder.comment("0 uses native volley count; 1 keeps full wind-up. Native cast speed modifiers still apply.").defineInRange("chant_divisor",0,0,1000);
+        ICE_SHOT_COOLDOWN_DIVISOR=builder.comment("0 uses native volley count; 1 keeps full cooldown. Shares native cooldown; mixed full-volley recipes keep the longer cooldown.").defineInRange("cooldown_divisor",0,0,1000);
         builder.pop();
         builder.push("mana");
         USE_IRON_MANA = builder.comment("Pay player Iron glyph trigger costs from Iron's native mana pool. Enabled by default.",

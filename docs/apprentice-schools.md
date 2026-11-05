@@ -32,10 +32,10 @@
 
 | 法术 | ID | 状态 |
 | --- | --- | --- |
-| 冰霜符文 | `apprenticecodex:frost_rune` | 待手动适配 |
-| 冰霜铭刻 | `apprenticecodex:inscribe_ice` | 待手动适配 |
-| 永久冻土图腾 | `apprenticecodex:totem_of_permafrost` | 待手动适配 |
-| 月之瞄准 | `apprenticecodex:lunar_aim` | 待手动适配 |
+| 冰霜符文 | `apprenticecodex:frost_rune` | 已手动接入，见 [冰霜适配](apprentice-ice.md) |
+| 冰霜铭刻 | `apprenticecodex:inscribe_ice` | 已手动接入，见 [冰霜适配](apprentice-ice.md) |
+| 永久冻土图腾 | `apprenticecodex:totem_of_permafrost` | 已手动接入，见 [冰霜适配](apprentice-ice.md) |
+| 月之瞄准 | `apprenticecodex:lunar_aim` | 已手动接入，见 [冰霜适配](apprentice-ice.md) |
 
 ### lightning
 

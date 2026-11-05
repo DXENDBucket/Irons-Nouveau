@@ -32,6 +32,8 @@ public abstract class AbstractBridgeGlyph extends AbstractEffect implements dev.
         if(definition.adapter() instanceof NativeSelfAdapter)compatibleAugments.removeIf(a->
                 !dev.arsconflux.api.glyph.AugmentEquivalence.matches(a,AugmentAmplify.INSTANCE)
                 &&!dev.arsconflux.api.glyph.AugmentEquivalence.matches(a,AugmentDampen.INSTANCE));
+        if(definition.spellId().getNamespace().equals("apprenticecodex") && java.util.Set.of("frost_rune","inscribe_ice").contains(definition.spellId().getPath()))
+            compatibleAugments.removeIf(a->dev.arsconflux.api.glyph.AugmentEquivalence.matches(a,AugmentAOE.INSTANCE));
         spellSchools.add(definition.school());
         definition.school().addSpellPart(this);
         if (definition.supportsDuration()) {

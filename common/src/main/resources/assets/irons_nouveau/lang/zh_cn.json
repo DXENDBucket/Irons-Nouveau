@@ -291,5 +291,13 @@
   "irons_nouveau.apprentice.bloody_arrow": "将弹射物替换为鲜血之箭。成功命中后释放可供施法者与友军拾取的治疗宝珠；击杀目标时宝珠数量翻倍。",
   "irons_nouveau.apprentice.blood_brand": "将弹射物替换为血之苦无。成功命中非玩家生物后刻下烙印；目标死亡时爆发血雾并治疗施法者。彼岸之花会增强这次爆发。",
   "irons_nouveau.apprentice.higanbana": "在自身或友军身前，或选定位置召唤一把留在原地的咒刀。它会完成原生四连斩，吸取生命，并增强血之烙印的爆发。",
-  "irons_nouveau.apprentice.mist_form": "让自身或友军化为迷雾。保留原生移动增益、穿隙规则、缓降和踏水；造成伤害后解除，仍有火焰与神圣弱点。"
+  "irons_nouveau.apprentice.mist_form": "让自身或友军化为迷雾。保留原生移动增益、穿隙规则、缓降和踏水；造成伤害后解除，仍有火焰与神圣弱点。",
+  "irons_nouveau.apprentice.frost_rune": "在命中的支撑面铭刻原生冰霜符文；完成布设后触发冻结爆发。延长时效改变存续时间。",
+  "irons_nouveau.apprentice.inscribe_ice": "由自身或友军朝当前视线方向掷出整组冰匕首，也可从命中位置发射。保留原生刻痕与冻结爆发。",
+  "irons_nouveau.apprentice.totem_of_permafrost": "在命中位置的有效地面放置冻土图腾，周期性伤害并冻结附近敌人。默认持续六秒；延长时效与扩散改变持续时间和半径。",
+  "irons_nouveau.apprentice.lunar_aim": "发射四支原生月箭追踪选中的敌人；自身或友军执行时瞄准其视线中的目标。保留追踪、爆发和光效。",
+  "irons_nouveau.apprentice.inscribe_ice.projectile.name": "冰霜铭刻·冰匕首",
+  "irons_nouveau.apprentice.inscribe_ice.projectile.description": "将 Ars 弹射物替换为单把冰匕首，保留刻痕与冻结爆发。费用按原生齐射数量分摊，可独立配置。",
+  "irons_nouveau.apprentice.lunar_aim.projectile.name": "月之瞄准·月箭",
+  "irons_nouveau.apprentice.lunar_aim.projectile.description": "将 Ars 弹射物替换为单支月箭，保留原生爆发。普通弹射可追踪，其他形态沿用 Ars 轨迹。费用、吟唱与冷却默认各为原生齐射的四分之一，可配置。"
 }

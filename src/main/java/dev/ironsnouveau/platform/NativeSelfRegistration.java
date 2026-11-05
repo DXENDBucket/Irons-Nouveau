@@ -15,7 +15,12 @@ public final class NativeSelfRegistration {
             var manual=dev.ironsnouveau.compat.wind.WindManualCatalog.register(id);
             if(manual==null)manual=dev.ironsnouveau.compat.apprentice.ApprenticeManualCatalog.register(id);
             var glyph=manual!=null?manual:GlyphCatalog.addNative(id);
-            if(glyph!=null)event.register(Registries.ITEM,glyph.getRegistryName(),glyph::getGlyph);
+            if(glyph!=null) {
+                event.register(Registries.ITEM,glyph.getRegistryName(),glyph::getGlyph);
+                // A manual adapter may expose additional projectile forms of the same native spell.
+                for(var form:GlyphCatalog.forms()) if(form.spellId().equals(id)&&form!=glyph)
+                    event.register(Registries.ITEM,form.getRegistryName(),form::getGlyph);
+            }
         }
     }
 }

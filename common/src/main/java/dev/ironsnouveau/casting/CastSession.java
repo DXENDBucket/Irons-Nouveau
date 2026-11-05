@@ -61,7 +61,9 @@ public final class CastSession {
     public CastSession billing(TriggerMana mana, boolean repeatPayments) {
         this.mana = mana;
         delegate.account(mana == null ? null : mana.account());
-        delegate.billing(mana == null ? TriggerPayment.FREE : action -> mana.trigger(plan.spellId(), plan.spellLevel(), action), repeatPayments);
+        var glyph=com.hollingsworth.arsnouveau.api.registry.GlyphRegistry.getSpellPart(plan.glyphId());
+        int cost=glyph instanceof dev.ironsnouveau.glyph.NativeFormAugment form?form.adapter().manaCost(SpellRegistry.getSpell(plan.spellId()),plan.spellLevel(),caster()):Math.max(0,SpellRegistry.getSpell(plan.spellId()).getManaCost(plan.spellLevel()));
+        delegate.billing(mana == null ? TriggerPayment.FREE : action -> mana.triggerAmount(cost,action), repeatPayments);
         return this;
     }
     public boolean activate(java.util.function.BooleanSupplier action) { return delegate.activate(action); }

@@ -18,11 +18,11 @@ import net.minecraft.world.phys.*;
 import java.util.concurrent.atomic.AtomicInteger;
 
 public final class ApprenticeBloodCases {
-    private static LivingEntity cow(GameTestHelper h,int x,int z){var e=h.spawn(EntityType.COW,x,3,z);e.setNoAi(true);e.setNoGravity(true);return e;}
-    private static AbstractSpellPart part(String path){return GlyphRegistry.getSpellPart(NativeSpellIndex.glyphId(Locations.id("apprenticecodex",path)));}
+    static LivingEntity cow(GameTestHelper h,int x,int z){var e=h.spawn(EntityType.COW,x,3,z);e.setNoAi(true);e.setNoGravity(true);return e;}
+    static AbstractSpellPart part(String path){return GlyphRegistry.getSpellPart(NativeSpellIndex.glyphId(Locations.id("apprenticecodex",path)));}
     private static ResourceAccount account(AtomicInteger balance){return new ResourceAccount(){
         public Object reservationKey(){return balance;}public boolean canSpend(int n){return balance.get()>=n;}public void spend(int n){balance.addAndGet(-n);}};}
-    private static SpellContext context(GameTestHelper h,LivingEntity caster,Spell spell,AtomicInteger balance){
+    static SpellContext context(GameTestHelper h,LivingEntity caster,Spell spell,AtomicInteger balance){
         var source=new LivingCaster(caster){
             public boolean enoughMana(int amount){return balance.get()>=amount;}
             public void expendMana(int amount){balance.addAndGet(-amount);}

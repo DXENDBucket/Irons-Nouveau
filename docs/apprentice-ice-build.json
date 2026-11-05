@@ -1,0 +1,15 @@
+{
+  "core": "a74ee1c8073a12ee38a7fa3fcf53ef3742232bcb",
+  "native": "Apprentice Codex 1.0.1",
+  "scope": "four ice spells, six glyphs",
+  "neo_tests": "14 required passed (8 ice, 6 blood)",
+  "absent_test": "1 required passed",
+  "forge": "compile main and tests; reobfuscated jar; native SRG hooks checked. Runtime blocked by pinned Core getTypeName mismatch, not rerun.",
+  "client_visuals": "not manually verified",
+  "artifacts": {
+    "build/libs/irons-nouveau-0.17.45-mc1.21.1-neoforge.jar": "c44eac0bea7ae71d89b1c49690b0220fcc955a8202564632b86709b1e99d5981",
+    "forge/build/libs/irons-nouveau-0.17.45-mc1.20.1-forge.jar": "52f8a04fa1811fa29651bab1b987199103e73c31f31bf5e5ab69f882b9ef38f6"
+  },
+  "deployed": false,
+  "published": false
+}
