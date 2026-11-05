@@ -55,6 +55,8 @@
 
 ### holy
 
+14 种原生法术已完成初步考察，机制、适配边界和建议批次见 [神圣系审查](apprentice-holy-review.md)。尚未开始手动实现。
+
 | 法术 | ID | 状态 |
 | --- | --- | --- |
 | 法师微光 | `apprenticecodex:mage_light` | 待手动适配 |
