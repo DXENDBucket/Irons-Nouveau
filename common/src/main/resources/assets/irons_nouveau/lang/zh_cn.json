@@ -338,5 +338,11 @@
   "irons_nouveau.apprentice.illuminate_stellar": "在自身、友军或选定位置释放三至四颗星体。星体散开并停留片刻后，会寻找敌人发射；没有目标时消散。",
   "irons_nouveau.apprentice.unite_luna": "从自身、友军或选定位置发射月球，先减速再加速，临近地面时转为平飞。碰撞时爆炸；受到反魔法时会引发更大、伤害三倍的爆炸。",
   "irons_nouveau.apprentice.divine_possession": "使自身或友军进入神降临状态，以最强的学派法术强度施展其他学派法术。受术者必须穿戴完整的元素少女法袍。强化提升法术等级，延长时效延长状态持续时间。",
-  "irons_nouveau.apprentice.idol_reconstruction": "持续加速自身或友军玩家的不死徽记恢复。受术者必须佩戴正在恢复的徽记，持续消耗施法者的魔力；恢复完成、摘下徽记或魔力不足时结束。同一目标不能叠加此修复。"
+  "irons_nouveau.apprentice.idol_reconstruction": "持续加速自身或友军玩家的不死徽记恢复。受术者必须佩戴正在恢复的徽记，持续消耗施法者的魔力；恢复完成、摘下徽记或魔力不足时结束。同一目标不能叠加此修复。",
+  "irons_nouveau.apprentice.arcane_blast": "在选中的敌人体内引爆奥术能量。成功造成伤害后，为施法者积累奥术充能，最多三层。强化提高法术等级。",
+  "irons_nouveau.apprentice.arcane_beam": "由自身、友军或选中位置持续发出原生奥术光束。生物执行时随其视角转向，位置执行时保持入射方向。奥术充能提高伤害，并在引导结束时消耗；持续扣除施法者魔力。强化提高等级，延长时效增加引导时间。",
+  "irons_nouveau.apprentice.mana_slash": "由自身、友军或选中位置发出逐渐扩大的魔力斩波。伤害取决于施法者的武器与法术强度。保留晶刃法杖的命中法力宝珠效果；强化提高法术等级。",
+  "irons_nouveau.apprentice.mana_slash.projectile.name": "魔力斩击·弹射物",
+  "irons_nouveau.apprentice.mana_slash.projectile.description": "将弹射物替换为原生魔力斩波，保留扩大、贯穿和晶刃法杖的法力宝珠。成功伤害后接续后面的效果；强化提高等级，加速改变飞行速度。",
+  "irons_nouveau.apprentice.wavering_star": "切换自身或友军玩家的流星斗篷悬浮状态。受术者必须装备可用的斗篷，仍受斗篷能量、恢复和冲突规则限制；不凭空赋予飞行。"
 }

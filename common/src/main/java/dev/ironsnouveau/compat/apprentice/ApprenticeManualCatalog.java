@@ -9,12 +9,19 @@ import net.minecraft.resources.ResourceLocation;
 /** Only explicitly implemented adapters intercept the generic fallback. Native types load lazily. */
 public final class ApprenticeManualCatalog {
     public static boolean owns(ResourceLocation id) {
-        return id != null && id.getNamespace().equals("apprenticecodex") && java.util.Set.of("bloody_arrow", "blood_brand", "higanbana", "mist_form", "frost_rune", "inscribe_ice", "totem_of_permafrost", "lunar_aim", "magic_spear", "artisan_smash", "thermal_process", "thermal_slice", "catch_flame", "combustion_jet", "lightning_arrow", "shock", "shiden", "sky_edge", "quick_arms", "commence_fire", "breaching_enemy", "bullet_stream", "dual_acrobat", "fly_swatter", "field_overseer", "sacred_arrow", "mage_light", "wizardlamp", "sense_evil", "mana_mending", "mana_charge", "lock_on_ray", "phalanx_charge", "force_field", "mystic_shield", "illuminate_stellar", "unite_luna", "divine_possession", "idol_reconstruction").contains(id.getPath());
+        return id != null && id.getNamespace().equals("apprenticecodex") && java.util.Set.of("bloody_arrow", "blood_brand", "higanbana", "mist_form", "frost_rune", "inscribe_ice", "totem_of_permafrost", "lunar_aim", "magic_spear", "artisan_smash", "thermal_process", "thermal_slice", "catch_flame", "combustion_jet", "lightning_arrow", "shock", "shiden", "sky_edge", "quick_arms", "commence_fire", "breaching_enemy", "bullet_stream", "dual_acrobat", "fly_swatter", "field_overseer", "sacred_arrow", "mage_light", "wizardlamp", "sense_evil", "mana_mending", "mana_charge", "lock_on_ray", "phalanx_charge", "force_field", "mystic_shield", "illuminate_stellar", "unite_luna", "divine_possession", "idol_reconstruction", "arcane_blast", "arcane_beam", "mana_slash", "wavering_star").contains(id.getPath());
     }
     public static AbstractSpellPart register(ResourceLocation id) {
         return owns(id) ? Loaded.register(id) : null;
     }
     private static final class Loaded {
+        static AbstractSpellPart ender(ResourceLocation id){
+            if(id.getPath().equals("mana_slash")) GlyphCatalog.addForm(new NativeFormAugment(dev.ironsnouveau.platform.Locations.id("irons_nouveau","glyph_native/apprenticecodex/mana_slash_projectile"),id,id.getPath(),SpellSchools.MANIPULATION,new ManaSlashAdapter(),0,SpellTier.ONE));
+            dev.ironsnouveau.api.LocationSpellAdapter adapter=switch(id.getPath()){
+                case "arcane_blast"->new ArcaneBlastAdapter();case "arcane_beam"->new ArcaneBeamAdapter();case "mana_slash"->new ManaSlashAdapter();default->new WaveringStarAdapter();
+            };
+            return GlyphCatalog.addManual(new dev.ironsnouveau.api.GlyphDefinition(NativeSpellIndex.glyphId(id),id,id.getPath(),1,0,SpellTier.ONE,SpellSchools.MANIPULATION,id.getPath().equals("arcane_blast"),id.getPath().equals("arcane_beam"),adapter));
+        }
         static AbstractSpellPart holy(ResourceLocation id){
             if(id.getPath().equals("divine_possession"))
                 return GlyphCatalog.addManual(new dev.ironsnouveau.api.GlyphDefinition(NativeSpellIndex.glyphId(id),id,id.getPath(),1,0,SpellTier.ONE,SpellSchools.ABJURATION,false,true,new DivinePossessionAdapter()));
@@ -65,6 +72,7 @@ public final class ApprenticeManualCatalog {
             return GlyphCatalog.addManual(new dev.ironsnouveau.api.GlyphDefinition(NativeSpellIndex.glyphId(id),id,id.getPath(),1,0,SpellTier.ONE,SpellSchools.ELEMENTAL_FIRE,id.getPath().equals("catch_flame"),java.util.Set.of("thermal_process","combustion_jet").contains(id.getPath()),adapter));
         }
         static AbstractSpellPart register(ResourceLocation id) {
+            if(java.util.Set.of("arcane_blast","arcane_beam","mana_slash","wavering_star").contains(id.getPath()))return ender(id);
             if(java.util.Set.of("sacred_arrow","mage_light","wizardlamp","sense_evil","mana_mending","mana_charge","lock_on_ray","phalanx_charge","force_field","mystic_shield","illuminate_stellar","unite_luna","divine_possession","idol_reconstruction").contains(id.getPath()))return holy(id);
             if(java.util.Set.of("quick_arms","commence_fire","breaching_enemy","bullet_stream","dual_acrobat","fly_swatter","field_overseer").contains(id.getPath()))return guns(id);
             if(java.util.Set.of("lightning_arrow","shock","shiden","sky_edge").contains(id.getPath()))return lightning(id);

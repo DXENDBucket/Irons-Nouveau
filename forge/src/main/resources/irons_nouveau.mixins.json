@@ -144,6 +144,11 @@
     "ApprenticePhalanxFlashMixin",
     "ApprenticeCelestialAccess",
     "ApprenticeDivineAccess",
+    "ApprenticeArcaneBlastMixin",
+    "ApprenticeArcaneBeamAccess",
+    "ApprenticeArcaneBeamTickMixin",
+    "ApprenticeManaSlashAccess",
+    "ApprenticeManaSlashMixin",
     "ApprenticeCelestialTickMixin",
     "ApprenticeCelestialTargetsMixin",
     "ApprenticeStellarFacingMixin"

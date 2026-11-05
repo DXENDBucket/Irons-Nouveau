@@ -2,6 +2,8 @@
 
 开发分支已手动接入学徒法典的鲜血、冰霜、火焰和全部雷电法术，以及神圣系全部十四种（[首批四种](docs/apprentice-holy.md)、[持续法术三种](docs/apprentice-holy-channels.md)、[防御三种](docs/apprentice-holy-defense.md)、[星辉／融月](docs/apprentice-celestial.md)与[神降临／偶像修复](docs/apprentice-holy-final.md)）；雷系枪械提供完整射击组，手枪／步枪另有独立点射。进度与验证边界见 [按流派适配](docs/apprentice-schools.md)、[枪械与炮台](docs/apprentice-guns.md)。
 
+末影系首批已接入奥术爆轰、奥术光束、魔力斩击与摇曳之星；斩击同时提供效果版与弹射物替换版。实际原生机制、装备要求及未运行验证的边界见 [末影首批](docs/apprentice-ender.md)。
+
 0.17.45 手动适配 Wind’s Spellbooks 的全部七种法术：风刃接入弹射物替换与环绕，龙卷风／风障接入命中落点，顺风／跃升／突进接入自身与友军执行。沿用现有魔符 ID、原生载荷、等级、资源和吟唱冷却，补充真实配方与 Instinct 提示；Wind 仍为可选依赖。详见 [Wind 手动适配](docs/wind-spellbooks.md)。
 
 0.17.44 修复 Forge 发行环境的焰刃 Mixin 启动错误：为火焰领域继承的 `setOwner` 调用补齐 SRG 映射。新增对两平台最终发行包与原生 JAR 的 Boss 能力注入点检查，不改变法术数值。
