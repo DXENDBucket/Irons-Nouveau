@@ -17,5 +17,6 @@ public final class AbilityProjectile extends AbstractAugment implements Projecti
     @Override public int getDefaultManaCost(){return 0;}
     @Override public int getCastingCost(){return 0;}
     @Override public SpellTier defaultTier(){return SpellTier.ONE;}
-    @Override public String getBookDescription(){return net.minecraft.network.chat.Component.translatable("irons_nouveau.ability."+getRegistryName().getPath()).getString();}
+    @Override public net.minecraft.network.chat.Component getBookDescLang(){return net.minecraft.network.chat.Component.translatable("irons_nouveau.ability."+getRegistryName().getPath());}
+    @Override public String getBookDescription(){return getBookDescLang().getString();}
 }

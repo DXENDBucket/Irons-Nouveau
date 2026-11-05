@@ -35,7 +35,8 @@ public final class AbilityGlyph extends AbstractEffect implements TriggerPaidGly
         if(getRegistryName().equals(IronAbility.UNDEAD_RIFT.glyphId()))return Set.of(AugmentAmplify.INSTANCE,AugmentDampen.INSTANCE,AugmentExtendTime.INSTANCE,AugmentDurationDown.INSTANCE);
         return Set.of(AugmentAmplify.INSTANCE,AugmentDampen.INSTANCE,AugmentAOE.INSTANCE,AugmentExtendTime.INSTANCE,AugmentDurationDown.INSTANCE);
     }
-    @Override public String getBookDescription(){return net.minecraft.network.chat.Component.translatable("irons_nouveau.ability."+getRegistryName().getPath()).getString();}
+    @Override public net.minecraft.network.chat.Component getBookDescLang(){return net.minecraft.network.chat.Component.translatable("irons_nouveau.ability."+getRegistryName().getPath());}
+    @Override public String getBookDescription(){return getBookDescLang().getString();}
     public void addAugmentDescriptions(Map<AbstractAugment,String> descriptions){
         describe(descriptions,AugmentAmplify.INSTANCE,"amplify");
         describe(descriptions,AugmentDampen.INSTANCE,"dampen");
