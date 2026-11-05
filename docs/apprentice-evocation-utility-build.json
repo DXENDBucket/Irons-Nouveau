@@ -1,0 +1,33 @@
+{
+  "worktree": "C:\\Users\\57991\\Documents\\MinecraftDev\\parallel-workspaces\\iron-apprentice-schools-20261105\\Irons-Nouveau",
+  "branch": "feature/apprentice-schools",
+  "coreCommit": "a74ee1c8073a12ee38a7fa3fcf53ef3742232bcb",
+  "coreTrackedChanges": "",
+  "version": "0.17.45",
+  "native": "Apprentice Codex 1.0.1 (both loaders)",
+  "artifacts": {
+    "neoforge": {
+      "path": "C:\\Users\\57991\\Documents\\MinecraftDev\\parallel-workspaces\\iron-apprentice-schools-20261105\\Irons-Nouveau\\build\\libs\\irons-nouveau-0.17.45-mc1.21.1-neoforge.jar",
+      "sha256": "8cdea224d3b9954cb6335aa122b1dd7e01b8d8aaa9c8b960e830633b051f50a5"
+    },
+    "forge": {
+      "path": "C:\\Users\\57991\\Documents\\MinecraftDev\\parallel-workspaces\\iron-apprentice-schools-20261105\\Irons-Nouveau\\forge\\build\\libs\\irons-nouveau-0.17.45-mc1.20.1-forge.jar",
+      "sha256": "521ea9776531bb74bc25839f3fdb2b1ce09f95dd1e9c094e299556114e47e776"
+    }
+  },
+  "validation": {
+    "neoBuild": "PASS",
+    "compileGameTestJava": "PASS (4 targeted cases; not executed)",
+    "forgeJarJarReobfSources": "PASS",
+    "nativeHooksProductionMappingsResourcesBothLoaders": "PASS",
+    "previousEvocationWeaponsCheckerBothLoaders": "PASS",
+    "runtime": "NOT RUN",
+    "clientVisuals": "NOT VERIFIED"
+  },
+  "deployment": {
+    "path": "C:\\Users\\57991\\Desktop\\.minecraft\\versions\\1.21.1-万法归一\\mods\\irons-nouveau-0.17.45-mc1.21.1-neoforge.jar",
+    "sha256": "8cdea224d3b9954cb6335aa122b1dd7e01b8d8aaa9c8b960e830633b051f50a5",
+    "backup": false
+  },
+  "curseforge": "NOT UPLOADED"
+}

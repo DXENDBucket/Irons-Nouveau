@@ -187,7 +187,14 @@
     "ApprenticeFujinAccess",
     "ApprenticeFujinPoseMixin",
     "ApprenticeFujinProjectileMixin",
-    "ApprenticeAssistedAimMixin"
+    "ApprenticeAssistedAimMixin",
+    "ApprenticeTiroAccess",
+    "ApprenticeTiroDataAccess",
+    "ApprenticeTiroPoseMixin",
+    "ApprenticeTiroMusketMixin",
+    "ApprenticeSearchPlacementMixin",
+    "ApprenticePocketAccess",
+    "ApprenticePocketPlacementMixin"
   ],
   "client": [
     "NativeCastingMovementMixin",
