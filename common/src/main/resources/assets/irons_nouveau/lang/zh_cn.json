@@ -307,5 +307,11 @@
   "irons_nouveau.apprentice.combustion_jet": "从自身、友军或选定位置沿指定方向发出火浪，伤害、点燃并击退沿途敌人。延长时效增加燃烧时间。",
   "irons_nouveau.apprentice.catch_flame": "在选中处引燃火焰，对附近敌人造成伤害；已燃烧的敌人受到原生穿透伤害。方块点燃遵循原生权限与配置。",
   "irons_nouveau.apprentice.thermal_process": "从自身、友军或固定位置持续喷射火焰，伤害敌人并加工沿途物品。持续消耗魔力，魔力不足时停止。",
-  "irons_nouveau.apprentice.thermal_slice": "令自身或友军短距冲刺后拔刀斩击，削弱敌人的火焰抗性。位置触发时在该处朝指定方向斩击。"
+  "irons_nouveau.apprentice.thermal_slice": "令自身或友军短距冲刺后拔刀斩击，削弱敌人的火焰抗性。位置触发时在该处朝指定方向斩击。",
+  "irons_nouveau.apprentice.lightning_arrow": "将弹射物替换为贯穿敌人的雷电箭，保留电光拖尾与命中特效。特殊形态控制其飞行，普通弹射物使用原生射程。",
+  "irons_nouveau.apprentice.shock": "以雷电打击选中的敌人，并在施法者与命中点之间留下电弧。",
+  "irons_nouveau.apprentice.shiden": "令自身或友军拔刀斩击；也可在选定位置沿指定方向斩击。保留原生削弱后的穿墙伤害。",
+  "irons_nouveau.apprentice.sky_edge": "在自身、友军或选定位置周围生成多把飞剑，短暂待机后射向前方。",
+  "irons_nouveau.apprentice.sky_edge.projectile.name": "天穹之刃·飞剑",
+  "irons_nouveau.apprentice.sky_edge.projectile.description": "将弹射物替换为一把天穹飞剑。耗蓝、吟唱和冷却默认按原生剑阵数量折算。"
 }

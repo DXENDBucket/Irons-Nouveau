@@ -307,5 +307,11 @@
   "irons_nouveau.apprentice.combustion_jet": "Emits a moving fire wave from yourself, an ally or a selected position. Damages, burns and knocks back enemies. Duration augments extend burning.",
   "irons_nouveau.apprentice.catch_flame": "Ignites the selected location and damages nearby enemies, using native penetrating damage against burning targets. Block ignition respects native permissions and configuration.",
   "irons_nouveau.apprentice.thermal_process": "Continuously projects fire from yourself, an ally or a fixed position, damaging enemies and processing items in its path. Consumes mana over time and stops when mana runs out.",
-  "irons_nouveau.apprentice.thermal_slice": "Dashes yourself or an ally forward, then draws a blade that weakens enemy fire resistance. At a position, slashes along the chosen direction without moving the caster."
+  "irons_nouveau.apprentice.thermal_slice": "Dashes yourself or an ally forward, then draws a blade that weakens enemy fire resistance. At a position, slashes along the chosen direction without moving the caster.",
+  "irons_nouveau.apprentice.lightning_arrow": "Replaces a projectile with a piercing Lightning Arrow, retaining its electric trail and impacts. Special forms control its flight; normal projectiles retain native range.",
+  "irons_nouveau.apprentice.shock": "Strikes the selected enemy with lightning and creates a native arc from the caster to the impact.",
+  "irons_nouveau.apprentice.shiden": "Draws a blade at yourself, an ally or a selected position. Retains native reduced damage through blocks.",
+  "irons_nouveau.apprentice.sky_edge": "Creates several blades around yourself, an ally or a selected position. After a brief delay, they fly toward the forward target.",
+  "irons_nouveau.apprentice.sky_edge.projectile.name": "Sky Edge: Blade",
+  "irons_nouveau.apprentice.sky_edge.projectile.description": "Replaces a projectile with one Sky Edge blade. Mana, wind-up and cooldown default to a share of the native volley."
 }

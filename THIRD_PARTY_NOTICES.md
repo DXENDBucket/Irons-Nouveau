@@ -18,7 +18,7 @@ The project icon was generated specifically for Iron & Nouveau (then named Iron'
 
 ## Apprentice Codex — native behavior adaptations
 
-MistActors adapts player movement/particle handling from Apprentice Codex to non-player recipients. Ice- and Fire-school adapters also adapt native payload initialization, placement, dash timing and channel semantics, while invoking the upstream implementations. Original source: https://github.com/hexqua/apprentice_codex (1.0.0; verified against 1.0.1 release). No original assets are copied.
+MistActors adapts player movement/particle handling from Apprentice Codex to non-player recipients. Ice-, Fire- and Lightning-school adapters also adapt native payload initialization, placement, dash timing and channel semantics, while invoking the upstream implementations. Original source: https://github.com/hexqua/apprentice_codex (1.0.0; verified against 1.0.1 release). No original assets are copied.
 
 MIT License
 

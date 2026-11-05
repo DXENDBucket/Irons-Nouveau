@@ -27,8 +27,8 @@ public final class ThermalWeaponExecution implements CastExecution {
    e.setThermalSunderedAmplifier(Math.max(0,ctx.level()-1));weapon=e;
    var dir=anchor.sample().direction();dash=new Vec3(dir.x,0,dir.z).normalize().scale(3.5/4);
   }
-  ((FireWeaponState)weapon).ironsNouveau$anchor(anchor);weapon.setCombatOwnerUuid(s.damageOwner().getUUID());
-  FireAnchors.place(weapon,anchor.sample().origin(),anchor.sample().direction());weapon.setOldPosAndRot();
+  ((AnchoredWeaponState)weapon).ironsNouveau$anchor(anchor);weapon.setCombatOwnerUuid(s.damageOwner().getUUID());
+  ApprenticeAnchors.place(weapon,anchor.sample().origin(),anchor.sample().direction());weapon.setOldPosAndRot();
   NativeSpellDamage.bind(weapon,s.context());
   if(!EffectResources.spawnOnce(ctx,weapon,s.remainingTicks()+1))return false;
   if(process)MovementRestrictions.begin(anchor.entity(),s.id(),s.remainingTicks());else ((ThermalSliceKatanaEntity)weapon).setStandby();
@@ -39,7 +39,7 @@ public final class ThermalWeaponExecution implements CastExecution {
   if(process){
    var p=anchor.sample();var right=p.direction().cross(new Vec3(0,1,0)).normalize();
    var origin=anchor.entity()==null?p.origin():p.origin().add(p.direction().scale(.5)).add(right.scale(-.7)).add(0,-.25,0);
-   FireAnchors.place(weapon,origin,p.direction());
+   ApprenticeAnchors.place(weapon,origin,p.direction());
    if(age<10)return false;
    // First native ten-tick emission is prepaid by BridgeGlyph; no damage or processing after failed upkeep.
    if(age>10&&age%10==0&&!s.activate(()->true))return true;

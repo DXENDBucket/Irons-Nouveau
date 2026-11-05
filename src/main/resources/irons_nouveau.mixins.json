@@ -97,7 +97,14 @@
     "ApprenticeFireProjectileMixin",
     "ApprenticeFireSpearMotion",
     "ApprenticeThermalEmitterMixin",
-    "ApprenticeThermalSlicePoseMixin"
+    "ApprenticeThermalSlicePoseMixin",
+    "ApprenticeLightningArrowAccess",
+    "ApprenticeShockAccess",
+    "ApprenticeShidenAccess",
+    "ApprenticeSkyEdgeAccess",
+    "ApprenticeShidenPoseMixin",
+    "ApprenticeSkyEdgeProjectileMixin",
+    "ApprenticeLightningArrowMixin"
   ],
   "client": [
     "NativeSiphonRenderingMixin",

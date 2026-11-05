@@ -41,17 +41,17 @@
 
 | 法术 | ID | 状态 |
 | --- | --- | --- |
-| 天穹之刃 | `apprenticecodex:sky_edge` | 待手动适配 |
+| 天穹之刃 | `apprenticecodex:sky_edge` | 已手动接入，见 [雷电首批适配](apprentice-lightning.md) |
 | 开火指令 | `apprenticecodex:commence_fire` | 待手动适配 |
 | 速射魔枪 | `apprenticecodex:quick_arms` | 待手动适配 |
 | 破敌霰弹 | `apprenticecodex:breaching_enemy` | 待手动适配 |
 | 弹幕洪流 | `apprenticecodex:bullet_stream` | 待手动适配 |
 | 飞弹发射器 | `apprenticecodex:fly_swatter` | 待手动适配 |
-| 雷霆冲击 | `apprenticecodex:shock` | 待手动适配 |
+| 雷霆冲击 | `apprenticecodex:shock` | 已手动接入，见 [雷电首批适配](apprentice-lightning.md) |
 | 双枪杂技 | `apprenticecodex:dual_acrobat` | 待手动适配 |
 | 领域监视者 | `apprenticecodex:field_overseer` | 待手动适配 |
-| 紫电 | `apprenticecodex:shiden` | 待手动适配 |
-| 雷电箭 | `apprenticecodex:lightning_arrow` | 待手动适配 |
+| 紫电 | `apprenticecodex:shiden` | 已手动接入，见 [雷电首批适配](apprentice-lightning.md) |
+| 雷电箭 | `apprenticecodex:lightning_arrow` | 已手动接入，见 [雷电首批适配](apprentice-lightning.md) |
 
 ### holy
 

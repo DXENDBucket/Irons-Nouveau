@@ -1,0 +1,15 @@
+{
+  "core": "a74ee1c8073a12ee38a7fa3fcf53ef3742232bcb",
+  "native": "Apprentice Codex 1.0.1",
+  "scope": "first four lightning spells, five glyphs; seven remaining lightning spells pending",
+  "neo_tests": "33 required passed (10 lightning, 9 fire, 8 ice, 6 blood)",
+  "absent_test": "1 required passed",
+  "forge": "Main and test compilation, production native hook checks, reobfuscated distribution passed. Runtime blocked by pinned Core getTypeName mismatch, not rerun.",
+  "client_visuals": "not manually verified; native straight trail approximation on curved lightning-arrow carriers needs in-game review",
+  "artifacts": {
+    "build/libs/irons-nouveau-0.17.45-mc1.21.1-neoforge.jar": "8d3f820b92a66f955dc8c99d7d7683f24299dfee5d43ec150881d263a2b37e25",
+    "forge/build/libs/irons-nouveau-0.17.45-mc1.20.1-forge.jar": "9151823d1c9c64331b83f5fc94414874b6d58138b1a66a47384794d49aa30d30"
+  },
+  "deployed": false,
+  "published": false
+}
