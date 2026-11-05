@@ -67,10 +67,10 @@
 | 星辉闪耀 | `apprenticecodex:illuminate_stellar` | 已接入完整效果，见 [星辉／融月](apprentice-celestial.md)；双版本构建／发行包检查通过，运行待验证 |
 | 融月之力 | `apprenticecodex:unite_luna` | 已接入完整效果，见 [星辉／融月](apprentice-celestial.md)；双版本构建／发行包检查通过，运行待验证 |
 | 秘术护盾 | `apprenticecodex:mystic_shield` | 已手动接入，见 [神圣防御法术](apprentice-holy-defense.md) |
-| 神降临 | `apprenticecodex:divine_possession` | 待手动适配 |
+| 神降临 | `apprenticecodex:divine_possession` | 自身／友军装备门槛增益，原生状态与粒子 |
 | 魔力修复 | `apprenticecodex:mana_mending` | 已手动接入，见 [神圣持续法术](apprentice-holy-channels.md) |
 | 巫师灯 | `apprenticecodex:wizardlamp` | 已手动接入，见 [神圣首批适配](apprentice-holy.md) |
-| 偶像修复 | `apprenticecodex:idol_reconstruction` | 待手动适配 |
+| 偶像修复 | `apprenticecodex:idol_reconstruction` | 玩家自身／友军不死徽记持续修复，原生恢复与同步 |
 | 神圣之箭 | `apprenticecodex:sacred_arrow` | 已手动接入，见 [神圣首批适配](apprentice-holy.md) |
 | 锁定射线 | `apprenticecodex:lock_on_ray` | 已手动接入，见 [神圣持续法术](apprentice-holy-channels.md) |
 

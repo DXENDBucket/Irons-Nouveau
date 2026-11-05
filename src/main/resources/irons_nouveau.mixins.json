@@ -142,6 +142,7 @@
     "ApprenticeMysticVisualMixin",
     "ApprenticePhalanxFlashMixin",
     "ApprenticeCelestialAccess",
+    "ApprenticeDivineAccess",
     "ApprenticeCelestialTickMixin",
     "ApprenticeCelestialTargetsMixin",
     "ApprenticeStellarFacingMixin"

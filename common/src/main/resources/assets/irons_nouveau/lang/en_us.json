@@ -336,5 +336,7 @@
   "irons_nouveau.apprentice.force_field": "Maintain a force field on yourself or an ally. Each interception costs additional mana from the caster.",
   "irons_nouveau.apprentice.mystic_shield": "Maintain a frontal shield on yourself or an ally. Stores blocked damage and releases a counterattack when the stance ends; counterspells suppress the release.",
   "irons_nouveau.apprentice.illuminate_stellar": "Release three to four stars from yourself, an ally, or a chosen position. They drift and pause before seeking enemies to launch at, fading when no target is found.",
-  "irons_nouveau.apprentice.unite_luna": "Launch a moon from yourself, an ally, or a chosen position. It slows, accelerates, and levels out near the ground. Impact causes an explosion; antimagic triggers a larger explosion with triple damage."
+  "irons_nouveau.apprentice.unite_luna": "Launch a moon from yourself, an ally, or a chosen position. It slows, accelerates, and levels out near the ground. Impact causes an explosion; antimagic triggers a larger explosion with triple damage.",
+  "irons_nouveau.apprentice.divine_possession": "Grants Divine Possession to yourself or an ally, using their strongest school power for other schools. The recipient must wear a complete Element Maiden Robe set. Amplify raises the spell level; Extend Time increases the duration.",
+  "irons_nouveau.apprentice.idol_reconstruction": "Channels to accelerate the recovery of your own or an allied player's equipped Undying Emblem. Continuously consumes the caster's mana and ends when recovery completes, the emblem is removed, or mana runs out. Reconstruction cannot stack on one recipient."
 }
