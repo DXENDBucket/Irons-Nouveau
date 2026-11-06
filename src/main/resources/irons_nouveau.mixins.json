@@ -237,7 +237,13 @@
     "ApprenticeMoonLightAccess",
     "ApprenticeMoonLightSpawnMixin",
     "ApprenticeMoonLightKatanaMixin",
-    "ApprenticeMoonLightCutMixin"
+    "ApprenticeMoonLightCutMixin",
+    "ApprenticeLensAccess",
+    "ApprenticeLensSafetyAccess",
+    "ApprenticeLensDataAccess",
+    "ApprenticeLensSafetyMixin",
+    "ApprenticeLensCancelMixin",
+    "ApprenticeLensCleanupMixin"
   ],
   "client": [
     "NativeSiphonRenderingMixin",
@@ -246,7 +252,8 @@
     "NativeElectrocuteRenderingMixin",
     "TelekinesisTargetColorMixin",
     "NativeGlyphModelMixin",
-    "NativeGlyphAtlasMixin"
+    "NativeGlyphAtlasMixin",
+    "ApprenticeLensClientMixin"
   ],
   "injectors": {
     "defaultRequire": 1

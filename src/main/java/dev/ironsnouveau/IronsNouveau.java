@@ -27,6 +27,7 @@ public final class IronsNouveau {
         bus.addListener(dev.ironsnouveau.network.SiphonRayVisualPayload::register);
         bus.addListener(dev.ironsnouveau.network.TelekinesisVisualPayload::register);
         bus.addListener(dev.ironsnouveau.network.CastingMovementPayload::register);
+        bus.addListener(dev.ironsnouveau.network.LensStatePayload::register);
         container.registerConfig(net.neoforged.fml.config.ModConfig.Type.SERVER,
                 dev.ironsnouveau.config.SpellLevelConfig.SPEC, "irons_nouveau-server.toml");
         dev.ironsnouveau.progression.SpellProgress.register(bus, NeoForge.EVENT_BUS);

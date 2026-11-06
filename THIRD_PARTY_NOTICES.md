@@ -57,3 +57,5 @@ Nature alchemy adapters reference Apprentice’s Codex Compound Phial, Extract P
 Apprentice Codex eldritch adapters reference the installed native Deep Sensor effect/listener, Spectral Wing player lifecycle, and Echo Arrow projectiles/core at runtime. No native implementation, models, textures, sounds or rendering code are bundled. See docs/apprentice-eldritch.md.
 
 Apprentice Codex Moon Light and Mana Transcription integrations invoke native weapon/cut completion, counterspell, enchantment selection, experience and inventory operations at runtime. Their upstream implementation, renderers, models, textures and sounds are not bundled. See docs/apprentice-moon-transcription.md.
+
+Apprentice Codex eldritch completion references native Palette Shift reception, Echo Cast equipment state, Otherworld Lens placement/session/client culling controller, and the optional native Malum Soul Conversion bridge at runtime. No upstream or Malum implementation or assets are bundled. See docs/apprentice-eldritch-final.md.

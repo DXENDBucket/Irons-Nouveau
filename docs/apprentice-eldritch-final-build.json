@@ -1,0 +1,65 @@
+{
+  "batch": "apprentice-eldritch-completion",
+  "version": "0.17.45",
+  "baseCommit": "930d8b7",
+  "coreCommit": "a74ee1c8073a12ee38a7fa3fcf53ef3742232bcb",
+  "coreTrackedChanges": false,
+  "native": "Apprentice Codex 1.0.1 on both platforms",
+  "glyphs": [
+    "palette_shift",
+    "echo_cast",
+    "otherworld_lens",
+    "soul_conversion"
+  ],
+  "manualNativeSpells": 94,
+  "eldritchManualCoverage": "9/9 registered spells; Soul Conversion remains disabled in Forge exactly as upstream",
+  "platformDifferences": [
+    "Forge upstream SoulConversion isEnabled and checkPreCastConditions always false, no Neo Malum charge-debt API; retained disabled state"
+  ],
+  "equipmentFollowupScope": "Native staff casts, not arbitrary Ars spell replay",
+  "builds": {
+    "neoforge": "PASS: build compileGameTestJava",
+    "forge": "PASS: jarJar reobfJarJar sourcesJar"
+  },
+  "staticChecks": {
+    "neoforge": "PASS",
+    "forge": "PASS: native entrypoints and pick/getBlockState production call mappings"
+  },
+  "gameTests": {
+    "newCases": 8,
+    "previousPendingCases": 6,
+    "compiled": "PASS (NeoForge)",
+    "runtime": "NOT RUN; physical memory fluctuated below 1GB, latest check about 0.3GB",
+    "pendingNamespaces": [
+      "irons_nouveau_apprentice_eldritch_final",
+      "irons_nouveau_apprentice_moon_transcription"
+    ],
+    "forge": "NOT RUN",
+    "withoutApprentice": "NOT RUN this batch"
+  },
+  "artifacts": {
+    "neoforge": {
+      "path": "C:\\Users\\57991\\Documents\\MinecraftDev\\parallel-workspaces\\iron-apprentice-schools-20261105\\Irons-Nouveau\\build\\libs\\irons-nouveau-0.17.45-mc1.21.1-neoforge.jar",
+      "sha256": "7819304E47195B4B9FDF00F4BAB041C4278E211E9B52C4292DFAC330AEE5C85C"
+    },
+    "forge": {
+      "path": "C:\\Users\\57991\\Documents\\MinecraftDev\\parallel-workspaces\\iron-apprentice-schools-20261105\\Irons-Nouveau\\forge\\build\\libs\\irons-nouveau-0.17.45-mc1.20.1-forge.jar",
+      "sha256": "6FA7CA195304A504FF594717850DF021B76DBFD0FE39D9196BDBCA596E862240"
+    }
+  },
+  "deployment": {
+    "path": "C:\\Users\\57991\\Desktop\\.minecraft\\versions\\1.21.1-万法归一\\mods\\irons-nouveau-0.17.45-mc1.21.1-neoforge.jar",
+    "previousSha256": "1FBD4112C86E8C141792A8F9EFEB8CA0250B44AEF3239BE26D30C65CA1B03C36",
+    "sha256": "7819304E47195B4B9FDF00F4BAB041C4278E211E9B52C4292DFAC330AEE5C85C",
+    "backupCreated": false,
+    "time": "2026-11-06T13:07:04.692767+08:00"
+  },
+  "notVerified": [
+    "14 prepared runtime cases",
+    "Client lens/smart-cull behavior and native staff reception/replay",
+    "Malum-installed positive charge-recovery case",
+    "Forge runtime",
+    "Optional Apprentice absence startup with new client payload"
+  ],
+  "curseforge": "NOT UPLOADED"
+}

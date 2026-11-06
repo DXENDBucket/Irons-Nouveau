@@ -8,6 +8,10 @@ import java.util.function.Supplier;
 /** Registry holders differ between Minecraft versions; effect rules remain shared. */
 public final class Effects {
     private Effects() {}
+    public static String snapshot(LivingEntity entity, Supplier<MobEffect> effect) {
+        var state=entity.getEffect(effect.get());
+        return state==null?null:state.getDuration()+":"+state.getAmplifier();
+    }
     public static MobEffectInstance create(Supplier<MobEffect> effect, int ticks) {
         return create(effect, ticks, 0);
     }

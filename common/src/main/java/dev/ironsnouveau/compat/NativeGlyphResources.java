@@ -66,6 +66,8 @@ public final class NativeGlyphResources {
                 scroll.addProperty("item","apprenticecodex:spell_side_edge");
             else if(id.getNamespace().equals("apprenticecodex") && id.getPath().equals("call_broom"))
                 scroll.addProperty("tag","irons_nouveau:apprentice_brooms");
+            else if(id.getNamespace().equals("apprenticecodex") && java.util.Set.of("palette_shift","echo_cast","soul_conversion").contains(id.getPath()))
+                scroll.addProperty("item","apprenticecodex:"+switch(id.getPath()){case "palette_shift"->"pastel_staff";case "echo_cast"->"multicast_echo_staff";default->"mana_soul_transducer";});
             else if(id.getNamespace().equals("apprenticecodex") && id.getPath().equals("extract"))
                 scroll.addProperty("item","apprenticecodex:alchemists_flask");
             else {scroll.addProperty("type","irons_nouveau:spell_scroll");scroll.addProperty("spell",id.toString());}

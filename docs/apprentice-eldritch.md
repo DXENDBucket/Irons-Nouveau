@@ -30,4 +30,4 @@
 
 ## 后续
 
-后续已接入月光斩和魔力转写，见 [月光斩与转写](apprentice-moon-transcription.md)。邪术手动进度 5/9；仍待色彩转换、回响施法、异界透镜及灵魂转化。前两种依赖专用装备和后续施法事件，异界透镜依赖玩家操作流程，灵魂转化还受 Malum 安装与原生装备门槛限制。
+月光斩与魔力转写见 [第二批](apprentice-moon-transcription.md)。另外四种已接入，见 [邪术收尾](apprentice-eldritch-final.md)，邪术手动进度现为 9/9；原生装备与可选模组条件保留。

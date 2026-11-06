@@ -8,9 +8,13 @@ import net.minecraftforge.network.simple.SimpleChannel;
 
 public final class ForgeNetwork {
     private static final SimpleChannel CHANNEL = NetworkRegistry.newSimpleChannel(
-            dev.ironsnouveau.platform.Locations.id("irons_nouveau", "main"), () -> "3", "3"::equals, "3"::equals);
+            dev.ironsnouveau.platform.Locations.id("irons_nouveau", "main"), () -> "4", "4"::equals, "4"::equals);
     private ForgeNetwork() {}
     public static void register() {
+        CHANNEL.messageBuilder(LensStatePayload.class, 5, NetworkDirection.PLAY_TO_CLIENT)
+                .encoder((p,b) -> { b.writeUUID(p.token()); b.writeVarInt(p.entityId()); b.writeResourceLocation(p.dimension()); b.writeVarInt(p.remaining()); })
+                .decoder(b -> new LensStatePayload(b.readUUID(), b.readVarInt(), b.readResourceLocation(), b.readVarInt()))
+                .consumerMainThread((p,c) -> ClientReceiver.lens(p)).add();
         CHANNEL.messageBuilder(ChantStatePayload.class, 0, NetworkDirection.PLAY_TO_CLIENT)
                 .encoder((p,b) -> { b.writeUUID(p.token()); b.writeVarInt(p.duration()); b.writeVarInt(p.remaining()); })
                 .decoder(b -> new ChantStatePayload(b.readUUID(), b.readVarInt(), b.readVarInt()))
@@ -40,6 +44,7 @@ public final class ForgeNetwork {
     }
     // This class is referenced only by client-bound handlers, never loaded on a dedicated server.
     private static final class ClientReceiver {
+        static void lens(LensStatePayload p) { dev.ironsnouveau.client.LensClientState.accept(p); }
         static void telekinesis(TelekinesisVisualPayload p) { dev.ironsnouveau.client.TelekinesisVisuals.accept(p.data()); }
         static void siphon(SiphonRayVisualPayload p) { dev.ironsnouveau.client.SiphonRayVisuals.accept(p); }
         static void chant(ChantStatePayload p) { dev.ironsnouveau.client.ChantHudState.accept(p); }
