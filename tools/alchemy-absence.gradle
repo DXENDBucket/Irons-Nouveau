@@ -1,0 +1,9 @@
+// Isolate the vanilla-only test: old Apprentice test helper method signatures require its classes at scan time.
+gradle.projectsEvaluated {
+    def project = gradle.rootProject
+    project.sourceSets.gameTest.java.setSrcDirs([project.file('src/gameTest/java')])
+    project.sourceSets.gameTest.java.setIncludes(['dev/ironsnouveau/AlchemyAbsenceGameTests.java'])
+    def isolatedClasses = project.layout.buildDirectory.dir('classes/java/alchemyAbsence')
+    project.tasks.named('compileGameTestJava').configure { destinationDirectory.set(isolatedClasses) }
+    project.sourceSets.gameTest.output.classesDirs.setFrom(isolatedClasses)
+}

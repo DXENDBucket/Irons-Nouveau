@@ -51,3 +51,5 @@ Apprentice Codex nature batch references native Healing Bloom, Graced Rain, Heav
 Nature utility adapters reference Apprentice’s Codex Harvest Moon, Earth Forge and Treasure Divination at runtime, including native harvesting/placement jobs and treasure scan messages. No upstream implementation or assets are embedded.
 
 Nature machine adapters reference Apprentice’s Codex Tiny Lumberjack, World Flatter and Grind Runner entities and native tool/processing callbacks at runtime. Their upstream models, animations, textures and implementation are not embedded.
+
+Nature alchemy adapters reference Apprentice’s Codex Compound Phial, Extract Potion, Alchemist’s Flask helpers and vanilla potion payloads at runtime. Upstream potion models, textures, renderers and implementation are not embedded.

@@ -1,0 +1,63 @@
+{
+  "batch": "apprentice-nature-alchemy-final",
+  "version": "0.17.45",
+  "baseCommit": "1496afd",
+  "coreCommit": "a74ee1c8073a12ee38a7fa3fcf53ef3742232bcb",
+  "coreTrackedChanges": false,
+  "native": "Apprentice Codex 1.0.1 on both platforms",
+  "nativeSpells": [
+    "compound_phial",
+    "extract"
+  ],
+  "glyphs": [
+    "compound_phial",
+    "extract",
+    "extract_projectile"
+  ],
+  "natureManualCoverage": "12/12 native spells",
+  "builds": {
+    "forge": "PASS: jarJar reobfJarJar sourcesJar",
+    "neoforge": "PASS: runGameTestServer build"
+  },
+  "staticChecks": {
+    "forge": "PASS; mapped native hit accessor, Throwable tick and ThrownPotion cloud hooks",
+    "neoforge": "PASS"
+  },
+  "gameTests": {
+    "log": "build/nature-alchemy-test.log",
+    "withoutApprentice": "PASS: All 1 required tests passed; vanilla-only fixture isolated",
+    "withApprentice": "PASS: All 7 required tests passed",
+    "forge": "NOT RUN",
+    "heap": "800m",
+    "testHarnessNotes": [
+      "Old optional-native test helper signatures require fixture isolation for absence checks",
+      "Old speed-effect string assertion replaced by direct vanilla effect check"
+    ],
+    "absenceLog": "build/nature-alchemy-absence.log"
+  },
+  "artifacts": {
+    "forge": {
+      "sha256": "DDA7E4017941BAFCC34923634D9C8507BE3C17141D5C253D8480DD31334655F4",
+      "path": "C:\\Users\\57991\\Documents\\MinecraftDev\\parallel-workspaces\\iron-apprentice-schools-20261105\\Irons-Nouveau\\forge\\build\\libs\\irons-nouveau-0.17.45-mc1.20.1-forge.jar"
+    },
+    "neoforge": {
+      "sha256": "9FC52ADE1127D575C5E619804B568237C8BA7F414D14855F85FB88DB7DE97150",
+      "path": "C:\\Users\\57991\\Documents\\MinecraftDev\\parallel-workspaces\\iron-apprentice-schools-20261105\\Irons-Nouveau\\build\\libs\\irons-nouveau-0.17.45-mc1.21.1-neoforge.jar"
+    }
+  },
+  "deployment": {
+    "backupCreated": false,
+    "path": "C:/Users/57991/Desktop/.minecraft/versions/1.21.1-万法归一/mods/irons-nouveau-0.17.45-mc1.21.1-neoforge.jar",
+    "time": "2026-11-06T11:27:34.1712767+08:00",
+    "previousSha256": "884D75ABDB270FB679273A32CFC697762CF016E7698279C1084D1C1EB54CC46B",
+    "sha256": "9FC52ADE1127D575C5E619804B568237C8BA7F414D14855F85FB88DB7DE97150"
+  },
+  "notVerified": [
+    "Client models colors and particles",
+    "Forge runtime",
+    "All flask enchantment combinations",
+    "Third-party potion items",
+    "Material-limited symmetric scatter"
+  ],
+  "curseforge": "NOT UPLOADED"
+}

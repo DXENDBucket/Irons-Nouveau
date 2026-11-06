@@ -223,7 +223,14 @@
     "ApprenticeSawPoseMixin",
     "ApprenticeDrillPoseMixin",
     "ApprenticeTreeJobMixin",
-    "ApprenticeSawLoadedMixin"
+    "ApprenticeSawLoadedMixin",
+    "ApprenticePhialAccess",
+    "ApprenticeExtractAccess",
+    "AlchemyProjectileAccess",
+    "ApprenticeAlchemyStateMixin",
+    "AlchemyThrowableTickMixin",
+    "ApprenticePhialImpactMixin",
+    "AlchemyThrownPotionMixin"
   ],
   "client": [
     "NativeCastingMovementMixin",

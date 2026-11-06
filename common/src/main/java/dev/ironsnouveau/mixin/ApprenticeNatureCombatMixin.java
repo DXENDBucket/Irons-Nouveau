@@ -8,5 +8,5 @@ import org.spongepowered.asm.mixin.*;
 @Pseudo @Mixin(targets="jp.aquafactory.apprenticecodex.utility.CombatTools",remap=false)
 public abstract class ApprenticeNatureCombatMixin {
  @WrapMethod(method="isProtectedCombatTarget",remap=false)
- private static boolean ironsNouveau$allies(Entity target,Entity owner,CombatTools.CombatTargetPolicy policy,Operation<Boolean> original){return NaturePayload.protects(target)||dev.ironsnouveau.compat.apprentice.MachineBinding.protects(target)||original.call(target,owner,policy);}
+ private static boolean ironsNouveau$allies(Entity target,Entity owner,CombatTools.CombatTargetPolicy policy,Operation<Boolean> original){return NaturePayload.protects(target)||dev.ironsnouveau.compat.apprentice.MachineBinding.protects(target)||dev.ironsnouveau.compat.apprentice.AlchemyBinding.protects(target)||original.call(target,owner,policy);}
 }
