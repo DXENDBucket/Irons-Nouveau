@@ -40,6 +40,7 @@ public abstract class AbstractBridgeGlyph extends AbstractEffect implements dev.
                     || dev.arsconflux.api.glyph.AugmentEquivalence.matches(a, AugmentDampen.INSTANCE));
         spellSchools.add(definition.school());
         definition.school().addSpellPart(this);
+        dev.ironsnouveau.ArsSchoolAssignments.apply(this, definition.spellId().toString());
         if (definition.supportsDuration()) {
             compatibleAugments.add(AugmentExtendTime.INSTANCE);
             compatibleAugments.add(AugmentDurationDown.INSTANCE);

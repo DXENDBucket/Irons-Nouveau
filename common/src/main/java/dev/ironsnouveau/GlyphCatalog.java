@@ -98,6 +98,7 @@ public final class GlyphCatalog {
                 new ProjectileCastAdapter(io.redspace.ironsspellbooks.entity.spells.blood_slash.BloodSlashProjectile::new, ProjectilePayload.FULL_POWER), 0, SpellTier.ONE));
     }
     public static void configureCarriers() {
+            ArsSchoolAssignments.configureNativeDefaults();
             dev.ironsnouveau.ability.AbilityCatalog.carriers();
             for (var profile : dev.arsconflux.api.projectile.CarrierRegistry.profiles()) {
                 var glyph = profile.glyph();

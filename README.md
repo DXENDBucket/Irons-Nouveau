@@ -1,5 +1,7 @@
 # Iron & Nouveau / Iron 与新生魔艺
 
+0.17.46 为魔符补齐 Ars 原生学派，按能力划分，少量支持双学派；不预设 Conflux 自定义流派。详见 [学派表与双版本边界](docs/ars-schools.md)。
+
 学徒法典九种邪术均已手动接入，完成全部 94 种注册法术的实现覆盖。本批补齐色彩转换、回响施法、异界透镜与 Malum 条件下的灵魂转化；运行验证边界见 [邪术收尾](docs/apprentice-eldritch-final.md)。
 
 邪术新增月光斩与魔力转写：复用原生完整拔刀／空间斩与反制，转写保留双手材料、经验及附魔优先规则。见 [月光斩与转写](docs/apprentice-moon-transcription.md)。

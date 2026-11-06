@@ -14,7 +14,7 @@ import java.util.*;
 
 public final class AbilityGlyph extends AbstractEffect implements TriggerPaidGlyph {
     public final IronAbility ability;
-    public AbilityGlyph(IronAbility ability){super(ability.glyphId(),ability.name);this.ability=ability;}
+    public AbilityGlyph(IronAbility ability){super(ability.glyphId(),ability.name);dev.ironsnouveau.ArsSchoolAssignments.apply(this, ability.id().toString());this.ability=ability;}
     @Override public void onResolve(HitResult hit,Level level,LivingEntity ignored,SpellStats stats,SpellContext context,SpellResolver resolver){
         if(!(level instanceof ServerLevel world)||!isEnabled())return;
         var frame=CastContext.of(context,hit,null);

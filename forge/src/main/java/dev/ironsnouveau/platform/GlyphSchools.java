@@ -5,5 +5,5 @@ import com.hollingsworth.arsnouveau.api.spell.SpellSchools;
 
 public final class GlyphSchools {
     private GlyphSchools() {}
-    public static final SpellSchool NECROMANCY = SpellSchools.CONJURATION;
+    public static final SpellSchool NECROMANCY = SpellSchools.MANIPULATION;
 }

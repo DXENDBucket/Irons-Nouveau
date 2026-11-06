@@ -399,5 +399,6 @@
   "irons_nouveau.apprentice.palette_shift": "让自身或友方玩家手中的粉彩法杖进入接收状态。下一次原生 Iron 施法会被法杖吸收，用其学派为宝石染色并改变亲和；保留原生接收粒子与声音。需要手持对应法杖。",
   "irons_nouveau.apprentice.echo_cast": "为自身或友方玩家手中的多重回响法杖积蓄回响，可按原生配置叠加层数。随后通过该法杖施放的原生 Iron 法术会按原生规则重放，保留间隔、消耗、限制与最终冷却。需要手持对应法杖。",
   "irons_nouveau.apprentice.otherworld_lens": "在实心方块表面展开临时的异界透镜，透过它窥见背后的景象。可在自身或友方玩家正注视的表面开启，也可使用近处、无遮挡的方块选点。持续消耗施法者的魔力；到期、空蓝、离开或透镜被破坏时关闭。时效增强改变持续时间。",
-  "irons_nouveau.apprentice.soul_conversion": "将魔力转化为灵魂力量，恢复自身或友方玩家的 Malum 法杖蓄能。需要安装 Malum、装备原生魔力灵魂转换器，且当前确实需要恢复；保留原生条件与恢复行为。"
+  "irons_nouveau.apprentice.soul_conversion": "将魔力转化为灵魂力量，恢复自身或友方玩家的 Malum 法杖蓄能。需要安装 Malum、装备原生魔力灵魂转换器，且当前确实需要恢复；保留原生条件与恢复行为。",
+  "ars_nouveau.school.necromancy": "灵魂学派"
 }

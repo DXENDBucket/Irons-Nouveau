@@ -8,7 +8,7 @@ import java.util.List;
 
 public final class AbilityProjectile extends AbstractAugment implements ProjectileForm {
     public final IronAbility ability=IronAbility.FIERY_DAGGER;
-    public AbilityProjectile(){super(IronAbility.FIERY_DAGGER.glyphId(),IronAbility.FIERY_DAGGER.name);}
+    public AbilityProjectile(){super(IronAbility.FIERY_DAGGER.glyphId(),IronAbility.FIERY_DAGGER.name);dev.ironsnouveau.ArsSchoolAssignments.apply(this, ability.id().toString());}
     @Override public boolean replace(EntityProjectileSpell carrier,CarrierProfile profile){return DaggerFlight.replace(carrier,profile);}
     @Override public ResourceCharge initialCharge(SpellContext context,List<AbstractAugment> augments){
         var frame=dev.arsconflux.api.context.CastContext.of(context,null,null);

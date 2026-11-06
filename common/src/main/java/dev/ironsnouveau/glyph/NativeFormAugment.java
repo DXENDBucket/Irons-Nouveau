@@ -35,6 +35,7 @@ public final class NativeFormAugment extends AbstractAugment implements dev.arsc
         this.adapter = adapter;
         this.manaCost = manaCost;
         spellSchools.add(school); school.addSpellPart(this);
+        dev.ironsnouveau.ArsSchoolAssignments.apply(this, spell.toString());
     }
     @Override public boolean replace(com.hollingsworth.arsnouveau.common.entity.EntityProjectileSpell carrier,
                                      dev.arsconflux.api.projectile.CarrierProfile profile) {

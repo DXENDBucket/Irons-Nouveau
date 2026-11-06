@@ -1,0 +1,437 @@
+{
+  "irons_spellbooks:heal": [
+    "N"
+  ],
+  "irons_spellbooks:greater_heal": [
+    "N"
+  ],
+  "irons_spellbooks:healing_circle": [
+    "N"
+  ],
+  "irons_spellbooks:blessing_of_life": [
+    "N"
+  ],
+  "irons_spellbooks:cloud_of_regeneration": [
+    "N"
+  ],
+  "irons_spellbooks:gluttony": [
+    "N"
+  ],
+  "irons_spellbooks:blight": [
+    "N"
+  ],
+  "irons_spellbooks:fortify": [
+    "B"
+  ],
+  "irons_spellbooks:cleanse": [
+    "B"
+  ],
+  "irons_spellbooks:shield": [
+    "B"
+  ],
+  "irons_spellbooks:angel_wing": [
+    "B"
+  ],
+  "irons_spellbooks:oakskin": [
+    "B",
+    "E"
+  ],
+  "irons_spellbooks:haste": [
+    "M"
+  ],
+  "irons_spellbooks:slow": [
+    "M"
+  ],
+  "irons_spellbooks:invisibility": [
+    "M"
+  ],
+  "irons_spellbooks:counterspell": [
+    "M"
+  ],
+  "irons_spellbooks:wololo": [
+    "M"
+  ],
+  "irons_spellbooks:echoing_strikes": [
+    "M"
+  ],
+  "irons_spellbooks:blood_step": [
+    "N",
+    "M"
+  ],
+  "irons_spellbooks:frost_step": [
+    "W",
+    "M"
+  ],
+  "irons_spellbooks:summon_vex": [
+    "C",
+    "N"
+  ],
+  "irons_spellbooks:raise_dead": [
+    "C",
+    "N"
+  ],
+  "irons_spellbooks:summon_horse": [
+    "C"
+  ],
+  "irons_spellbooks:summon_swords": [
+    "C"
+  ],
+  "irons_spellbooks:lob_creeper": [
+    "C"
+  ],
+  "irons_spellbooks:chain_creeper": [
+    "C"
+  ],
+  "irons_spellbooks:scapegoat": [
+    "C"
+  ],
+  "irons_spellbooks:spectral_hammer": [
+    "C"
+  ],
+  "irons_spellbooks:summon_polar_bear": [
+    "C",
+    "W"
+  ],
+  "irons_spellbooks:root": [
+    "E"
+  ],
+  "irons_spellbooks:spider_aspect": [
+    "E"
+  ],
+  "irons_spellbooks:firefly_swarm": [
+    "C",
+    "E"
+  ],
+  "irons_spellbooks:sunbeam": [
+    "M"
+  ],
+  "irons_spellbooks:guiding_bolt": [
+    "M"
+  ],
+  "irons_spellbooks:divine_smite": [
+    "M"
+  ],
+  "irons_spellbooks:wisp": [
+    "M"
+  ],
+  "irons_spellbooks:firecracker": [
+    "F"
+  ],
+  "irons_nouveau:undead_rift": [
+    "C",
+    "N"
+  ],
+  "irons_nouveau:fiery_dagger": [
+    "F"
+  ],
+  "irons_nouveau:dagger_zone": [
+    "F"
+  ],
+  "irons_nouveau:ring_of_fire": [
+    "F"
+  ],
+  "irons_nouveau:ominous_fire_orb": [
+    "F"
+  ],
+  "irons_nouveau:expulsion": [
+    "A"
+  ],
+  "apprenticecodex:bloody_arrow": [
+    "N"
+  ],
+  "apprenticecodex:blood_brand": [
+    "N"
+  ],
+  "apprenticecodex:higanbana": [
+    "N"
+  ],
+  "apprenticecodex:mist_form": [
+    "N",
+    "M"
+  ],
+  "apprenticecodex:frost_rune": [
+    "W"
+  ],
+  "apprenticecodex:inscribe_ice": [
+    "W"
+  ],
+  "apprenticecodex:totem_of_permafrost": [
+    "W"
+  ],
+  "apprenticecodex:lunar_aim": [
+    "W"
+  ],
+  "apprenticecodex:magic_spear": [
+    "F"
+  ],
+  "apprenticecodex:artisan_smash": [
+    "F"
+  ],
+  "apprenticecodex:thermal_process": [
+    "F"
+  ],
+  "apprenticecodex:thermal_slice": [
+    "F"
+  ],
+  "apprenticecodex:catch_flame": [
+    "F"
+  ],
+  "apprenticecodex:combustion_jet": [
+    "F",
+    "A"
+  ],
+  "apprenticecodex:lightning_arrow": [
+    "A"
+  ],
+  "apprenticecodex:shock": [
+    "A"
+  ],
+  "apprenticecodex:shiden": [
+    "A"
+  ],
+  "apprenticecodex:sky_edge": [
+    "A"
+  ],
+  "apprenticecodex:field_overseer": [
+    "A"
+  ],
+  "apprenticecodex:quick_arms": [
+    "C"
+  ],
+  "apprenticecodex:commence_fire": [
+    "C"
+  ],
+  "apprenticecodex:breaching_enemy": [
+    "C"
+  ],
+  "apprenticecodex:bullet_stream": [
+    "C"
+  ],
+  "apprenticecodex:dual_acrobat": [
+    "C"
+  ],
+  "apprenticecodex:fly_swatter": [
+    "C"
+  ],
+  "apprenticecodex:sacred_arrow": [
+    "M"
+  ],
+  "apprenticecodex:mage_light": [
+    "M"
+  ],
+  "apprenticecodex:wizardlamp": [
+    "M"
+  ],
+  "apprenticecodex:sense_evil": [
+    "M"
+  ],
+  "apprenticecodex:mana_mending": [
+    "M"
+  ],
+  "apprenticecodex:mana_charge": [
+    "M"
+  ],
+  "apprenticecodex:lock_on_ray": [
+    "M"
+  ],
+  "apprenticecodex:illuminate_stellar": [
+    "M"
+  ],
+  "apprenticecodex:unite_luna": [
+    "M"
+  ],
+  "apprenticecodex:force_field": [
+    "B"
+  ],
+  "apprenticecodex:mystic_shield": [
+    "B"
+  ],
+  "apprenticecodex:phalanx_charge": [
+    "B",
+    "C"
+  ],
+  "apprenticecodex:divine_possession": [
+    "B",
+    "M"
+  ],
+  "apprenticecodex:idol_reconstruction": [
+    "C"
+  ],
+  "apprenticecodex:arcane_blast": [
+    "M"
+  ],
+  "apprenticecodex:arcane_beam": [
+    "M"
+  ],
+  "apprenticecodex:mana_slash": [
+    "M"
+  ],
+  "apprenticecodex:wavering_star": [
+    "M"
+  ],
+  "apprenticecodex:long_stride": [
+    "M"
+  ],
+  "apprenticecodex:personal_shelf": [
+    "M"
+  ],
+  "apprenticecodex:remote_eye": [
+    "M"
+  ],
+  "apprenticecodex:auto_magnet": [
+    "M"
+  ],
+  "apprenticecodex:mantis_leap": [
+    "M"
+  ],
+  "apprenticecodex:rift_hole": [
+    "M"
+  ],
+  "apprenticecodex:anchor_blink": [
+    "M"
+  ],
+  "apprenticecodex:servant_gaze": [
+    "M"
+  ],
+  "apprenticecodex:quick_blink": [
+    "M"
+  ],
+  "apprenticecodex:assist_wings": [
+    "A",
+    "M"
+  ],
+  "apprenticecodex:demicreator_wings": [
+    "A",
+    "M"
+  ],
+  "apprenticecodex:mirage_avoidance": [
+    "B",
+    "M"
+  ],
+  "apprenticecodex:manifestation_grimoire": [
+    "C",
+    "M"
+  ],
+  "apprenticecodex:archer_multiple": [
+    "C"
+  ],
+  "apprenticecodex:feather_rush": [
+    "C"
+  ],
+  "apprenticecodex:slash_blade": [
+    "C"
+  ],
+  "apprenticecodex:precision_jack": [
+    "C"
+  ],
+  "apprenticecodex:auto_turret": [
+    "C"
+  ],
+  "apprenticecodex:companion_trunk": [
+    "C"
+  ],
+  "apprenticecodex:bound_sword": [
+    "C"
+  ],
+  "apprenticecodex:bound_bow": [
+    "C"
+  ],
+  "apprenticecodex:silent_assassin": [
+    "C"
+  ],
+  "apprenticecodex:lethal_assault": [
+    "C"
+  ],
+  "apprenticecodex:tiro_volley": [
+    "C"
+  ],
+  "apprenticecodex:edge_dancer": [
+    "C"
+  ],
+  "apprenticecodex:linear_build": [
+    "C"
+  ],
+  "apprenticecodex:fujin": [
+    "A"
+  ],
+  "apprenticecodex:search_beacon": [
+    "M"
+  ],
+  "apprenticecodex:tamers_pocket": [
+    "M"
+  ],
+  "apprenticecodex:call_broom": [
+    "C",
+    "A"
+  ],
+  "apprenticecodex:healing_bloom": [
+    "E",
+    "N"
+  ],
+  "apprenticecodex:graced_rain": [
+    "W",
+    "N"
+  ],
+  "apprenticecodex:heavenly_fist": [
+    "E"
+  ],
+  "apprenticecodex:terra_resonance": [
+    "E"
+  ],
+  "apprenticecodex:earth_forge": [
+    "E"
+  ],
+  "apprenticecodex:harvest_moon": [
+    "E"
+  ],
+  "apprenticecodex:treasure_divination": [
+    "M"
+  ],
+  "apprenticecodex:tiny_lumberjack": [
+    "C",
+    "E"
+  ],
+  "apprenticecodex:world_flatter": [
+    "C",
+    "E"
+  ],
+  "apprenticecodex:grind_runner": [
+    "C",
+    "E"
+  ],
+  "apprenticecodex:compound_phial": [
+    "M"
+  ],
+  "apprenticecodex:extract": [
+    "M"
+  ],
+  "apprenticecodex:deep_sensor": [
+    "M"
+  ],
+  "apprenticecodex:echo_arrow": [
+    "M"
+  ],
+  "apprenticecodex:moon_light": [
+    "M"
+  ],
+  "apprenticecodex:mana_transcription": [
+    "M"
+  ],
+  "apprenticecodex:palette_shift": [
+    "M"
+  ],
+  "apprenticecodex:echo_cast": [
+    "M"
+  ],
+  "apprenticecodex:otherworld_lens": [
+    "M"
+  ],
+  "apprenticecodex:spectral_wing": [
+    "A",
+    "M"
+  ],
+  "apprenticecodex:soul_conversion": [
+    "N",
+    "M"
+  ]
+}
