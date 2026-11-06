@@ -198,7 +198,17 @@
     "ApprenticeEdgeMixin",
     "ApprenticeLinearAccess",
     "ApprenticeLinearDataAccess",
-    "ApprenticeLinearMixin"
+    "ApprenticeLinearMixin",
+    "ApprenticeBloomAccess",
+    "ApprenticeRainAccess",
+    "ApprenticeFistAccess",
+    "ApprenticeTerraAccess",
+    "ApprenticeBloomPayloadMixin",
+    "ApprenticeRainPayloadMixin",
+    "ApprenticeFistPayloadMixin",
+    "ApprenticeBloomDataAccess",
+    "ApprenticeBloomPlacementResult",
+    "ApprenticeNatureCombatMixin"
   ],
   "client": [
     "NativeCastingMovementMixin",

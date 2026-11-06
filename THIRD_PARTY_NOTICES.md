@@ -45,3 +45,5 @@ SOFTWARE.
 The additional Tiro Volley, Search Beacon and Tamer's Pocket integration invokes Apprentice Codex native spawning, rendering, search and pet serialization at runtime. No upstream classes, textures or models are bundled. Scoped hooks only redirect execution geometry and preserve the original owner.
 
 Apprentice Codex evocation equipment batch: Edge Dancer, Linear Build and Call Broom are integrated through runtime references to the installed native mod. No native implementation, models or textures are redistributed. See docs/apprentice-evocation-final.md.
+
+Apprentice Codex nature batch references native Healing Bloom, Graced Rain, Heavenly Fist and Terra Resonance at runtime. Native assets, entities, processing recipes and rendering remain supplied by the installed mod; no upstream assets or implementations are bundled. See docs/apprentice-nature.md.

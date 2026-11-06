@@ -1,0 +1,41 @@
+{
+  "batch": "apprentice-nature-first-four",
+  "version": "0.17.45",
+  "sourceBaseline": "8ebbcd7",
+  "coreCommit": "a74ee1c8073a12ee38a7fa3fcf53ef3742232bcb",
+  "coreVersion": "0.1.52",
+  "apprenticeCodexVersion": "1.0.1",
+  "spells": [
+    "healing_bloom",
+    "graced_rain",
+    "heavenly_fist",
+    "terra_resonance"
+  ],
+  "neoBuild": "PASS: build and compileGameTestJava",
+  "forgeBuild": "PASS: jarJar reobfJarJar sourcesJar",
+  "nativeHooksAndFinalResources": {
+    "neoforge": "PASS",
+    "forge": "PASS"
+  },
+  "gameTests": "4 compiled; NOT RUN",
+  "runtime": "NOT RUN: insufficient available memory",
+  "clientVisuals": "NOT VERIFIED",
+  "artifacts": {
+    "neoforge": {
+      "sha256": "41072F2BD8DD54B6C279332FAC1648080BC7CD365F46DAA0CE47BE97215329CE",
+      "path": "build/libs/irons-nouveau-0.17.45-mc1.21.1-neoforge.jar"
+    },
+    "forge": {
+      "sha256": "710AC3E32A087DDA170F23A749F1D9CD1B9386AC664B94806F7E2BE3FFC123B6",
+      "path": "forge/build/libs/irons-nouveau-0.17.45-mc1.20.1-forge.jar"
+    }
+  },
+  "deployment": {
+    "backupCreated": false,
+    "time": "2026-11-06T10:25:18.3499498+08:00",
+    "previousSha256": "857402047598C4D6C953A7226F1B4C9AD680BC7EFC95FD17875B1452918AD7C3",
+    "sha256": "41072F2BD8DD54B6C279332FAC1648080BC7CD365F46DAA0CE47BE97215329CE",
+    "path": "C:/Users/57991/Desktop/.minecraft/versions/1.21.1-万法归一/mods/irons-nouveau-0.17.45-mc1.21.1-neoforge.jar"
+  },
+  "curseforge": "NOT UPLOADED"
+}

@@ -80,16 +80,16 @@
 | --- | --- | --- |
 | 复合药瓶 | `apprenticecodex:compound_phial` | 待手动适配 |
 | 迷你伐木工 | `apprenticecodex:tiny_lumberjack` | 待手动适配 |
-| 恩泽之雨 | `apprenticecodex:graced_rain` | 待手动适配 |
+| 恩泽之雨 | `apprenticecodex:graced_rain` | 已手动接入，见 [自然首批](apprentice-nature.md)；双版本构建/静态检查，运行待验证 |
 | 地形平整 | `apprenticecodex:world_flatter` | 待手动适配 |
 | 大地熔炉 | `apprenticecodex:earth_forge` | 待手动适配 |
 | 研磨转轮 | `apprenticecodex:grind_runner` | 待手动适配 |
 | 宝藏占卜 | `apprenticecodex:treasure_divination` | 待手动适配 |
-| 治愈之花 | `apprenticecodex:healing_bloom` | 待手动适配 |
+| 治愈之花 | `apprenticecodex:healing_bloom` | 已手动接入，见 [自然首批](apprentice-nature.md)；双版本构建/静态检查，运行待验证 |
 | 丰收之月 | `apprenticecodex:harvest_moon` | 待手动适配 |
 | 药剂提取 | `apprenticecodex:extract` | 待手动适配 |
-| 天堂铁拳 | `apprenticecodex:heavenly_fist` | 待手动适配 |
-| 大地共鸣 | `apprenticecodex:terra_resonance` | 待手动适配 |
+| 天堂铁拳 | `apprenticecodex:heavenly_fist` | 已手动接入，见 [自然首批](apprentice-nature.md)；双版本构建/静态检查，运行待验证 |
+| 大地共鸣 | `apprenticecodex:terra_resonance` | 已手动接入，见 [自然首批](apprentice-nature.md)；双版本构建/静态检查，运行待验证 |
 
 ### ender
 
@@ -130,10 +130,10 @@
 | 召唤单手剑 | `apprenticecodex:bound_sword` | 待手动适配 |
 | 召唤战弓 | `apprenticecodex:bound_bow` | 待手动适配 |
 | 致命突袭 | `apprenticecodex:lethal_assault` | 待手动适配 |
-| 刃舞者 | `apprenticecodex:edge_dancer` | 待手动适配 |
-| 线性建造 | `apprenticecodex:linear_build` | 待手动适配 |
+| 刃舞者 | `apprenticecodex:edge_dancer` | 已手动接入，见 [唤魔装备收尾](apprentice-evocation-final.md)；运行待验证 |
+| 线性建造 | `apprenticecodex:linear_build` | 已手动接入，见 [唤魔装备收尾](apprentice-evocation-final.md)；运行待验证 |
 | 风神 | `apprenticecodex:fujin` | 待手动适配 |
-| 呼唤扫帚 | `apprenticecodex:call_broom` | 待手动适配 |
+| 呼唤扫帚 | `apprenticecodex:call_broom` | 已手动接入，见 [唤魔装备收尾](apprentice-evocation-final.md)；运行待验证 |
 
 ### eldritch
 
