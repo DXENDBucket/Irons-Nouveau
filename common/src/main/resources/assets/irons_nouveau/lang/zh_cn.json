@@ -380,5 +380,8 @@
   "irons_nouveau.apprentice.healing_bloom": "在选定地点种下治愈之花，持续提供生命恢复、伤害附近亡灵，并结出可采摘的果实。同一玩家只能拥有一株；潜行施放可替换原有花朵。需要稳固地面与生长空间。扩散可扩大作用范围。",
   "irons_nouveau.apprentice.graced_rain": "召唤持续降雨的云朵。命中实体时跟随目标，命中方块时停留其上方；雨水治疗生物、伤害亡灵，并催生雨下的植物。持续消耗魔力，空蓝或时限结束时消散。扩散增加范围，延长时效增加持续时间。",
   "irons_nouveau.apprentice.heavenly_fist": "在选定地点召唤巨拳，短暂蓄势后向下轰击，对周围敌人造成伤害与重力束缚。保留原生晶簇采收，以及安装对应模组时的物品压制功能。扩散可扩大攻击与采收范围。",
-  "irons_nouveau.apprentice.terra_resonance": "从命中的方块面向岩层内发出共鸣，搜索原生标签指定的晶簇与晶体母岩，并显示发现的位置。对自身施放时使用视线选点。仅玩家可用。"
+  "irons_nouveau.apprentice.terra_resonance": "从命中的方块面向岩层内发出共鸣，搜索原生标签指定的晶簇与晶体母岩，并显示发现的位置。对自身施放时使用视线选点。仅玩家可用。",
+  "irons_nouveau.apprentice.earth_forge": "在命中面的外侧逐步铺出泥土。潜行时只生成一块；扩散可增大铺设范围。需要玩家施法，并遵守放置权限。",
+  "irons_nouveau.apprentice.harvest_moon": "收获周围成熟作物，将收获物带回身边。保留可再次生长的植株部分；佩戴匠心工艺时还能剪取羊毛。仅可由玩家对自身使用。",
+  "irons_nouveau.apprentice.treasure_divination": "持续感知附近宝藏，告知最近宝藏的距离。持续消耗魔力；宝藏过于密集时会因杂讯而中断。仅可由玩家对自身使用。"
 }

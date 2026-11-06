@@ -207,7 +207,13 @@
     "ApprenticeFistPayloadMixin",
     "ApprenticeBloomDataAccess",
     "ApprenticeBloomPlacementResult",
-    "ApprenticeNatureCombatMixin"
+    "ApprenticeNatureCombatMixin",
+    "ApprenticeEarthAccess",
+    "ApprenticeEarthJobMixin",
+    "ApprenticeHarvestAccess",
+    "ApprenticeHarvestMixin",
+    "ApprenticeTreasureAccess",
+    "ApprenticeTreasureMixin"
   ],
   "client": [
     "NativeSiphonRenderingMixin",

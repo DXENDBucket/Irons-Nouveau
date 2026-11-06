@@ -36,5 +36,5 @@ public abstract class ApprenticeLinearMixin {
   boolean placed=s.mana.triggerAmount(s.perBlock,()->original.call(world,player,template,source,pos,face,copy));if(placed)s.placed++;return placed;
  }
  @WrapOperation(method="onCast",at=@At(value="INVOKE",target="Lio/redspace/ironsspellbooks/api/spells/AbstractSpell;onCast(Lnet/minecraft/world/level/Level;ILnet/minecraft/world/entity/LivingEntity;Lio/redspace/ironsspellbooks/api/spells/CastSource;Lio/redspace/ironsspellbooks/api/magic/MagicData;)V",remap=false),remap=false)
- private void ironsNouveau$base(AbstractSpell spell,Level world,int rank,LivingEntity actor,CastSource source,MagicData data,Operation<Void> original){if(LinearBuildScope.current()==null)original.call(spell,world,rank,actor,source,data);}
+ private void ironsNouveau$base(jp.aquafactory.apprenticecodex.spell.linearbuild.LinearBuild spell,Level world,int rank,LivingEntity actor,CastSource source,MagicData data,Operation<Void> original){if(LinearBuildScope.current()==null)original.call(spell,world,rank,actor,source,data);}
 }

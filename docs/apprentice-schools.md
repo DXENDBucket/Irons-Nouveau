@@ -82,11 +82,11 @@
 | 迷你伐木工 | `apprenticecodex:tiny_lumberjack` | 待手动适配 |
 | 恩泽之雨 | `apprenticecodex:graced_rain` | 已手动接入，见 [自然首批](apprentice-nature.md)；双版本构建/静态检查，运行待验证 |
 | 地形平整 | `apprenticecodex:world_flatter` | 待手动适配 |
-| 大地熔炉 | `apprenticecodex:earth_forge` | 待手动适配 |
+| 大地熔炉 | `apprenticecodex:earth_forge` | 已手动接入，见 [自然实用法术](apprentice-nature-tools.md)；Neo 四项定向测试通过 |
 | 研磨转轮 | `apprenticecodex:grind_runner` | 待手动适配 |
-| 宝藏占卜 | `apprenticecodex:treasure_divination` | 待手动适配 |
+| 宝藏占卜 | `apprenticecodex:treasure_divination` | 已手动接入，见 [自然实用法术](apprentice-nature-tools.md)；Neo 四项定向测试通过 |
 | 治愈之花 | `apprenticecodex:healing_bloom` | 已手动接入，见 [自然首批](apprentice-nature.md)；双版本构建/静态检查，运行待验证 |
-| 丰收之月 | `apprenticecodex:harvest_moon` | 待手动适配 |
+| 丰收之月 | `apprenticecodex:harvest_moon` | 已手动接入，见 [自然实用法术](apprentice-nature-tools.md)；Neo 四项定向测试通过 |
 | 药剂提取 | `apprenticecodex:extract` | 待手动适配 |
 | 天堂铁拳 | `apprenticecodex:heavenly_fist` | 已手动接入，见 [自然首批](apprentice-nature.md)；双版本构建/静态检查，运行待验证 |
 | 大地共鸣 | `apprenticecodex:terra_resonance` | 已手动接入，见 [自然首批](apprentice-nature.md)；双版本构建/静态检查，运行待验证 |
@@ -121,18 +121,18 @@
 | 羽刃风暴 | `apprenticecodex:feather_rush` | 已手动接入，见 [唤魔首批](apprentice-evocation.md)；双版本构建／静态检查通过，运行待验证 |
 | 斩击之刃 | `apprenticecodex:slash_blade` | 已手动接入，见 [唤魔首批](apprentice-evocation.md)；双版本构建／静态检查通过，运行待验证 |
 | 精准利刃 | `apprenticecodex:precision_jack` | 已手动接入，见 [唤魔首批](apprentice-evocation.md)；双版本构建／静态检查通过，运行待验证 |
-| 自动炮塔 | `apprenticecodex:auto_turret` | 待手动适配 |
-| 随行宝箱 | `apprenticecodex:companion_trunk` | 待手动适配 |
-| 搜寻信标 | `apprenticecodex:search_beacon` | 待手动适配 |
-| 驯兽口袋 | `apprenticecodex:tamers_pocket` | 待手动适配 |
-| 静默刺客 | `apprenticecodex:silent_assassin` | 待手动适配 |
-| 齐射火铳 | `apprenticecodex:tiro_volley` | 待手动适配 |
-| 召唤单手剑 | `apprenticecodex:bound_sword` | 待手动适配 |
-| 召唤战弓 | `apprenticecodex:bound_bow` | 待手动适配 |
-| 致命突袭 | `apprenticecodex:lethal_assault` | 待手动适配 |
+| 自动炮塔 | `apprenticecodex:auto_turret` | 已手动接入，见 [适配记录](apprentice-evocation-tools.md)；运行验证边界见该记录 |
+| 随行宝箱 | `apprenticecodex:companion_trunk` | 已手动接入，见 [适配记录](apprentice-evocation-tools.md)；运行验证边界见该记录 |
+| 搜寻信标 | `apprenticecodex:search_beacon` | 已手动接入，见 [适配记录](apprentice-evocation-utility.md)；运行验证边界见该记录 |
+| 驯兽口袋 | `apprenticecodex:tamers_pocket` | 已手动接入，见 [适配记录](apprentice-evocation-utility.md)；运行验证边界见该记录 |
+| 静默刺客 | `apprenticecodex:silent_assassin` | 已手动接入，见 [适配记录](apprentice-evocation-weapons.md)；运行验证边界见该记录 |
+| 齐射火铳 | `apprenticecodex:tiro_volley` | 已手动接入，见 [适配记录](apprentice-evocation-utility.md)；运行验证边界见该记录 |
+| 召唤单手剑 | `apprenticecodex:bound_sword` | 已手动接入，见 [适配记录](apprentice-evocation-tools.md)；运行验证边界见该记录 |
+| 召唤战弓 | `apprenticecodex:bound_bow` | 已手动接入，见 [适配记录](apprentice-evocation-tools.md)；运行验证边界见该记录 |
+| 致命突袭 | `apprenticecodex:lethal_assault` | 已手动接入，见 [适配记录](apprentice-evocation-weapons.md)；运行验证边界见该记录 |
 | 刃舞者 | `apprenticecodex:edge_dancer` | 已手动接入，见 [唤魔装备收尾](apprentice-evocation-final.md)；运行待验证 |
 | 线性建造 | `apprenticecodex:linear_build` | 已手动接入，见 [唤魔装备收尾](apprentice-evocation-final.md)；运行待验证 |
-| 风神 | `apprenticecodex:fujin` | 待手动适配 |
+| 风神 | `apprenticecodex:fujin` | 已手动接入，见 [适配记录](apprentice-evocation-weapons.md)；运行验证边界见该记录 |
 | 呼唤扫帚 | `apprenticecodex:call_broom` | 已手动接入，见 [唤魔装备收尾](apprentice-evocation-final.md)；运行待验证 |
 
 ### eldritch

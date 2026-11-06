@@ -1,0 +1,57 @@
+{
+  "batch": "apprentice-nature-utilities",
+  "version": "0.17.45",
+  "baseCommit": "1ee5a7c",
+  "coreCommit": "a74ee1c8073a12ee38a7fa3fcf53ef3742232bcb",
+  "coreTrackedChanges": false,
+  "native": "Apprentice Codex 1.0.1 on both platforms",
+  "spells": [
+    "earth_forge",
+    "harvest_moon",
+    "treasure_divination"
+  ],
+  "builds": {
+    "forge": "PASS: jarJar reobfJarJar sourcesJar",
+    "neoforge": "PASS: build and compileGameTestJava"
+  },
+  "staticChecks": {
+    "forge": "PASS; includes mapped Rift ticker selector",
+    "neoforge": "PASS"
+  },
+  "gameTests": {
+    "forge": "NOT RUN",
+    "log": "build/nature-tools-test.log",
+    "heap": "1000m",
+    "neoforge": "PASS: All 4 required tests passed",
+    "namespace": "irons_nouveau_apprentice_nature_tools"
+  },
+  "startupFixes": [
+    "Rift ticker invocation owner is BlockState",
+    "LinearBuild INVOKESPECIAL wrapper uses concrete receiver"
+  ],
+  "artifacts": {
+    "forge": {
+      "path": "C:\\Users\\57991\\Documents\\MinecraftDev\\parallel-workspaces\\iron-apprentice-schools-20261105\\Irons-Nouveau\\forge\\build\\libs\\irons-nouveau-0.17.45-mc1.20.1-forge.jar",
+      "sha256": "7BDA9C2BFBD0156449A98BFEE02567FE876CD1F41115894DB08EB3E5DC98ED8E"
+    },
+    "neoforge": {
+      "path": "C:\\Users\\57991\\Documents\\MinecraftDev\\parallel-workspaces\\iron-apprentice-schools-20261105\\Irons-Nouveau\\build\\libs\\irons-nouveau-0.17.45-mc1.21.1-neoforge.jar",
+      "sha256": "B57957D4CEFC6D1C2882E23BA535F2F34CACF0939431047DED8FE671FD28F1A4"
+    }
+  },
+  "deployment": {
+    "path": "C:/Users/57991/Desktop/.minecraft/versions/1.21.1-万法归一/mods/irons-nouveau-0.17.45-mc1.21.1-neoforge.jar",
+    "backupCreated": false,
+    "sha256": "B57957D4CEFC6D1C2882E23BA535F2F34CACF0939431047DED8FE671FD28F1A4",
+    "time": "2026-11-06T10:37:56.1797176+08:00",
+    "previousSha256": "41072F2BD8DD54B6C279332FAC1648080BC7CD365F46DAA0CE47BE97215329CE"
+  },
+  "notVerified": [
+    "Client visuals and sounds",
+    "Lootr co-installation",
+    "Craftsmans Delight shearing",
+    "Third-party claim permissions",
+    "Forge runtime"
+  ],
+  "curseforge": "NOT UPLOADED"
+}
