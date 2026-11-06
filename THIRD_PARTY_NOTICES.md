@@ -55,3 +55,5 @@ Nature machine adapters reference Apprentice’s Codex Tiny Lumberjack, World Fl
 Nature alchemy adapters reference Apprentice’s Codex Compound Phial, Extract Potion, Alchemist’s Flask helpers and vanilla potion payloads at runtime. Upstream potion models, textures, renderers and implementation are not embedded.
 
 Apprentice Codex eldritch adapters reference the installed native Deep Sensor effect/listener, Spectral Wing player lifecycle, and Echo Arrow projectiles/core at runtime. No native implementation, models, textures, sounds or rendering code are bundled. See docs/apprentice-eldritch.md.
+
+Apprentice Codex Moon Light and Mana Transcription integrations invoke native weapon/cut completion, counterspell, enchantment selection, experience and inventory operations at runtime. Their upstream implementation, renderers, models, textures and sounds are not bundled. See docs/apprentice-moon-transcription.md.

@@ -1,0 +1,51 @@
+{
+  "batch": "apprentice-moon-transcription",
+  "version": "0.17.45",
+  "baseCommit": "dc3716a",
+  "coreCommit": "a74ee1c8073a12ee38a7fa3fcf53ef3742232bcb",
+  "coreTrackedChanges": false,
+  "native": "Apprentice Codex 1.0.1 on both platforms",
+  "glyphs": [
+    "moon_light",
+    "mana_transcription"
+  ],
+  "eldritchManualCoverage": "5/9 native spells",
+  "builds": {
+    "neoforge": "PASS: build compileGameTestJava",
+    "forge": "PASS: jarJar reobfJarJar sourcesJar"
+  },
+  "staticChecks": {
+    "neoforge": "PASS",
+    "forge": "PASS: all optional native methods and mapped Minecraft geometry/spawn callsites"
+  },
+  "gameTests": {
+    "prepared": 6,
+    "compiled": "PASS (NeoForge)",
+    "runtime": "NOT RUN: available physical memory remained around 0.5GB",
+    "forge": "NOT RUN",
+    "withoutApprentice": "NOT RUN this batch; @Pseudo optional hooks only, no new vanilla hooks"
+  },
+  "artifacts": {
+    "neoforge": {
+      "path": "C:\\Users\\57991\\Documents\\MinecraftDev\\parallel-workspaces\\iron-apprentice-schools-20261105\\Irons-Nouveau\\build\\libs\\irons-nouveau-0.17.45-mc1.21.1-neoforge.jar",
+      "sha256": "1FBD4112C86E8C141792A8F9EFEB8CA0250B44AEF3239BE26D30C65CA1B03C36"
+    },
+    "forge": {
+      "path": "C:\\Users\\57991\\Documents\\MinecraftDev\\parallel-workspaces\\iron-apprentice-schools-20261105\\Irons-Nouveau\\forge\\build\\libs\\irons-nouveau-0.17.45-mc1.20.1-forge.jar",
+      "sha256": "F372D7718F4563E5D850A2FE304F38B6DCCFEFAC719F27891B3CFE588F51E8F3"
+    }
+  },
+  "deployment": {
+    "path": "C:\\Users\\57991\\Desktop\\.minecraft\\versions\\1.21.1-万法归一\\mods\\irons-nouveau-0.17.45-mc1.21.1-neoforge.jar",
+    "previousSha256": "1DFBC74789DC28E18CC3142CEE273CC937B90AB8F238ABFA0C5A7DF586117DB3",
+    "sha256": "1FBD4112C86E8C141792A8F9EFEB8CA0250B44AEF3239BE26D30C65CA1B03C36",
+    "backupCreated": false,
+    "time": "2026-11-06T12:44:29.951649+08:00"
+  },
+  "notVerified": [
+    "Six new runtime cases",
+    "Client sword/trail/cut visuals and sound",
+    "Forge runtime"
+  ],
+  "curseforge": "NOT UPLOADED"
+}

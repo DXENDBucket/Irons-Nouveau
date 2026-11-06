@@ -233,7 +233,11 @@
     "ApprenticeDeepSensorAccess",
     "ApprenticeEchoArrowAccess",
     "ApprenticeEchoArrowMixin",
-    "ApprenticeEchoCoreMixin"
+    "ApprenticeEchoCoreMixin",
+    "ApprenticeMoonLightAccess",
+    "ApprenticeMoonLightSpawnMixin",
+    "ApprenticeMoonLightKatanaMixin",
+    "ApprenticeMoonLightCutMixin"
   ],
   "client": [
     "NativeSiphonRenderingMixin",
