@@ -143,12 +143,12 @@
 | --- | --- | --- |
 | 色彩转换 | `apprenticecodex:palette_shift` | 待手动适配 |
 | 月光斩 | `apprenticecodex:moon_light` | 待手动适配 |
-| 深渊感知 | `apprenticecodex:deep_sensor` | 待手动适配 |
-| 幽影之翼 | `apprenticecodex:spectral_wing` | 待手动适配 |
+| 深渊感知 | `apprenticecodex:deep_sensor` | 原生振动感知，自身／友方玩家；见 [邪术首批](apprentice-eldritch.md) |
+| 幽影之翼 | `apprenticecodex:spectral_wing` | 原生滑翔／加速，自身／友方玩家；见 [邪术首批](apprentice-eldritch.md) |
 | 回响施法 | `apprenticecodex:echo_cast` | 待手动适配 |
 | 异界透镜 | `apprenticecodex:otherworld_lens` | 待手动适配 |
 | 魔力转写 | `apprenticecodex:mana_transcription` | 待手动适配 |
-| 回响之箭 | `apprenticecodex:echo_arrow` | 待手动适配 |
+| 回响之箭 | `apprenticecodex:echo_arrow` | 完整首箭＋延迟箭雨替换；见 [邪术首批](apprentice-eldritch.md) |
 | 灵魂转化 | `apprenticecodex:soul_conversion` | 待手动适配 |
 
 ## 鲜血系核对要点

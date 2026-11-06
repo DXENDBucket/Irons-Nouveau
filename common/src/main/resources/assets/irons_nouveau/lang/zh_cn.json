@@ -390,5 +390,8 @@
   "irons_nouveau.apprentice.compound_phial": "将弹射物变为复合药瓶。命中时爆碎，造成向外衰减的范围伤害；扩散增大实际爆碎范围。药瓶的随机颜色不代表随机药效。",
   "irons_nouveau.apprentice.extract": "从手持炼金药瓶中提取药剂，在命中位置释放其喷溅或滞留效果。沿用药瓶的剂量消耗、强化药效与附魔修正。缺少可用药剂时不会消耗魔力。",
   "irons_nouveau.apprentice.extract.projectile.name": "药剂提取（投掷）",
-  "irons_nouveau.apprentice.extract.projectile.description": "将弹射物变为从手持炼金药瓶中提取的药剂。每发消耗一份原生用量；保留喷溅或滞留效果。普通弹射遵循药瓶抛物线，其他形态沿用其轨迹。"
+  "irons_nouveau.apprentice.extract.projectile.description": "将弹射物变为从手持炼金药瓶中提取的药剂。每发消耗一份原生用量；保留喷溅或滞留效果。普通弹射遵循药瓶抛物线，其他形态沿用其轨迹。",
+  "irons_nouveau.apprentice.deep_sensor": "感知周围的振动，以脉冲轮廓显示振动来源。可赋予自身或友方玩家；增幅与减弱改变原生法术等级，时效增强改变感知持续时间。",
+  "irons_nouveau.apprentice.spectral_wing": "展开幽影之翼，跃起并进入滑翔；飞行中再次施放可向前加速。可作用于自身或友方玩家，保留原生翼形、回旋动作和落地收翼；水中或与其他翅翼冲突时无法施放。",
+  "irons_nouveau.apprentice.echo_arrow": "将弹射物替换为回响之箭。首箭命中后，留在发射处的核心会稍作等待，向命中位置连续射出回响箭。增幅与减弱改变原生等级及后续箭数，速度增强改变首箭弹速；后续箭保留原生速度。成功造成伤害后续接效果，方块命中也可续接。"
 }

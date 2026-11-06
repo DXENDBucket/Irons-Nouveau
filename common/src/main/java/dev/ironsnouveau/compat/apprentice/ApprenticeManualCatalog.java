@@ -9,7 +9,7 @@ import net.minecraft.resources.ResourceLocation;
 /** Only explicitly implemented adapters intercept the generic fallback. Native types load lazily. */
 public final class ApprenticeManualCatalog {
     public static boolean owns(ResourceLocation id) {
-        return id != null && id.getNamespace().equals("apprenticecodex") && java.util.Set.of("bloody_arrow", "blood_brand", "higanbana", "mist_form", "frost_rune", "inscribe_ice", "totem_of_permafrost", "lunar_aim", "magic_spear", "artisan_smash", "thermal_process", "thermal_slice", "catch_flame", "combustion_jet", "lightning_arrow", "shock", "shiden", "sky_edge", "quick_arms", "commence_fire", "breaching_enemy", "bullet_stream", "dual_acrobat", "fly_swatter", "field_overseer", "sacred_arrow", "mage_light", "wizardlamp", "sense_evil", "mana_mending", "mana_charge", "lock_on_ray", "phalanx_charge", "force_field", "mystic_shield", "illuminate_stellar", "unite_luna", "divine_possession", "idol_reconstruction", "arcane_blast", "arcane_beam", "mana_slash", "wavering_star", "assist_wings", "long_stride", "mirage_avoidance", "personal_shelf", "remote_eye", "manifestation_grimoire", "auto_magnet","mantis_leap","rift_hole","demicreator_wings","anchor_blink","servant_gaze","quick_blink","archer_multiple","feather_rush","slash_blade","precision_jack","auto_turret","companion_trunk","bound_sword","bound_bow","silent_assassin","lethal_assault","fujin","tiro_volley","search_beacon","tamers_pocket","edge_dancer","linear_build","call_broom","healing_bloom","graced_rain","heavenly_fist","terra_resonance","earth_forge","harvest_moon","treasure_divination","tiny_lumberjack","world_flatter","grind_runner","compound_phial","extract").contains(id.getPath());
+        return id != null && id.getNamespace().equals("apprenticecodex") && java.util.Set.of("bloody_arrow", "blood_brand", "higanbana", "mist_form", "frost_rune", "inscribe_ice", "totem_of_permafrost", "lunar_aim", "magic_spear", "artisan_smash", "thermal_process", "thermal_slice", "catch_flame", "combustion_jet", "lightning_arrow", "shock", "shiden", "sky_edge", "quick_arms", "commence_fire", "breaching_enemy", "bullet_stream", "dual_acrobat", "fly_swatter", "field_overseer", "sacred_arrow", "mage_light", "wizardlamp", "sense_evil", "mana_mending", "mana_charge", "lock_on_ray", "phalanx_charge", "force_field", "mystic_shield", "illuminate_stellar", "unite_luna", "divine_possession", "idol_reconstruction", "arcane_blast", "arcane_beam", "mana_slash", "wavering_star", "assist_wings", "long_stride", "mirage_avoidance", "personal_shelf", "remote_eye", "manifestation_grimoire", "auto_magnet","mantis_leap","rift_hole","demicreator_wings","anchor_blink","servant_gaze","quick_blink","archer_multiple","feather_rush","slash_blade","precision_jack","auto_turret","companion_trunk","bound_sword","bound_bow","silent_assassin","lethal_assault","fujin","tiro_volley","search_beacon","tamers_pocket","edge_dancer","linear_build","call_broom","healing_bloom","graced_rain","heavenly_fist","terra_resonance","earth_forge","harvest_moon","treasure_divination","tiny_lumberjack","world_flatter","grind_runner","compound_phial","extract","deep_sensor","spectral_wing","echo_arrow").contains(id.getPath());
     }
     public static AbstractSpellPart register(ResourceLocation id) {
         return owns(id) ? Loaded.register(id) : null;
@@ -131,6 +131,16 @@ public final class ApprenticeManualCatalog {
             return GlyphCatalog.addManual(new dev.ironsnouveau.api.GlyphDefinition(NativeSpellIndex.glyphId(id),id,id.getPath(),1,0,SpellTier.ONE,SpellSchools.ELEMENTAL_FIRE,id.getPath().equals("catch_flame"),java.util.Set.of("thermal_process","combustion_jet").contains(id.getPath()),adapter));
         }
         static AbstractSpellPart register(ResourceLocation id) {
+            if (java.util.Set.of("deep_sensor", "spectral_wing", "echo_arrow").contains(id.getPath())) {
+                if (id.getPath().equals("echo_arrow")) {
+                    var glyph = new NativeFormAugment(NativeSpellIndex.glyphId(id), id, id.getPath(), SpellSchools.MANIPULATION,
+                            new EchoArrowAdapter(), 0, SpellTier.ONE);
+                    GlyphCatalog.addForm(glyph); return glyph;
+                }
+                return GlyphCatalog.addManual(new dev.ironsnouveau.api.GlyphDefinition(NativeSpellIndex.glyphId(id), id, id.getPath(),
+                        1, 0, SpellTier.ONE, SpellSchools.MANIPULATION, false, id.getPath().equals("deep_sensor"),
+                        new EldritchSupportAdapter(id.getPath().equals("spectral_wing"))));
+            }
             if(java.util.Set.of("compound_phial","extract").contains(id.getPath())) {
                 boolean extracted=id.getPath().equals("extract");
                 var form=new NativeFormAugment(extracted?dev.ironsnouveau.platform.Locations.id("irons_nouveau:glyph_native/apprenticecodex/extract_projectile"):NativeSpellIndex.glyphId(id),id,id.getPath(),SpellSchools.ELEMENTAL,new AlchemyProjectileAdapter(extracted),0,SpellTier.ONE);

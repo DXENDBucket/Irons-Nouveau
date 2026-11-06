@@ -1,0 +1,55 @@
+{
+  "batch": "apprentice-eldritch-first",
+  "version": "0.17.45",
+  "baseCommit": "9614964",
+  "coreCommit": "a74ee1c8073a12ee38a7fa3fcf53ef3742232bcb",
+  "coreTrackedChanges": false,
+  "native": "Apprentice Codex 1.0.1 on both platforms",
+  "glyphs": [
+    "deep_sensor",
+    "spectral_wing",
+    "echo_arrow"
+  ],
+  "eldritchManualCoverage": "3/9 native spells",
+  "builds": {
+    "neoforge": "PASS: build compileGameTestJava runGameTestServer",
+    "forge": "PASS: jarJar reobfJarJar sourcesJar"
+  },
+  "staticChecks": {
+    "neoforge": "PASS",
+    "forge": "PASS: native APIs and mapped fireArrow/addFreshEntity call"
+  },
+  "gameTests": {
+    "withApprentice": "PASS: All 6 required tests passed",
+    "log": "build/eldritch-neo-test-final.log",
+    "heap": "800m",
+    "forge": "NOT RUN",
+    "withoutApprentice": "NOT RUN this batch; optional hooks use @Pseudo, no new vanilla hooks",
+    "testHarnessNotes": [
+      "First run passed five cases; sensor fixture incorrectly added a player by UUID. Corrected to the player scoreboard name, then all six passed. No production behavior changed for that fixture failure."
+    ]
+  },
+  "artifacts": {
+    "neoforge": {
+      "path": "C:\\Users\\57991\\Documents\\MinecraftDev\\parallel-workspaces\\iron-apprentice-schools-20261105\\Irons-Nouveau\\build\\libs\\irons-nouveau-0.17.45-mc1.21.1-neoforge.jar",
+      "sha256": "1DFBC74789DC28E18CC3142CEE273CC937B90AB8F238ABFA0C5A7DF586117DB3"
+    },
+    "forge": {
+      "path": "C:\\Users\\57991\\Documents\\MinecraftDev\\parallel-workspaces\\iron-apprentice-schools-20261105\\Irons-Nouveau\\forge\\build\\libs\\irons-nouveau-0.17.45-mc1.20.1-forge.jar",
+      "sha256": "BE76B7E811F4F89089277B0135FCC02038737194B077303FC2C189F86D48C458"
+    }
+  },
+  "deployment": {
+    "path": "C:\\Users\\57991\\Desktop\\.minecraft\\versions\\1.21.1-万法归一\\mods\\irons-nouveau-0.17.45-mc1.21.1-neoforge.jar",
+    "previousSha256": "9FC52ADE1127D575C5E619804B568237C8BA7F414D14855F85FB88DB7DE97150",
+    "sha256": "1DFBC74789DC28E18CC3142CEE273CC937B90AB8F238ABFA0C5A7DF586117DB3",
+    "backupCreated": false,
+    "time": "2026-11-06T12:29:03.238750+08:00"
+  },
+  "notVerified": [
+    "Client visuals and flight input",
+    "Forge runtime",
+    "Exhaustive NEG projectile variants"
+  ],
+  "curseforge": "NOT UPLOADED"
+}

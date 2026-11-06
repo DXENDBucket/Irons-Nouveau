@@ -53,3 +53,5 @@ Nature utility adapters reference Apprentice’s Codex Harvest Moon, Earth Forge
 Nature machine adapters reference Apprentice’s Codex Tiny Lumberjack, World Flatter and Grind Runner entities and native tool/processing callbacks at runtime. Their upstream models, animations, textures and implementation are not embedded.
 
 Nature alchemy adapters reference Apprentice’s Codex Compound Phial, Extract Potion, Alchemist’s Flask helpers and vanilla potion payloads at runtime. Upstream potion models, textures, renderers and implementation are not embedded.
+
+Apprentice Codex eldritch adapters reference the installed native Deep Sensor effect/listener, Spectral Wing player lifecycle, and Echo Arrow projectiles/core at runtime. No native implementation, models, textures, sounds or rendering code are bundled. See docs/apprentice-eldritch.md.

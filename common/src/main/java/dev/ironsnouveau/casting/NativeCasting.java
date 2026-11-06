@@ -128,7 +128,7 @@ public final class NativeCasting {
         int level = level(form, modifiers, caster);
         var spell = SpellRegistry.getSpell(form.spellId());
         var plan = new CastPlan(form.getRegistryName(), form.spellId(), level,
-                spell.getSpellPower(level, caster), modifiers, Math.max(1, ars.getExpirationTime() + 1));
+                spell.getSpellPower(level, caster), modifiers, form.adapter().maxTicks(spell, level, caster, Math.max(1, ars.getExpirationTime() + 1)));
         var inheritedAccount = context.account();
         var mana = TriggerMana.of(context);
         context = context.withAccount(mana.account()).withIncomingDirection(velocity)

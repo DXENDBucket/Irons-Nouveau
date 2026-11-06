@@ -229,7 +229,11 @@
     "ApprenticeAlchemyStateMixin",
     "AlchemyThrowableTickMixin",
     "ApprenticePhialImpactMixin",
-    "AlchemyThrownPotionMixin"
+    "AlchemyThrownPotionMixin",
+    "ApprenticeDeepSensorAccess",
+    "ApprenticeEchoArrowAccess",
+    "ApprenticeEchoArrowMixin",
+    "ApprenticeEchoCoreMixin"
   ],
   "client": [
     "NativeSiphonRenderingMixin",

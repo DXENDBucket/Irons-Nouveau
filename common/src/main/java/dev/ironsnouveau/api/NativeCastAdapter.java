@@ -12,4 +12,8 @@ public interface NativeCastAdapter extends SpellExpressionCost {
     boolean supportsMethod(AbstractSpellPart method);
     Set<AbstractAugment> supportedAugments();
     CastExecution createExecution(ServerLevel world, LivingEntity caster);
+    /** An impact may start delayed native children which outlive the incoming Ars carrier. */
+    default int maxTicks(io.redspace.ironsspellbooks.api.spells.AbstractSpell spell, int level, LivingEntity caster, int carrierTicks) {
+        return carrierTicks;
+    }
 }
