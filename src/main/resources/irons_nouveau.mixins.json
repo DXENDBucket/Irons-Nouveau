@@ -213,7 +213,16 @@
     "ApprenticeHarvestAccess",
     "ApprenticeHarvestMixin",
     "ApprenticeTreasureAccess",
-    "ApprenticeTreasureMixin"
+    "ApprenticeTreasureMixin",
+    "ApprenticeSawAccess",
+    "ApprenticeDrillAccess",
+    "ApprenticeWheelAccess",
+    "ApprenticeWheelPlacementMixin",
+    "ApprenticeMachineMixin",
+    "ApprenticeSawPoseMixin",
+    "ApprenticeDrillPoseMixin",
+    "ApprenticeTreeJobMixin",
+    "ApprenticeSawLoadedMixin"
   ],
   "client": [
     "NativeSiphonRenderingMixin",

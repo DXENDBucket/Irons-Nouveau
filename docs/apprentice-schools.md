@@ -79,11 +79,11 @@
 | 法术 | ID | 状态 |
 | --- | --- | --- |
 | 复合药瓶 | `apprenticecodex:compound_phial` | 待手动适配 |
-| 迷你伐木工 | `apprenticecodex:tiny_lumberjack` | 待手动适配 |
+| 迷你伐木工 | `apprenticecodex:tiny_lumberjack` | 已手动接入，见 [自然工具法术](apprentice-machines.md)；Neo 定向用例通过 |
 | 恩泽之雨 | `apprenticecodex:graced_rain` | 已手动接入，见 [自然首批](apprentice-nature.md)；双版本构建/静态检查，运行待验证 |
-| 地形平整 | `apprenticecodex:world_flatter` | 待手动适配 |
+| 地形平整 | `apprenticecodex:world_flatter` | 已手动接入，见 [自然工具法术](apprentice-machines.md)；Neo 定向用例通过 |
 | 大地熔炉 | `apprenticecodex:earth_forge` | 已手动接入，见 [自然实用法术](apprentice-nature-tools.md)；Neo 四项定向测试通过 |
-| 研磨转轮 | `apprenticecodex:grind_runner` | 待手动适配 |
+| 研磨转轮 | `apprenticecodex:grind_runner` | 已手动接入，见 [自然工具法术](apprentice-machines.md)；Neo 定向用例通过 |
 | 宝藏占卜 | `apprenticecodex:treasure_divination` | 已手动接入，见 [自然实用法术](apprentice-nature-tools.md)；Neo 四项定向测试通过 |
 | 治愈之花 | `apprenticecodex:healing_bloom` | 已手动接入，见 [自然首批](apprentice-nature.md)；双版本构建/静态检查，运行待验证 |
 | 丰收之月 | `apprenticecodex:harvest_moon` | 已手动接入，见 [自然实用法术](apprentice-nature-tools.md)；Neo 四项定向测试通过 |

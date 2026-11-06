@@ -383,5 +383,8 @@
   "irons_nouveau.apprentice.terra_resonance": "Send a resonance into the face of the selected block, searching for tagged crystal clusters and budding blocks and highlighting the results. Self casts use your view to select a block. Players only.",
   "irons_nouveau.apprentice.earth_forge": "Gradually creates dirt outside the selected block face. Sneak to place one block; Area of Effect increases the plane. Requires a player and respects placement permissions.",
   "irons_nouveau.apprentice.harvest_moon": "Harvests nearby mature plants and gathers their drops, preserving renewable growth. With Craftsman's Delight, also shears sheep. Player self-cast only.",
-  "irons_nouveau.apprentice.treasure_divination": "Continuously senses nearby treasure and reports the nearest distance. Consumes mana throughout the channel; excessive interference ends it. Player self-cast only."
+  "irons_nouveau.apprentice.treasure_divination": "Continuously senses nearby treasure and reports the nearest distance. Consumes mana throughout the channel; excessive interference ends it. Player self-cast only.",
+  "irons_nouveau.apprentice.tiny_lumberjack": "Summons a saw to continuously cut the selected enemy or tree. Felling continues through connected logs and nearby leaves. Consumes mana while active. Self and ally casts aim with the executor; felling requires a player.",
+  "irons_nouveau.apprentice.world_flatter": "Summons a drill to attack and weaken enemy armor, or excavate a plane of terrain. Consumes mana while active. Mining follows native tool tiers; Craftsman's Delight improves its tool. Excavation requires a player.",
+  "irons_nouveau.apprentice.grind_runner": "Drops a grinding wheel onto the ground to damage enemies and process items. Consumes mana while active, then rolls forward on normal completion. Requires solid ground. Amplify improves native damage, processing and launch speed."
 }

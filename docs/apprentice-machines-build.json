@@ -1,0 +1,54 @@
+{
+  "batch": "apprentice-nature-machines",
+  "version": "0.17.45",
+  "baseCommit": "a4c9535",
+  "coreCommit": "a74ee1c8073a12ee38a7fa3fcf53ef3742232bcb",
+  "coreTrackedChanges": false,
+  "native": "Apprentice Codex 1.0.1 on both platforms",
+  "spells": [
+    "tiny_lumberjack",
+    "world_flatter",
+    "grind_runner"
+  ],
+  "builds": {
+    "neoforge": "PASS: build and GameTest compilation",
+    "forge": "PASS: jarJar reobfJarJar sourcesJar"
+  },
+  "staticChecks": {
+    "neoforge": "PASS",
+    "forge": "PASS; mapped yaw, pitch, view vector and loaded block-state hooks"
+  },
+  "gameTests": {
+    "wheelLog": "build/nature-wheel-test.log",
+    "neoforge": "6 cases PASS across initial five successes and isolated wheel rerun",
+    "initialLog": "build/nature-machines-test-initial.log",
+    "initialFailure": "Fixture incorrectly required removal of the input item entity; native processing reuses it with the output stack. No production code changed to satisfy this assertion.",
+    "forge": "NOT RUN",
+    "heap": "1000m"
+  },
+  "artifacts": {
+    "neoforge": {
+      "sha256": "884D75ABDB270FB679273A32CFC697762CF016E7698279C1084D1C1EB54CC46B",
+      "path": "C:\\Users\\57991\\Documents\\MinecraftDev\\parallel-workspaces\\iron-apprentice-schools-20261105\\Irons-Nouveau\\build\\libs\\irons-nouveau-0.17.45-mc1.21.1-neoforge.jar"
+    },
+    "forge": {
+      "sha256": "5D6CA20274B7875E07C96FA0FB560A4C311B293C5A58244E38CBDE6D52FF7384",
+      "path": "C:\\Users\\57991\\Documents\\MinecraftDev\\parallel-workspaces\\iron-apprentice-schools-20261105\\Irons-Nouveau\\forge\\build\\libs\\irons-nouveau-0.17.45-mc1.20.1-forge.jar"
+    }
+  },
+  "deployment": {
+    "sha256": "884D75ABDB270FB679273A32CFC697762CF016E7698279C1084D1C1EB54CC46B",
+    "path": "C:/Users/57991/Desktop/.minecraft/versions/1.21.1-万法归一/mods/irons-nouveau-0.17.45-mc1.21.1-neoforge.jar",
+    "backupCreated": false,
+    "time": "2026-11-06T10:53:49.8106760+08:00",
+    "previousSha256": "B57957D4CEFC6D1C2882E23BA535F2F34CACF0939431047DED8FE671FD28F1A4"
+  },
+  "notVerified": [
+    "Client animations and sounds",
+    "Create co-installation processing",
+    "Craftsmans Delight enchantment/tool variants",
+    "Third-party claim permissions",
+    "Forge runtime"
+  ],
+  "curseforge": "NOT UPLOADED"
+}
