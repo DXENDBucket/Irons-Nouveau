@@ -33,6 +33,7 @@
     "IronGlyphKnowledgeMixin",
     "CreeperHeadAccess",
     "ScribeLearningMixin",
+    "ScrollForgeCapabilityMixin",
     "ArrowEmissionMixin",
     "FangEmissionMixin",
     "CreeperChainMixin",
