@@ -26,9 +26,9 @@ public final class ShockAdapter implements LocationSpellAdapter {
         ApprenticeAnchors.place(bolt, start, end.subtract(start));
         bolt.setup(end, 5 + ctx.world().random.nextInt(4), ctx.world().random.nextInt(), target != null);
         if (!EffectResources.spawnOnce(ctx, bolt, 12)) return false;
-        if (target != null) CombatTools.applyDamage(target, ((ApprenticeShockAccess)ctx.spell()).ironsNouveau$damage(ctx.level(), ctx.caster()),
+        if (target != null) ApprenticeCombat.applyDamage(target, ((ApprenticeShockAccess)ctx.spell()).ironsNouveau$damage(ctx.level(), ctx.caster()),
                 CombatTools.getDamageSource(ctx.world(), bolt, ctx.damageOwner(), jp.aquafactory.apprenticecodex.damage.DamageTypes.SHOCK),
-                ctx.spell().getSchoolType(), CombatTools.KnockbackTypes.DEFAULT);
+                ctx.spell());
         return true;
     }
 }

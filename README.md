@@ -1,5 +1,7 @@
 # Iron & Nouveau / Iron 与新生魔艺
 
+0.17.48 兼容学徒法典 1.0.1.1 的伤害接口。奥术爆破和闪电箭继续按实际伤害结果判定，闪电箭和电击在新版沿用原生法术伤害来源。保留学徒法典 1.0.1 支持。
+
 0.17.47 修复撰写台预览卷轴被当成抄写台材料的问题。Forge 自动化接口仅暴露撰写台的输入槽，NeoForge 的 Ars 抄写台会跳过撰写台的库存接口。正常取出的成品卷轴仍可制作魔符。
 
 0.17.46 为魔符补齐 Ars 原生学派，按能力划分，少量支持双学派；不预设 Conflux 自定义流派。详见 [学派表与双版本边界](docs/ars-schools.md)。
@@ -62,12 +64,12 @@
 
 0.17.34 接入 Conflux 0.1.43 的节魔之戒百分比报价：首次施法预算、散射预算与实际费用保持一致，Ars／Iron Mana 账户均生效。戒指转换在 Core 默认开启，可配置关闭；不改变原生 Iron 法术书施法。
 
-两个平台统一采用版本号 **0.17.47**，由同一个 `main` 分支、共享源码和根目录 `VERSION` 维护；游戏版本与加载器写入发行文件名。
+两个平台统一采用版本号 **0.17.48**，由同一个 `main` 分支、共享源码和根目录 `VERSION` 维护；游戏版本与加载器写入发行文件名。
 
 | 游戏版本 | 加载器 | 安装文件 |
 | --- | --- | --- |
-| 1.21.1 | NeoForge | `irons-nouveau-0.17.47-mc1.21.1-neoforge.jar` |
-| 1.20.1 | Forge | `irons-nouveau-0.17.47-mc1.20.1-forge.jar` |
+| 1.21.1 | NeoForge | `irons-nouveau-0.17.48-mc1.21.1-neoforge.jar` |
+| 1.20.1 | Forge | `irons-nouveau-0.17.48-mc1.20.1-forge.jar` |
 
 独立模组，将 Iron's Spells 'n Spellbooks 接入 Ars Nouveau 魔符编排。支持 Minecraft 1.21.1 / NeoForge 和 1.20.1 / Forge。作者 EndXiom，采用 [MIT 许可证](LICENSE)。
 
